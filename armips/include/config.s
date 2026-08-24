@@ -14,7 +14,7 @@ FAIRY_TYPE_IMPLEMENTED equ 1
 // SNOW_WARNING_GENERATION controls whether to summon Snow or Hail when the ability is activated.
 // 9 or above: Snow
 // Otherwise: Hail
-SNOW_WARNING_GENERATION equ GEN_LATEST
+SNOW_WARNING_GENERATION equ 8
 
 // SLEEP_TURNS_GENERATION controls the number of turns a Pokémon can be asleep.
 // 4 : 2-5 turns (Prevents movement for 1-4 turns.)
@@ -33,7 +33,7 @@ CRY_PSEUDOBANK_START equ 778
 BATTLE_MODE_FORCE_SET equ 0
 
 // ALWAYS_HAVE_NATIONAL_DEX defines whether or not the player will always have the national dex unlocked.
-ALWAYS_HAVE_NATIONAL_DEX equ 0
+ALWAYS_HAVE_NATIONAL_DEX equ 1
 
 // ALWAYS_UNCAPPED_FRAME_RATE defines whether or not the frame rate of the game will always be uncapped, including in the overworld.
 ALWAYS_UNCAPPED_FRAME_RATE equ 0
