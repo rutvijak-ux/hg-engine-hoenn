@@ -7744,8 +7744,8 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
 
     [SPECIES_DEWOTT] = {
         .entries = {
-            { EVO_LEVEL, 36, SPECIES_SAMUROTT },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_LEVEL_DAY, 36, SPECIES_SAMUROTT },
+            { EVO_LEVEL_NIGHT, 36, SPECIES_SAMUROTT_HISUIAN },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -8389,7 +8389,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_PETILIL] = {
         .entries = {
             { EVO_STONE, ITEM_SUN_STONE, SPECIES_LILLIGANT },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_TRADE_ITEM, ITEM_SUN_STONE, SPECIES_LILLIGANT_HISUIAN },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -9495,8 +9495,8 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_RUFFLET] = {
         .entries = {
             { EVO_LEVEL, 54, SPECIES_BRAVIARY },
-            { EVO_NONE, 0, SPECIES_NONE },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_TRADE, 0, SPECIES_BRAVIARY_HISUIAN },
+            { EVO_STONE, ITEM_LINKING_CORD, SPECIES_BRAVIARY_HISUIAN },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -10265,7 +10265,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_SPRITZEE] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_AROMATISSE },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_SACHET, SPECIES_AROMATISSE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -10293,7 +10293,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_SWIRLIX] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_SLURPUFF },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_WHIPPED_DREAM, SPECIES_SLURPUFF },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -10629,7 +10629,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_PHANTUMP] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_TREVENANT },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_LINKING_CORD, SPECIES_TREVENANT },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -10657,7 +10657,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_PUMPKABOO] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_GOURGEIST },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_LINKING_CORD, SPECIES_GOURGEIST },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -10838,8 +10838,8 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
 
     [SPECIES_DARTRIX] = {
         .entries = {
-            { EVO_LEVEL, 34, SPECIES_DECIDUEYE },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_LEVEL_DAY, 34, SPECIES_DECIDUEYE },
+            { EVO_LEVEL_NIGHT, 34, SPECIES_DECIDUEYE_HISUIAN },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -17685,7 +17685,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_PUMPKABOO_SMALL] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_GOURGEIST },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_LINKING_CORD, SPECIES_GOURGEIST },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -17699,7 +17699,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_PUMPKABOO_LARGE] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_GOURGEIST },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_LINKING_CORD, SPECIES_GOURGEIST },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
@@ -17713,7 +17713,7 @@ const EvolutionTable __data[MAX_SPECIES_INCLUDING_FORMS + 1] =
     [SPECIES_PUMPKABOO_SUPER] = {
         .entries = {
             { EVO_TRADE, 0, SPECIES_GOURGEIST },
-            { EVO_NONE, 0, SPECIES_NONE },
+            { EVO_STONE, ITEM_LINKING_CORD, SPECIES_GOURGEIST },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
             { EVO_NONE, 0, SPECIES_NONE },
