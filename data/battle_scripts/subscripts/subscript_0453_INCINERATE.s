@@ -5,12 +5,15 @@
 
 
 _000:
-    CheckSubstitute BATTLER_CATEGORY_DEFENDER, _noitemlost
-    CompareMonDataToValue OPCODE_NEQ, BATTLER_CATEGORY_DEFENDER, BMON_DATA_CUSTAP_FLAG, 0, _noitemlost
-    TryIncinerate _noitemlost
-    PrintBufferedMessage 
-    Wait 
+    TryIncinerate _stickyHold
+    PrintBufferedMessage
+    Wait
     WaitButtonABTime 30
+    End
 
-_noitemlost:
-    End 
+_stickyHold:
+    Popup POPUP_TYPE_ABILITY, BATTLER_CATEGORY_DEFENDER
+    PrintBufferedMessage
+    Wait
+    WaitButtonABTime 30
+    End

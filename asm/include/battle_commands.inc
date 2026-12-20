@@ -328,13 +328,14 @@
     .long \val
     .endm
 
-    .macro ChangeStatStage arg_0, arg_1, arg_2, arg_3, arg_4
+    .macro ChangeStatStage arg_0, arg_1, arg_2, arg_3, arg_4, arg_5
     .long 51
-    .long (((\arg_0 - .) / 4) - 5)
-    .long (((\arg_1 - .) / 4) - 4)
-    .long (((\arg_2 - .) / 4) - 3)
-    .long (((\arg_3 - .) / 4) - 2)
-    .long (((\arg_4 - .) / 4) - 1)
+    .long (((\arg_0 - .) / 4) - 6)
+    .long (((\arg_1 - .) / 4) - 5)
+    .long (((\arg_2 - .) / 4) - 4)
+    .long (((\arg_3 - .) / 4) - 3)
+    .long (((\arg_4 - .) / 4) - 2)
+    .long (((\arg_5 - .) / 4) - 1)
     .endm
 
     .macro UpdateMonData op, battler, param, val
@@ -1366,9 +1367,10 @@
     .long (((\arg_4 - .) / 4) - 1)
     .endm
 
-    .macro SetAbilityActivatedFlag arg_0
+    .macro SetAbilityActivatedFlag arg_0, arg_1
     .long 250
     .long \arg_0
+    .long \arg_1
     .endm
 
     .macro SwitchInAbilityCheck arg_0
@@ -1521,10 +1523,11 @@
     .long \arg_1
     .endm
 
-    .macro AbilityPopup arg_0:req, arg_1=-1
+    .macro Popup arg_0:req, arg_1:req, arg_2=-1
     .long 278
     .long \arg_0
     .long \arg_1
+    .long \arg_2
     .endm
 
     .macro ActivateParadoxAbility arg_0
@@ -1547,10 +1550,11 @@
     .long (((\arg_0 - .) / 4) - 1)
     .endm
 
-    .macro TryCureStatusBerry arg_0, arg_1
+    .macro TryEatBerry arg_0, arg_1, arg_2
     .long 283
     .long \arg_0
-    .long (((\arg_1 - .) / 4) - 1)
+    .long \arg_1
+    .long (((\arg_2 - .) / 4) - 1)
     .endm
 
     .macro BatchUpdateHealthBar
@@ -1599,7 +1603,73 @@
     .long (((\arg_0 - .) / 4) - 1)
     .endm
 
-    .equ BASE_ENGINE_BTL_SCR_CMDS_MAX, 292
+    .macro TryActivateZeroToHero arg_0
+    .long 293
+    .long \arg_0
+    .endm
+
+    .macro TryHealingWish arg_0
+    .long 294
+    .long (((\arg_0 - .) / 4) - 1)
+    .endm
+
+    .macro ActivateHealingWish arg_0
+    .long 295
+    .long (((\arg_0 - .) / 4) - 1)
+    .endm
+
+    .macro IsFieldCondition2On arg_0, arg_1
+    .long 296
+    .long \arg_0
+    .long (((\arg_1 - .) / 4) - 1)
+    .endm
+
+    .macro SetFieldCondition2 arg_0, arg_1
+    .long 297
+    .long \arg_0
+    .long \arg_1
+    .endm
+
+    .macro GoToIfMoveConditionFlagSet arg_0, arg_1, arg_2
+    .long 298
+    .long \arg_0
+    .long \arg_1
+    .long (((\arg_2 - .) / 4) - 1)
+    .endm
+
+    .macro TryActivateReceiver arg_0, arg_1
+    .long 299
+    .long \arg_0
+    .long (((\arg_1 - .) / 4) - 1)
+    .endm
+
+    .macro TryActivateEmergencyExit arg_0, arg_1
+    .long 300
+    .long \arg_0
+    .long (((\arg_1 - .) / 4) - 1)
+    .endm
+
+    .macro TryClearUnnerve arg_0, arg_1
+    .long 301
+    .long \arg_0
+    .long (((\arg_1 - .) / 4) - 1)
+    .endm
+
+    .macro TryActivateSymbiosis arg_0
+    .long 302
+    .long (((\arg_0 - .) / 4) - 1)
+    .endm
+
+    .macro RestoreBoosterEnergyBattler
+    .long 303
+    .endm
+
+    .macro TrySetSyrupBomb arg_0
+    .long 304
+    .long (((\arg_0 - .) / 4) - 1)
+    .endm
+
+    .equ BASE_ENGINE_BTL_SCR_CMDS_MAX, 304
 
     // .macro YourCustomCommand
     // .long (BASE_ENGINE_BTL_SCR_CMDS_MAX + 1)

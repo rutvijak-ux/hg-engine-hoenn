@@ -48,6 +48,8 @@ void __attribute__((section(".init"))) ServerBeforeActInternal(struct BattleSyst
     int tempMoveStatusFlag = sp->waza_status_flag;
     int script;
     int command;
+    int i;
+    int executionIndex;
 
 #ifdef DEBUG_BEFORE_MOVE_LOGIC
     debug_printf("In ServerBeforeActInternal\n");
@@ -118,55 +120,32 @@ void __attribute__((section(".init"))) ServerBeforeActInternal(struct BattleSyst
 #endif
                 flag = FALSE;
                 if (sp->playerActions[0][3] != SELECT_ESCAPE_COMMAND && sp->playerActions[2][3] != SELECT_ESCAPE_COMMAND) {
-                    if (BattleTypeGet(bw) & BATTLE_TYPE_MULTI) {
+                    if (CheckCanMega(sp, client_no)) {
                         // player requests mega
-                        if (!(client_no)) {
-                            if (CheckCanMega(sp, client_no) && (newBS.playerWantMega & No2Bit(client_no)) != 0) {
-                                sp->battlemon[client_no].canMega = 1;
-                                newBS.SideMega[0] = TRUE;
-                                if (sp->battlemon[client_no].id_no == sp->battlemon[2].id_no) {
-                                    newBS.SideMega[2] = TRUE;
-                                }
+                        if (!(client_no & 1) && (newBS.playerWantMega & No2Bit(client_no)) != 0) {
+                            flag = TRUE;
+                        } else if ((client_no & 1) != 0 || (client_no == 2 && (bw->trainerId[client_no] != 0))) {
+                            // ai requests mega
+                            if (BattleTypeGet(bw) & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_FRONTIER)) {
                                 flag = TRUE;
                             }
                         }
-                        // ai requests mega
-                        else {
-                            if (CheckCanMega(sp, client_no) && (BattleTypeGet(bw) & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_FRONTIER))) {
-                                sp->battlemon[client_no].canMega = 1;
-                                newBS.SideMega[client_no] = TRUE;
-                                flag = TRUE;
-                            }
-                        }
-                    } else {
-                        // player requests mega
-                        if (!(client_no & 1)) {
-                            if (CheckCanMega(sp, client_no) && (newBS.playerWantMega & No2Bit(client_no)) != 0) {
-                                sp->battlemon[client_no].canMega = 1;
-                                newBS.SideMega[0] = TRUE;
-                                newBS.SideMega[2] = TRUE;
-                                flag = TRUE;
-                            }
-                        }
-                        // ai requests mega
-                        else {
-                            if (CheckCanMega(sp, client_no) && (BattleTypeGet(bw) & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_FRONTIER))) {
-                                sp->battlemon[client_no].canMega = 1;
-                                newBS.SideMega[1] = TRUE;
-                                newBS.SideMega[3] = TRUE;
-                                flag = TRUE;
+
+                        if (flag) {
+                            // 應該沒需要在這裡處理
+                            // sp->battlemon[client_no].form_no = GrabMegaTargetForm(sp->battlemon[client_no].species, sp->battlemon[client_no].item);
+                            // BattleFormChange(client_no, sp->battlemon[client_no].form_no, bw, sp, FALSE);
+                            sp->battlemon[client_no].canMega = 1;
+                            newBS.needMega[client_no] = MEGA_NEED;
+                            if (!DoesSideHave2Battlers(bw, client_no)) {
+                                int ally = BATTLER_ALLY(client_no);
+                                newBS.SideMega[ally] = TRUE;
                             }
                         }
                     }
                 }
-
-                if (flag) {
-                    newBS.needMega[client_no] = MEGA_NEED;
-                    // 應該沒需要在這裡處理
-                    // sp->battlemon[client_no].form_no = GrabMegaTargetForm(sp->battlemon[client_no].species, sp->battlemon[client_no].item);
-                    // BattleFormChange(client_no, sp->battlemon[client_no].form_no, bw, sp, FALSE);
-                }
             }
+
             sp->sba_seq_no++;
             break;
         }
@@ -230,37 +209,32 @@ void __attribute__((section(".init"))) ServerBeforeActInternal(struct BattleSyst
                 return;
             }
 
-            if (sp->sba_work >= client_set_max) {
+            for (i = 0; i < client_set_max; i++) {
+                if (sp->playerActions[sp->executionOrder[i]][3] == SELECT_POKEMON_COMMAND) {
+                    break;
+                }
+            }
+            // TODO: check if bug contest still works
+            if (i >= client_set_max || (BattleTypeGet(bw) & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_BUG_CONTEST | BATTLE_TYPE_PAL_PARK))) {
                 sp->sba_seq_no++;
                 sp->sba_work = 0;
                 break;
             }
 
-            client_no = sp->executionOrder[sp->sba_work];
-
-            sp->sba_work++;
-
-            command = sp->playerActions[client_no][3];
-
-            switch (command) {
-            case SELECT_POKEMON_COMMAND:
-                // Try switching first, then handle Mega Evolution
-                // 先切換，然後才處理超級進化
-
-                // debug_printf("client %d: SELECT_POKEMON_COMMAND\n", client_no);
-                if ((BattleTypeGet(bw) & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_BUG_CONTEST | BATTLE_TYPE_PAL_PARK)) == 0) {
-                    BattleControllerPlayer_PokemonInput(bw, sp);
-                    sp->next_server_seq_no = tempSequenceNumber;
-                    sp->waza_status_flag = tempMoveStatusFlag;
-                    sp->playerActions[client_no][3] = CONTROLLER_COMMAND_40;
-                    sp->playerActions[client_no][0] = CONTROLLER_COMMAND_40;
-                }
-                return;
-            default:
-                break;
-            }
-
-            break;
+            // Try switching first, then handle Mega Evolution
+            // 先切換，然後才處理超級進化
+            // debug_printf("executionIndex %d: SELECT_POKEMON_COMMAND\n", sp->executionIndex);
+            client_no = sp->executionOrder[i];
+            executionIndex = sp->executionIndex;
+            sp->executionIndex = i;
+            // debug_printf("client %d: SELECT_POKEMON_COMMAND\n", client_no);
+            BattleControllerPlayer_PokemonInput(bw, sp);
+            sp->executionIndex = executionIndex;
+            sp->next_server_seq_no = tempSequenceNumber;
+            sp->waza_status_flag = tempMoveStatusFlag;
+            sp->playerActions[client_no][3] = CONTROLLER_COMMAND_40;
+            sp->playerActions[client_no][0] = CONTROLLER_COMMAND_40;
+            return;
         }
         case SBA_ROTATING: {
             // debug_printf("In SBA_ROTATING\n");
@@ -282,39 +256,33 @@ void __attribute__((section(".init"))) ServerBeforeActInternal(struct BattleSyst
                 return;
             }
 
-            if (sp->sba_work >= client_set_max) {
+            for (i = 0; i < client_set_max; i++) {
+                if (sp->playerActions[sp->executionOrder[i]][3] == SELECT_ITEM_COMMAND) {
+                    break;
+                }
+            }
+
+            if (i >= client_set_max || (BattleTypeGet(bw) & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_BUG_CONTEST | BATTLE_TYPE_PAL_PARK))) {
                 sp->sba_seq_no++;
                 sp->sba_work = 0;
                 break;
             }
 
-            client_no = sp->executionOrder[sp->sba_work];
-
-            sp->sba_work++;
-
-            command = sp->playerActions[client_no][3];
-
-            switch (command) {
-            case SELECT_ITEM_COMMAND:
-                // Use item first, then handle Mega Evolution
-                // 先使用道具，然後才處理超級進化
-
-                // debug_printf("client %d: SELECT_ITEM_COMMAND\n", client_no);
-                if ((BattleTypeGet(bw) & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_BUG_CONTEST | BATTLE_TYPE_PAL_PARK)) == 0) {
-                    BattleControllerPlayer_ItemInput(bw, sp);
-                    sp->next_server_seq_no = tempSequenceNumber;
-                    sp->waza_status_flag = tempMoveStatusFlag;
-                    // CONTROLLER_COMMAND_40 makes the client not take an action, taken from BtlCmd_TryPursuit
-                    // 參考 BtlCmd_TryPursuit ，令寶可夢不會行動
-                    sp->playerActions[client_no][3] = CONTROLLER_COMMAND_40;
-                    sp->playerActions[client_no][0] = CONTROLLER_COMMAND_40;
-                }
-                return;
-            default:
-                break;
-            }
-
-            break;
+            // Use item first, then handle Mega Evolution
+            // 先使用道具，然後才處理超級進化
+            client_no = sp->executionOrder[i];
+            executionIndex = sp->executionIndex;
+            sp->executionIndex = i;
+            // debug_printf("client %d: SELECT_ITEM_COMMAND\n", client_no);
+            BattleControllerPlayer_ItemInput(bw, sp);
+            sp->executionIndex = executionIndex;
+            sp->next_server_seq_no = tempSequenceNumber;
+            sp->waza_status_flag = tempMoveStatusFlag;
+            // CONTROLLER_COMMAND_40 makes the client not take an action, taken from BtlCmd_TryPursuit
+            // 參考 BtlCmd_TryPursuit ，令寶可夢不會行動
+            sp->playerActions[client_no][3] = CONTROLLER_COMMAND_40;
+            sp->playerActions[client_no][0] = CONTROLLER_COMMAND_40;
+            return;
         }
         case SBA_MEGA_EVOLUTION_ULTRA_BURST: {
             // debug_printf("In SBA_MEGA_EVOLUTION_ULTRA_BURST\n");
@@ -415,19 +383,22 @@ static BOOL MegaEvolutionOrUltraBurst(struct BattleSystem *bsys, struct BattleSt
     for (i = 0; i < client_set_max; i++) {
         client_no = ctx->turnOrder[i];
         if (newBS.needMega[client_no] == MEGA_NEED && ctx->battlemon[client_no].hp) {
-            if (BattleTypeGet(bsys) & BATTLE_TYPE_MULTI) {
-                if (client_no == 0 || (client_no == 2 && ctx->battlemon[client_no].id_no == ctx->battlemon[0].id_no)) {
+            if (client_no == 0) {
+                newBS.PlayerMegaed = TRUE;
+            }
+
+            if (!DoesSideHave2Battlers(bsys, client_no)) {
+                if (client_no == 0 || client_no == 2) {
                     newBS.PlayerMegaed = TRUE;
                 }
-            } else if (client_no == 0 || client_no == 2) {
-                newBS.PlayerMegaed = TRUE;
             }
 
             if (IS_CLIENT_IN_ILLUSION(bsys, client_no)) {
                 gIllusionStruct.dontRemoveIllusion = TRUE;
             }
 
-            ctx->battlemon[client_no].form_no = GrabMegaTargetForm(ctx->battlemon[client_no].species, ctx->battlemon[client_no].item);
+            int form = ctx->battlemon[client_no].form_no;
+            ctx->battlemon[client_no].form_no = GrabMegaTargetForm(ctx->battlemon[client_no].species, ctx->battlemon[client_no].item, form);
 
             // https://www.smogon.com/forums/threads/scarlet-violet-battle-mechanics-research.3709545/post-9458017
             ctx->battlemon[client_no].condition2 &= ~STATUS2_DESTINY_BOND;
