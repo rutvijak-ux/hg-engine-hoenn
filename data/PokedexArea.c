@@ -4478,7 +4478,6 @@ static const u32 sPokedexAreaSpecialAreasDay_Doduo[] =
 
 static const u32 sPokedexAreaSpecialAreasNight_Doduo[] =
 {
-    DEX_SAFARI_ZONE,
     DEX_END_AREA_DATA,
 };
 
@@ -10210,27 +10209,30 @@ static const u32 sPokedexAreaSpecialAreasNight_Unown[] =
 
 static const u32 sPokedexAreaRoutesAndCitiesMorning_Unown[] =
 {
+    DEX_UNDERWATER_FAR,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesDay_Unown[] =
 {
+    DEX_UNDERWATER_FAR,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesNight_Unown[] =
 {
+    DEX_UNDERWATER_FAR,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaSpecialAreasSpecial_Unown[] =
 {
-    DEX_SAFARI_ZONE,
     DEX_END_AREA_DATA,
 };
 
 static const u32 sPokedexAreaRoutesAndCitiesSpecial_Unown[] =
 {
+    DEX_UNDERWATER_FAR,
     DEX_END_AREA_DATA,
 };
 
