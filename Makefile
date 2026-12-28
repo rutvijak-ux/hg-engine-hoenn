@@ -495,6 +495,9 @@ endif
 	@echo "dex gfx for fairy:"
 	cp $(DEXGFX_NARC) $(DEXGFX_TARGET)
 
+	@echo "pokegear map:"
+	cp $(POKEGEARMAP_NARC) $(POKEGEARMAP_TARGET)
+
 	@echo "battle gfx for fairy:"
 	cp $(BATTLEGFX_NARC) $(BATTLEGFX_TARGET)
 

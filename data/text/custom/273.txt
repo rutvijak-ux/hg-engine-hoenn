@@ -1,0 +1,118 @@
+Hoenn
+Hoenn
+{STRVAR_1 4, 0, 0}
+{STRVAR_1 28, 0, 0}
+Choose your destination.
+Fly to {STRVAR_1 4, 0, 0}?
+Close
+Fly
+Quit
+
+A deep, shady forest that is full\nof Bug-type Pokémon.
+A tunnel being dug by hand so that\nlocal Pokémon are not disturbed.
+A dark cave where rare stones\nare said to be found.
+A cave of waterfalls where\na meteorite fell long ago.
+A long tunnel under the desert.\nFossils sleep at its far end.
+A hot tunnel that passes through\nthe foot of Mt. Chimney.
+A rough mountain trail full of\nledges to jump down.
+A volcano that rains ash.\nA cable car runs to its top.
+A tower of sand that is only\nthere some of the time.
+An underground power plant\nthat was never finished.
+A quiet cave. Its Pokémon are\nsaid to change from time to time.
+An old seafloor mining rig,\nleft to rust in the waves.
+A park with many kinds of land\nwhere rare Pokémon live freely.
+A misty mountain where Pokémon\nare laid to rest.
+A base hidden in a cove\nnear Lilycove City.
+A cave that changes with\nthe rising and falling tide.
+A cavern deep below the sea\nwhere something ancient sleeps.
+A sunken shrine that few people\nhave ever seen.
+A tower that pierces the clouds.\nA sky-high Pokémon rests there.
+An island that is only seen\nonce in a long while.
+The last trial for Trainers\non their way to the League.
+A deep forest with no paths, where\nswift Pokémon are said to roam.
+An unexplored cavern, said to house\nspiritual guardians.
+A wide grassy plain. Just warriors\nguard it with swords.
+A cave from an old legend about\ntwo great dragons.
+A twisted cave where the air is\nas cold as ice.
+An island shaped like the moon.\nSailors speak of good dreams there.
+A place where time and space\nseem to bend.
+A town that can’t be shaded\nany hue.
+Where things start off scarce.
+Where people mingle with nature.
+The city probing the integration\nof nature and science.
+A tiny island in the blue sea.
+The port where people and Pokémon\ncross paths.
+The bright and shiny city of fun!
+The windswept highlands with\nthe sweet fragrance of grass.
+An excellent place for relaxing!\nHot springs well up here.
+A farm community with\nsmall gardens.
+The treetop city that frolics\nwith nature.
+Where the land ends and\nthe sea begins.
+Our slogan: Cherish Pokémon!
+The mystical city where history\nslumbers.
+Where the morning sun smiles\nupon the waters.
+The paradise of flowers, the sea,\nand Pokémon.
+A small, quiet island known\nonly to a few.
+An island where Trainers gather\nto test their strength.
+A bare island with a strange\ntriangle of stone.
+A distant island covered in\ntall grass and forest.
+A short path through tall grass,\nand the first step of a journey.
+A green path with small ponds\nbetween Oldale and Petalburg.
+A grassy road that is cut in two\nby a wide stretch of water.
+A seaside road split in half\nby Petalburg Woods.
+A stretch of sea with small rocks.\nOne of them hides Island Cave.
+A sandy beach that is popular\nwith people who like to fish.
+Gentle waters to the east of\nDewford Town.
+Open sea where an old\nmining rig stands.
+A sunny beach just south of\nSlateport City.
+A busy road with Cycling Road\nrunning high above it.
+A desert road of endless sandstorms.\nThe Desert Ruins lie in the sand.
+The road to the Mt. Chimney\ncable car.
+A road where volcanic ash\nfalls like snow.
+A steep, rocky road that leads\nto Meteor Falls.
+A coast north of Rustboro City\nunder tall cliffs.
+A road through the trees that\nends at Rusturf Tunnel.
+A flowery path with a Day Care\nfor Pokémon.
+A road where the land is parted\nby a wide river mouth.
+A rainy road through very tall\ngrass, beside a long river.
+Ponds and tall grass. Near them are\nScorched Slab and the Ancient Tomb.
+A wide road with a gate to\nthe Safari Zone.
+Calm water all around\nthe foot of Mt. Pyre.
+A long downhill road with\nfields of Berries.
+A wide sea with dark patches\nwhere you can dive.
+The waters north of\nMossdeep City.
+The sea around a white crater,\nwith deep trenches below.
+A sea with hidden trenches\nand small rocky shores.
+The sea before Ever Grande City.\nA great cavern lies below.
+Deep water where huge shadows\nare sometimes seen.
+Quiet water where an island is\nsaid to appear and vanish.
+Calm sea in the shadow of\nthe Sky Pillar.
+A sea with strong currents\nthat sweep swimmers west.
+Fast water with a few rocks\nto rest on.
+Rushing currents near Slateport.\nThe Sealed Chamber lies far below.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
