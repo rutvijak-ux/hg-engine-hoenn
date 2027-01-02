@@ -31,6 +31,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Huh, you’re not too bad!\\n",
+            },
+        },
     },
 
     [2] = {
@@ -49,6 +55,12 @@ const TrainerData sTrainerData[] = {
                 .level = 5,
                 .species = SPECIES_TORCHIC,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! You’re pretty good!\\n",
             },
         },
     },
@@ -71,6 +83,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Huh, you’re not too bad!\\n",
+            },
+        },
     },
 
     [4] = {
@@ -89,6 +107,12 @@ const TrainerData sTrainerData[] = {
                 .level = 5,
                 .species = SPECIES_MUDKIP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! You’re pretty good!\\n",
             },
         },
     },
@@ -111,6 +135,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Huh, you’re not too bad!\\n",
+            },
+        },
     },
 
     [6] = {
@@ -131,6 +161,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! You’re pretty good!\\n",
+            },
+        },
     },
 
     [7] = {
@@ -149,6 +185,20 @@ const TrainerData sTrainerData[] = {
                 .level = 5,
                 .species = SPECIES_POOCHYENA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you have Pokémon with you, then\\nyou’re an official Pokémon Trainer!\\rYou can’t say no to my challenge!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Arrgh, I lost... I should have\\ntrained mine more...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Listen, you. If you’re strong, you\\nshould have told me before!\\n",
             },
         },
     },
@@ -178,6 +228,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hahah! Our eyes met! I’ll take you on\\nwith my Bug Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ow! Down and out!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you lock eyes with a Trainer, you\\nhave to challenge! It’s a rule!\\n",
+            },
+        },
     },
 
     [9] = {
@@ -203,6 +267,20 @@ const TrainerData sTrainerData[] = {
                 .level = 4,
                 .species = SPECIES_SHROOMISH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m going to keep winning and aim to\\nbe the best Trainer.\\rHelp me further my career!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I ended up furthering your career...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "To keep winning my way up, I see that\\nI have to catch more Pokémon.\\n",
             },
         },
     },
@@ -232,6 +310,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Did you just become a Trainer? We’re\\nboth beginners!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I called you because I thought I\\ncould beat you...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I haven’t won once yet... I wish I\\nwould win soon...\\n",
+            },
+        },
     },
 
     [11] = {
@@ -250,6 +342,12 @@ const TrainerData sTrainerData[] = {
                 .level = 9,
                 .species = SPECIES_PURRLOIN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re kidding me! You’re tough!\\n",
             },
         },
     },
@@ -293,6 +391,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I caught a whole bunch of Pokémon!\\nGo, go, go! My bugs!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I have all these Pokémon, but I\\ncouldn’t win...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I caught a bunch of Pokémon. Now I’m\\nout of Poké Balls.\\n",
+            },
+        },
     },
 
     [13] = {
@@ -318,6 +430,20 @@ const TrainerData sTrainerData[] = {
                 .level = 6,
                 .species = SPECIES_VENIPEDE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you take Bug Pokémon to school,\\nyou get to be instantly popular!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I can’t be popular if I lose.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you have a big Bug Pokémon, people\\nrespect you for it. Size does matter.\\n",
             },
         },
     },
@@ -354,6 +480,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Why keep it a secret? I’m the Water\\nPokémon expert!\\rHuh? You don’t know me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I thought I wasn’t too bad, if I may\\nsay so, but I guess not... Bleah...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I got too into fishing. I forgot I\\nhad to raise my Pokémon...\\n",
+            },
+        },
     },
 
     [15] = {
@@ -379,6 +519,20 @@ const TrainerData sTrainerData[] = {
                 .level = 7,
                 .species = SPECIES_SEEDOT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Leaving footprints in the sand is so\\nfun!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waah! I got sand in my runners!\\nThey’re all gritty!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I hate sand... It gets everywhere.\\n",
             },
         },
     },
@@ -408,6 +562,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Should I... Or shouldn’t I?\\rOkay, sure, I will battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I shouldn’t have battled...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you’re faced with a decision and\\nyou let someone else choose for you,\\ryou will regret it, however things\\nturn out.\\n",
+            },
+        },
     },
 
     [17] = {
@@ -428,6 +596,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, sure, I’ll accept your challenge.\\nI have a lot of money.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Why couldn’t I win?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There are some things money can’t\\nbuy. That’s Pokémon...\\n",
+            },
+        },
     },
 
     [18] = {
@@ -446,6 +628,20 @@ const TrainerData sTrainerData[] = {
                 .level = 7,
                 .species = SPECIES_GLAMEOW,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We must have been fated to meet. May\\nI ask you for a battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, my!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "“Hello” is the beginning of\\n“good-bye.” I hope we meet again.\\n",
             },
         },
     },
@@ -475,6 +671,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gina: Okay, let’s battle with our\\nPokémon!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gina: Losing upsets me!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gina: You are strong! We have to\\ntrain lots more!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gina: Oh? Only one Pokémon? Then, we\\ndon’t battle with you.\\rIf there’s only one Pokémon, it will\\nbe lonesome. That’s not nice.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Mia: We are twins, so we battle\\nPokémon together.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Mia: We battled together, but we both\\nlost...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Mia: We will train our Pokémon more\\nand be strong like you.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Mia: You want to battle with us?\\rIt’s a big no-no if you don’t have\\ntwo Pokémon with you. We’re too\\rstrong for you!\\n",
+            },
+        },
     },
 
     [20] = {
@@ -493,6 +723,20 @@ const TrainerData sTrainerData[] = {
                 .level = 9,
                 .species = SPECIES_MAGIKARP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I fished up a tough-looking Pokémon!\\rIt has this magical quality to it! It\\nsurely looks tough, yes it does!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What the...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hey, Magikarp, you sure don’t live up\\nto your name, do you?\\n",
             },
         },
     },
@@ -522,6 +766,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You got me! Fine, I will train twice\\nas hard.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "One left! We are not done yet.\\n",
+            },
+        },
     },
 
     [22] = {
@@ -547,6 +801,16 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_TORCHIC,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You have been training too! I had\\nbetter keep up.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner will turn this around!\\n",
             },
         },
     },
@@ -576,6 +840,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You got me! Fine, I will train twice\\nas hard.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "One left! We are not done yet.\\n",
+            },
+        },
     },
 
     [24] = {
@@ -601,6 +875,16 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_MUDKIP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You have been training too! I had\\nbetter keep up.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner will turn this around!\\n",
             },
         },
     },
@@ -630,6 +914,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You got me! Fine, I will train twice\\nas hard.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "One left! We are not done yet.\\n",
+            },
+        },
     },
 
     [26] = {
@@ -657,6 +951,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You have been training too! I had\\nbetter keep up.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner will turn this around!\\n",
+            },
+        },
     },
 
     [27] = {
@@ -675,6 +979,20 @@ const TrainerData sTrainerData[] = {
                 .level = 10,
                 .species = SPECIES_ROGGENROLA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Don’t take us Gym Trainers lightly!\\nI’ll show you why we’re better!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You were too good for me...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You haven’t seen anything of the Rock\\ntype’s terrifying power!\\n",
             },
         },
     },
@@ -704,6 +1022,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you can’t beat me, you won’t stand\\na chance against Roxanne!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! You’ve got some potential!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Roxanne is stronger than me by\\nseveral times.\\rYou’d better be on your guard!\\n",
+            },
+        },
     },
 
     [29] = {
@@ -729,6 +1061,20 @@ const TrainerData sTrainerData[] = {
                 .level = 8,
                 .species = SPECIES_ROGGENROLA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We might be in the middle of town,\\nbut so what?\\rMy Rock Pokémon need room to rampage!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, man oh man! Our challenger is one\\nfeisty customer!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I have to hand it to our Leader.\\rIt took smarts and sense for her to\\npick the Rock type at her young age.\\n",
             },
         },
     },
@@ -780,6 +1126,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hello, I am Roxanne, the Rustboro\\nPokémon Gym Leader.\\rI became a Gym Leader so that I might\\napply what I learned at the Pokémon\\rTrainer’s School in battle.\\rWould you kindly demonstrate how you\\nbattle, and with which Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "So... I lost...\\rIt seems that I still have much more\\nto learn...\\rI understand.\\rThe Pokémon League’s rules state that\\nTrainers are to be given this if they\\rdefeat a Gym Leader.\\rPlease accept the official Pokémon\\nLeague Stone Badge.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Since you are so strong, you should\\nchallenge other Gym Leaders.\\rBy battling many Trainers, you should\\nlearn many things.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You sure are tough as a rock, but so\\nis my ace!\\n",
+            },
+        },
     },
 
     [31] = {
@@ -805,6 +1169,20 @@ const TrainerData sTrainerData[] = {
                 .level = 9,
                 .species = SPECIES_TIMBURR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon rule! Check them out!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ouch! A scrape! I have to put on a\\nbandage!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Bandages are signs of toughness! I’ve\\ngot another one!\\n",
             },
         },
     },
@@ -834,6 +1212,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Bug Pokémon are tough! Let’s\\nbattle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost! I thought I had you!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Bug Pokémon evolve quickly. So they\\nget strong quickly, too.\\n",
+            },
+        },
     },
 
     [33] = {
@@ -852,6 +1244,20 @@ const TrainerData sTrainerData[] = {
                 .level = 9,
                 .species = SPECIES_RALTS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We learn all sorts of things at the\\nTrainer’s School.\\rI want to test things out for real!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I slacked off in school... That’s why\\nI lost.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ll have to redo some courses at the\\nTrainer’s School. If I don’t, Roxanne\\rwill be steamed.\\n",
             },
         },
     },
@@ -874,6 +1280,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If the tunnel doesn’t go through,\\nthen I’ll just go over the top.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gasp... Gasp... Losing made me\\ntired...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s no big deal if there’s no\\ntunnel. To a Hiker, mountains are\\rroads!\\n",
+            },
+        },
     },
 
     [35] = {
@@ -894,6 +1314,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Let me teach you how strong my\\nadorable Pokémon is!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re a notch above me...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Pokémon that possess cuteness and\\npower, that’s ideal, I think.\\n",
+            },
+        },
     },
 
     [36] = {
@@ -912,6 +1346,20 @@ const TrainerData sTrainerData[] = {
                 .level = 9,
                 .species = SPECIES_SHROOMISH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I study at school, and I study on the\\nway home, too!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m in shock--I lost?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Awww, I’ll never become an elegant\\nTrainer like Roxanne this way!\\n",
             },
         },
     },
@@ -939,6 +1387,20 @@ const TrainerData sTrainerData[] = {
                 .level = 8,
                 .species = SPECIES_PURRLOIN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Just so you know, I’ve never once\\nbeen bested by anyone at anything.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, my goodness. This is a new\\nexperience for me.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My life of luxury affords me all that\\nI could possibly desire.\\rHowever, when it comes to Pokémon, my\\nwealth has no meaning.\\n",
             },
         },
     },
@@ -970,6 +1432,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When you lay your eyes on my\\nPokémon’s gorgeous fur, their beauty\\rwill render you helpless!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, baby, say it isn’t so!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, no, no, no! You’ve mussed up my\\nPokémon’s fur! You’ve ruined my\\rhairdo, too! I’ll have to call my\\nstylist now!\\n",
+            },
+        },
     },
 
     [39] = {
@@ -995,6 +1471,20 @@ const TrainerData sTrainerData[] = {
                 .level = 8,
                 .species = SPECIES_ROGGENROLA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We’ll rock you hard!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aiyiyi! No contest at all!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I should try different Pokémon types,\\nthat’s what I ought to do.\\n",
             },
         },
     },
@@ -1024,6 +1514,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "It’s a dead end up here. I’m bored,\\nso can we battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was fun even though I lost.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Want to stay here and keep me\\ncompany?\\n",
+            },
+        },
     },
 
     [41] = {
@@ -1042,6 +1546,12 @@ const TrainerData sTrainerData[] = {
                 .level = 11,
                 .species = SPECIES_PURRLOIN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urrrggh! My career in crime comes to\\na dead end!\\n",
             },
         },
     },
@@ -1078,6 +1588,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What do you call a wild man up in the\\nmountains? A mountain man, right?\\rSo why don’t they call a Pokémon in\\nthe mountains a mountain Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My Pokémon... Ran out of power...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "They halted development here to\\nprotect Pokémon, right? There’s a\\rfeel-good story!\\n",
+            },
+        },
     },
 
     [43] = {
@@ -1096,6 +1620,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_MACHOP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Might is right! Come on!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Not enough power...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your skill overcame my strength! Your\\ntechnique is commendable!\\n",
             },
         },
     },
@@ -1118,6 +1656,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "There’s no need for Brawly to be\\ninvolved!\\rI’ll crush you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "But... How? How could I lose so\\neasily?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m not going to waste this loss.\\nI’ll use it to motivate me to train!\\rOne day I’ll become a Gym Leader...\\rNo, I’ll become the Pokémon League\\nChampion!\\n",
+            },
+        },
     },
 
     [45] = {
@@ -1136,6 +1688,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_MIENFOO,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Don’t you dare brush me off! It’s not\\nmy fault if you cry!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waaaaaaah! I lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I battle in the dark to make my heart\\nstronger.\\rBut because it’s so dark, I can never\\nsee Brawly’s face...\\n",
             },
         },
     },
@@ -1158,6 +1724,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll show you the gumption of a\\nsailing man!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "How’d this happen? It’s not like me\\nto lose this way!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, aye! You’re worthy of seeing our\\nGym Leader.\\n",
+            },
+        },
     },
 
     [47] = {
@@ -1178,6 +1758,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you mean to pass, it has to be\\nthrough me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Grrrrr! Vastly overpowered!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You win! Go after that Badge!\\n",
+            },
+        },
     },
 
     [48] = {
@@ -1196,6 +1790,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_PANCHAM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ufufu... Are you stumbling around in\\nthe dark?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you... I don’t want to know you!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You deserve to stay lost and end up\\nback at the entrance again!\\n",
             },
         },
     },
@@ -1247,6 +1855,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m Brawly! Dewford’s Gym Leader!\\rI’ve been churned in the rough waves\\nof these parts, and I’ve grown tough\\rin the pitch-black cave!\\rSo you wanted to challenge me? Let me\\nsee what you’re made of!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoah, wow! You made a much bigger\\nsplash than I expected!\\rYou swamped me!\\rOkay, you’ve got me. Take this Gym\\nBadge!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can see your talent becoming a\\ngiant wave to cause a storm of\\rastonishment among Trainers one day!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Interesting! But can you block this\\nwave?\\n",
+            },
+        },
     },
 
     [50] = {
@@ -1274,6 +1900,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve laid anchor in ports around the\\nworld, but Slateport’s the best.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re the best!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "In the best port was the best\\nTrainer...\\n",
+            },
+        },
     },
 
     [51] = {
@@ -1294,6 +1934,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Urrrrppp... Battle? With me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urp... Ooooooohhhhhh... Urrrrpppp...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m usually stronger than this! I’m\\njust seasick as a dog!\\rI’m a Sailor, but...\\n",
+            },
+        },
     },
 
     [52] = {
@@ -1312,6 +1966,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_ZIGZAGOON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m thirsty... I could go for a Soda\\nPop at the Seashore House...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Groan...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m getting famished... My inner tube\\nlooks like a giant doughnut...\\n",
             },
         },
     },
@@ -1341,6 +2009,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Doesn’t a beach umbrella look like a\\ngiant flower?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Mommy!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you look at the beach from the\\nsky, it looks like a big flower\\rgarden!\\n",
+            },
+        },
     },
 
     [54] = {
@@ -1368,6 +2050,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Tadaah! See? My inner tube’s round!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, oh! Too bad!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "After I showed you my round inner\\ntube, too...\\n",
+            },
+        },
     },
 
     [55] = {
@@ -1386,6 +2082,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_SQUIRTLE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I can’t swim, so I’m pretending to\\nswim.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I thought so! I didn’t think we could\\nwin.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When I learn how to swim, I think my\\nPokémon will become tougher.\\n",
             },
         },
     },
@@ -1422,6 +2132,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you’re looking for a battle in the\\nSeashore House, you’ll find no hotter\\rTrainer than me, matey!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was a hot battle! I can accept\\nthat loss, matey!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Whenever I’m in Slateport, I enjoy\\nhot battles and ice-cold Soda Pop!\\n",
+            },
+        },
     },
 
     [57] = {
@@ -1440,6 +2164,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_FINNEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Boring battles aren’t worth the\\neffort.\\rFiery hot battles are what toughen up\\nTrainers and Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That’s hot!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Whew, I’m all thirsty. Maybe I’ll\\nhave a Soda Pop.\\n",
             },
         },
     },
@@ -1469,6 +2207,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m going to show you how great my\\nPokémon are, but don’t cry!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "...I lost, but I won’t cry...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If one of my Pokémon knew the move\\nfor carrying me across water on its\\rback, I could get rid of this inner\\ntube.\\n",
+            },
+        },
     },
 
     [59] = {
@@ -1489,6 +2241,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I can’t swim without my inner tube,\\nbut I won’t lose at Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Did I lose because I have an inner\\ntube?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My inner tube is a fashion item. I\\ncan’t be seen without it.\\n",
+            },
+        },
     },
 
     [60] = {
@@ -1507,6 +2273,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_BUIZEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hi, big Trainer. Will you battle with\\nme?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you’re strong.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "How did you get to be so strong?\\n",
             },
         },
     },
@@ -1536,6 +2316,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wahahah! This dude’s going to catch\\nhimself a big one!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This dude just lost one...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This dude thinks you’re a big one.\\nNo, you’re a big-one-to-be!\\n",
+            },
+        },
     },
 
     [62] = {
@@ -1561,6 +2355,40 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_BEAUTIFLY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Paul: Well, this is a mood-breaker.\\rI wish you wouldn’t disturb our\\nprecious time together.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Paul: Well, I give up.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Paul: Well, don’t tell anyone that\\nwe’re here. This is just our private\\rworld of two!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Paul: We’re totally, deeply in love.\\nThat’s why we make our Pokémon battle\\rtogether.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Mel: We’re, like, totally in love.\\nOur romance is heating up all of\\rHoenn!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Mel: We lost, and it’s my fault! Paul\\nwill hate me!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Mel: Um, Paul, are you angry with me?\\nPlease don’t be angry.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Mel: We’re, like, deeply and truly in\\nlove. That’s why we make our Pokémon\\rbattle together.\\n",
             },
         },
     },
@@ -1590,6 +2418,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "For a guy as macho as me, this kind\\nof Pokémon is the perfect match!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m cool even in defeat, hey?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "For a guy as macho as me, a port is\\nthe perfect setting!\\rI guess I’ll head for Slateport.\\n",
+            },
+        },
     },
 
     [64] = {
@@ -1615,6 +2457,20 @@ const TrainerData sTrainerData[] = {
                 .level = 25,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hiyah! Look at my chiseled abs! This\\nis what you call “cut”!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aiyah! Flubbed out!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hiyah!\\rMy sculpted abs have nothing to do\\nwith Pokémon battles!\\n",
             },
         },
     },
@@ -1651,6 +2507,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Are you properly protected against\\nthe sun?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ouch, ouch, ouch!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Cheeks are the most prone to burning!\\n",
+            },
+        },
     },
 
     [66] = {
@@ -1669,6 +2539,12 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Awaaaah! A kid beat me!\\n",
             },
         },
     },
@@ -1696,6 +2572,12 @@ const TrainerData sTrainerData[] = {
                 .level = 14,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What?! I lost, too!\\n",
             },
         },
     },
@@ -1732,6 +2614,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hah! The sea still waves in your\\nfavor today, little one.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "One left? That is all a pirate of the\\ndeep needs!\\n",
+            },
+        },
     },
 
     [69] = {
@@ -1764,6 +2656,16 @@ const TrainerData sTrainerData[] = {
                 .level = 20,
                 .species = SPECIES_COMBUSKEN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We are neck and neck, you and me.\\nWell, almost!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here comes my ace! Ready?\\n",
             },
         },
     },
@@ -1800,6 +2702,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was so close! Next time it could\\nbe me.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You are good! But so is my ace!\\n",
+            },
+        },
     },
 
     [71] = {
@@ -1832,6 +2744,16 @@ const TrainerData sTrainerData[] = {
                 .level = 20,
                 .species = SPECIES_MARSHTOMP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We are neck and neck, you and me.\\nWell, almost!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here comes my ace! Ready?\\n",
             },
         },
     },
@@ -1868,6 +2790,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was so close! Next time it could\\nbe me.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You are good! But so is my ace!\\n",
+            },
+        },
     },
 
     [73] = {
@@ -1900,6 +2832,16 @@ const TrainerData sTrainerData[] = {
                 .level = 20,
                 .species = SPECIES_GROVYLE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We are neck and neck, you and me.\\nWell, almost!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here comes my ace! Ready?\\n",
             },
         },
     },
@@ -1936,6 +2878,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was so close! Next time it could\\nbe me.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You are good! But so is my ace!\\n",
+            },
+        },
     },
 
     [75] = {
@@ -1956,6 +2908,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I have foreseen your intentions! I\\ncannot possibly lose!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I failed to prophesize my own demise!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I see your future...\\rHmm... I see a shining light...\\n",
+            },
+        },
     },
 
     [76] = {
@@ -1974,6 +2940,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_GOTHITA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahahahaha! I’ll dazzle you with my\\nwonders!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I wondrously lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You managed to win only because it\\nwas a wonder! Yes, a wonder! Don’t\\rthink you can win all the time!\\n",
             },
         },
     },
@@ -2001,6 +2981,20 @@ const TrainerData sTrainerData[] = {
                 .level = 14,
                 .species = SPECIES_NUZLEAF,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Could I see your Pokémon? Just one\\nlook, please?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I wanted to complete my collection...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When I see a Pokémon that I don’t\\nknow, my passion as a collector is\\rignited!\\n",
             },
         },
     },
@@ -2044,6 +3038,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey! Don’t sneak up behind me like\\nthat!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost! Drat!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Fishing is all about concentration.\\nYou have to focus on the floater.\\n",
+            },
+        },
     },
 
     [79] = {
@@ -2078,6 +3086,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Whoa! Watch it! I guess you’re not\\nused to Bike racing.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoa! My brakes failed!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Flat tires and brake problems can\\ncause serious injury! Inspect your\\rBike for problems!\\n",
+            },
+        },
     },
 
     [80] = {
@@ -2105,6 +3127,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Yo, you! Can you keep up with my\\nspeed?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Crash and burn!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Speed alone won’t let me win at\\nPokémon. I need to reconsider this...\\n",
+            },
+        },
     },
 
     [81] = {
@@ -2123,6 +3159,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_MAGNEMITE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Don’t panic if your Bike’s going\\nfast!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I shouldn’t panic during Pokémon\\nbattles...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There’s no need to panic or stress.\\nTake it easy. There’s plenty of time.\\n",
             },
         },
     },
@@ -2159,6 +3209,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve been riding without stopping. My\\nthighs are like rocks!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m worried about muscle cramps...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, you have some Gym Badges? No\\nwonder you’re so strong!\\n",
+            },
+        },
     },
 
     [83] = {
@@ -2177,6 +3241,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_BLITZLE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The triathlon is hard in the extreme.\\rYou have to complete the three events\\nof swimming, cycling, and running.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Pokémon battles are hard, too!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m exhausted, so I need a break.\\nIt’s important to get proper rest.\\n",
             },
         },
     },
@@ -2208,6 +3286,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahahaha! I would go anywhere to show\\noff my delightful Pokémon.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, dear, this won’t do.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Rather than battling, perhaps I\\nshould show off my Pokémon at the Fan\\rClub.\\n",
+            },
+        },
     },
 
     [85] = {
@@ -2233,6 +3325,20 @@ const TrainerData sTrainerData[] = {
                 .level = 13,
                 .species = SPECIES_ELECTRIKE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I found some cool Pokémon in the\\ngrass around here!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Being cool isn’t enough to win...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s hard to battle with Pokémon you\\njust caught.\\n",
             },
         },
     },
@@ -2264,6 +3370,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When cute Pokémon help each other...\\nYou won’t see a more adorable sight!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Have you no compassion or pity?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Okay, okay, you’ve done the best you\\ncould, my pretties.\\n",
+            },
+        },
     },
 
     [87] = {
@@ -2291,6 +3411,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Okay! Full-throttle time! If you\\ncan’t groove, you get left behind!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You got into the groove all right...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This isn’t going to bring me down!\\nLosing has made me a better man!\\n",
+            },
+        },
     },
 
     [88] = {
@@ -2309,6 +3443,20 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_DODUO,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I fell off Cycling Road...\\rI’ll get over my embarrassment by\\nbattling with you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oops! I ended up losing!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Falling... Losing... This is so\\nhumiliating for me!\\n",
             },
         },
     },
@@ -2338,6 +3486,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Did you feel the tug of our\\nsoul-soothing fragrance?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You weren’t led astray by our\\naroma...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Aromatherapy is a form of mental\\nhealing that works with fragrances.\\n",
+            },
+        },
     },
 
     [90] = {
@@ -2363,6 +3525,40 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_MINUN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Amy: I’m Amy. And this is my little\\nsister Liv. We battle together!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Amy: Uh-oh, we lost.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Amy: You have to think about all\\nkinds of things when you’re battling\\ragainst two Trainers.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Amy: Uh-oh, you have only one Pokémon\\nwith you. You can’t battle us like\\rthat.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Liv: We battle together as one team.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Liv: Oh, we lost, big sister...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Liv: We work perfectly together, me\\nand my big sister...\\rBut we still lost...\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Liv: If you want to battle us, you\\nhave to have two Pokémon! It’s not\\rfair if you don’t!\\n",
             },
         },
     },
@@ -2399,6 +3595,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Gah! My fishing line’s all snarled\\nup! I’m getting frustrated and mean!\\rThat’s it! Battle me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gah! Lost it! I’m even more annoyed\\nnow!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Gah, I’m still boiling mad...\\nGrrrrr...\\n",
+            },
+        },
     },
 
     [92] = {
@@ -2418,6 +3628,20 @@ const TrainerData sTrainerData[] = {
                 .species = SPECIES_SKITTY,
                 .item = ITEM_ORAN_BERRY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon is delightfully adorable!\\nDon’t be shy--I’ll show you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, my gosh! My darling Pokémon!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My delightful Pokémon looks darling\\neven when it’s fainted!\\n",
             },
         },
     },
@@ -2440,6 +3664,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Did my guitar’s wailing draw you in?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My one-man show is ruined...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I was playing my guitar where few\\npeople were around, but a lot of fans\\rhave gathered.\\rHeh, maybe I should turn pro.\\n",
+            },
+        },
     },
 
     [94] = {
@@ -2458,6 +3696,20 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_MAKUHITA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Whoa! How’d you get into a space this\\nsmall?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoa! The kid can rock!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Do you like cramped quarters like\\nthis?\\n",
             },
         },
     },
@@ -2480,6 +3732,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This sort of distance... You should\\njust swim it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, that’s good going!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, I understand where you’re coming\\nfrom now.\\rIf I had a Pokémon that trusty, I’d\\nwant to Surf on it, too!\\n",
+            },
+        },
     },
 
     [96] = {
@@ -2500,6 +3766,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Watch where you’re going! We’re going\\nto crash!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Groan...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m a poor swimmer so I was\\npracticing... Sorry for almost\\rcrashing into you.\\n",
+            },
+        },
     },
 
     [97] = {
@@ -2518,6 +3798,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_PETILIL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll hack and slash my way to victory\\nwith the Cut we just learned!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Why are you so serious?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I never get tired of hacking and\\nslashing!\\n",
             },
         },
     },
@@ -2545,6 +3839,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_PATRAT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I wandered into this weird house by\\naccident...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "And now I’ve lost...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I lost my way, I lost a battle, and\\nI’m now even more lost... I can’t get\\rout...\\n",
             },
         },
     },
@@ -2581,6 +3889,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Just who is the Trick Master?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost while I was lost in thought!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re strong! Just who are you?\\n",
+            },
+        },
     },
 
     [100] = {
@@ -2599,6 +3921,12 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_RALTS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wally: ... ... ... ... ... ... ...\\r... ... ... ... ... ... ... ...\\rI lost...\\n",
             },
         },
     },
@@ -2626,6 +3954,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_SHINX,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My electric soul, it’ll shatter your\\ndreams whole, whoa-yeahah!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was plugged in, amped up,\\nover-driven electric, man!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Pokémon and rock, it’s all about\\nheart, whoa-yeah!\\n",
             },
         },
     },
@@ -2657,6 +3999,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I trained under Wattson! There ain’t\\nno way I’ll lose easily!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Unplugged and turned off...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Wattson, our Gym Leader, has been\\naround for a long, long time.\\rHe was battling even before your\\ndaddy was born, that tough coot.\\n",
+            },
+        },
     },
 
     [103] = {
@@ -2682,6 +4038,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_GULPIN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This Gym’s got puzzles! Isn’t it fun?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "It’s no fun to lose...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Wattson says he likes setting up\\nlittle traps with switches.\\n",
             },
         },
     },
@@ -2711,6 +4081,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "With my charm and my Pokémon’s moves,\\nyou’ll be shocked!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m shocked by your power!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ve heard that Mauville was founded\\nby Wattson.\\rHe was a Trainer long before we\\nbecame Trainers. He must know all\\rsorts of things!\\n",
+            },
+        },
     },
 
     [105] = {
@@ -2736,6 +4120,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_VOLBEAT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I love shiny things!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh... My eyes are frazzled...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Mauville Gym’s Wattson has a shiny\\nforehead. It makes me happy!\\n",
             },
         },
     },
@@ -2796,6 +4194,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve given up on my plans to convert\\nthe city, I have.\\rAnd so, I put my time into making\\ndoor traps in my Gym.\\rOh? Now, what are you doing here?\\rWhat’s that? You say you’ve gotten\\npast all my rigged doors?\\rWahahahah! Now, that is amusing!\\rThen, I, Wattson, the Leader of\\nMauville Gym, shall electrify you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wahahahah! Fine, I lost!\\rYou ended up giving me a thrill! Take\\nthis Badge!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I swell with optimism, seeing a\\npromising young Trainer like you!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Woo-ho! I’m not done yet!\\n",
+            },
+        },
     },
 
     [107] = {
@@ -2849,6 +4265,20 @@ const TrainerData sTrainerData[] = {
                 .level = 11,
                 .species = SPECIES_MAKUHITA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Listen, could I get you to battle the\\nPokémon I’m raising?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’ve raised yours superbly...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Pokémon isn’t all about power.\\rPolishing a unique aspect of one’s\\ncharacter is another way of enjoying\\rPokémon.\\n",
             },
         },
     },
@@ -2906,6 +4336,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Please, allow me to evaluate if you\\nhave raised your Pokémon properly.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yes, they are growing properly.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Try raising Pokémon with more\\nattention to their character traits.\\n",
+            },
+        },
     },
 
     [109] = {
@@ -2926,6 +4370,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m in the middle of a triathlon,\\nbut, whatever, let’s have a battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I ran out of energy!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I may have blown it...\\rI might have dropped to last during\\nthat battle...\\n",
+            },
+        },
     },
 
     [110] = {
@@ -2944,6 +4402,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_BLITZLE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I do my triathlon training with\\nPokémon, so I’m pretty confident\\rabout my speed.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I need to get more practices in, I\\nguess.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Training is meaningful only if you\\nkeep it up regularly.\\rOkay! I’ll resume my training!\\nTomorrow!\\n",
             },
         },
     },
@@ -2973,6 +4445,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Once a Bug Catcher! And now a Bug\\nManiac!\\rBut my love for Pokémon remains\\nunchanged!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My ineptitude also remains\\nunchanged...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "All I did was follow my heart, and\\nnow they call me a Bug Maniac...\\rStill, I am an expert on Bug Pokémon,\\nso it’s only natural that they call\\rme a Bug Maniac.\\n",
+            },
+        },
     },
 
     [112] = {
@@ -3000,6 +4486,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Anna: I’m with my pretty junior\\nstudent partner. I have to do good!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Anna: I’m with my pretty junior\\nstudent partner! Let me win!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Anna: Your Pokémon have some good\\ncombinations.\\rI’d say you’re second only to us!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Anna: If you want to battle us, bring\\ntwo Pokémon with you.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Meg: I’m going to tag up with my\\nsuper senior student partner and beat\\ryou!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Meg: Oh, no! I’m sorry, Anna! I let\\nyou down...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Meg: I dragged Anna down... If I\\ndidn’t, she would have won!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Meg: Do you only have one Pokémon? We\\ncan’t battle with you, then.\\rWe want to have a 2-on-2 battle.\\n",
+            },
+        },
     },
 
     [113] = {
@@ -3018,6 +4538,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_DODUO,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Isn’t it nice? To battle while\\nlooking at pretty flowers?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, that’s quite impressive!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It feels wonderful to go for a jog\\nwhile looking at flowers.\\n",
             },
         },
     },
@@ -3040,6 +4574,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Let me demonstrate the power hidden\\nwithin a Psychic Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Astonishing!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Psychic Pokémon are complex. You\\nshould try catching some.\\n",
+            },
+        },
     },
 
     [115] = {
@@ -3058,6 +4606,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_MEDITITE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Concentrate on getting the win.\\nThat’s how I battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I don’t waste any time being angry\\nover a loss--I would rather train.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think that if you worry about\\nlosing, you’re more likely to lose.\\n",
             },
         },
     },
@@ -3094,6 +4656,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The aroma of flowers has a magical\\npower. It cleanses us body and soul.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, dear me. I seem to have lost.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Flowers, Pokémon... I love whatever\\nsmells nice.\\rStinky things... I’ll pass.\\n",
+            },
+        },
     },
 
     [117] = {
@@ -3112,6 +4688,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_TENTACOOL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "For Fishermen, equipment is the key.\\rBut for Trainers, the key ingredients\\nare Pokémon and heart, of course!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was beaten in heart?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Come to think of it, fishing is a\\nbattle between a Fisherman and a\\rPokémon.\\n",
             },
         },
     },
@@ -3139,6 +4729,20 @@ const TrainerData sTrainerData[] = {
                 .level = 15,
                 .species = SPECIES_WHISMUR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Let my melody rock your soul!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "La-lalala...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "An electric guitar doesn’t always\\nhave to be noisy...\\rIt can be strummed to squeeze out\\nthis heart-stirring melody...\\n",
             },
         },
     },
@@ -3175,6 +4779,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Go, go, go! Pokémon 1, 2, and 3!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Come in, Pokémon! Are you okay?\\nPokémon 1, 2, and 3?!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Isn’t it cool that I have a Pokémon\\nbattle team?\\rYou can copy me--I don’t mind!\\n",
+            },
+        },
     },
 
     [120] = {
@@ -3193,6 +4811,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_RALTS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Which switch closes which hole?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "After that battle, I’m even more\\nconfused!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Can I get you to push all the buttons\\nfor me?\\n",
             },
         },
     },
@@ -3229,6 +4861,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh! You’re on your second Trick House\\nchallenge!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re good at battling too?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The Trick Master rigged all the\\ntricks in this house all by himself.\\n",
+            },
+        },
     },
 
     [122] = {
@@ -3254,6 +4900,20 @@ const TrainerData sTrainerData[] = {
                 .level = 16,
                 .species = SPECIES_BEAUTIFLY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I want to make my own Gym one day.\\nSo, I’m studying how to set traps.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I didn’t study battling enough!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re strong, aren’t you? Maybe even\\nenough to be a Gym Leader!\\n",
             },
         },
     },
@@ -3293,6 +4953,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aiyah! You’re a lot tougher than I\\nexpected!\\n",
+            },
+        },
     },
 
     [124] = {
@@ -3330,6 +4996,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, gosh! I can’t get over how strong\\nyou are!\\n",
+            },
+        },
     },
 
     [125] = {
@@ -3364,6 +5036,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Huh? Did I just lose?\\n",
+            },
+        },
     },
 
     [126] = {
@@ -3391,6 +5069,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Kwah! You are strong... My\\ngranddaughter was right...\\n",
+            },
+        },
     },
 
     [127] = {
@@ -3409,6 +5093,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_SANDSHREW,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m full of pep! And my Pokémon is\\npeppy, too!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My Pokémon lost its pep...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When I see a Trainer with a lot of\\npep, I can’t help looking.\\n",
             },
         },
     },
@@ -3438,6 +5136,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I don’t know where you’re going, but\\nwould you like to battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you’re disgustingly good!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m thinking that I should go to Mt.\\nChimney, but the view around here is\\rvery nice, too.\\n",
+            },
+        },
     },
 
     [129] = {
@@ -3456,6 +5168,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_MACHOP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "To train myself, I challenge all whom\\nI meet!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Uncle! I give up!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "All I can do is keep training until I\\ncan defeat strong Trainers such as\\ryourself.\\n",
             },
         },
     },
@@ -3492,6 +5218,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Show me how much you’ve toughened\\nyour Pokémon.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I see, you’ve toughened them\\nconsiderably.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Pokémon and Trainers learn much\\nthrough battling.\\rWhat’s important is to never give up\\neven if you lose.\\n",
+            },
+        },
     },
 
     [131] = {
@@ -3526,6 +5266,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, your Pokémon look like serious\\nactors. I have to ask you for an\\rengagement.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "They didn’t just look strong, they\\nare strong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I thought I was raising my Pokémon\\ndiligently, but, oh no, there is\\rstill much to be done.\\n",
+            },
+        },
     },
 
     [132] = {
@@ -3553,6 +5307,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When you’re as famished as I am,\\nthere is no room for pity!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Groan...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My stomach is grumbling! Maybe I can\\ngrill some Berries...\\n",
+            },
+        },
     },
 
     [133] = {
@@ -3573,6 +5341,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Did you come from Mauville? Then you\\nshould be full of energy!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ooh lala! That’s a lot to take!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This road here... You have quite a\\nways to travel.\\n",
+            },
+        },
     },
 
     [134] = {
@@ -3591,6 +5373,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_HIPPOPOTAS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is my favorite kind of Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wait! Did you get a good look at my\\nPokémon?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When having a battle, I get a kick\\nout of showing off my Pokémon.\\rI bet everyone feels that way when\\nthey enter a battle!\\n",
             },
         },
     },
@@ -3620,6 +5416,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Show me how to put a little\\nexcitement into my life.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh... My... That was too much\\nexcitement.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My pulse is still racing. You’re one\\nfabulous Trainer.\\n",
+            },
+        },
     },
 
     [136] = {
@@ -3645,6 +5455,20 @@ const TrainerData sTrainerData[] = {
                 .level = 22,
                 .species = SPECIES_LOMBRE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I shouldn’t have come to a place like\\nthis for a picnic!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aww! I really shouldn’t have come!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "In a sandstorm like this, I can’t set\\nthe places for a picnic even with my\\rGo-Goggles on...\\n",
             },
         },
     },
@@ -3674,6 +5498,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "How tough are you? We shall expose\\nthat secret!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! Your strength! It is shrouded in\\nmystery!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This desert hoards mysteries in its\\nshifting sands!\\n",
+            },
+        },
     },
 
     [138] = {
@@ -3701,6 +5539,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll give you some of my sandwich if\\nyou’ll lose.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Tch! I thought a sandwich would be\\nenough of a bribe...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My Sandshrew loves eating my\\nsandwiches.\\n",
+            },
+        },
     },
 
     [139] = {
@@ -3719,6 +5571,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_CUBONE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, hey! Those Go-Goggles suit you.\\nBut I think they look better on me.\\rLet’s decide who they look better on\\nwith a battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I couldn’t see what was happening at\\nmy sides because of the Go-Goggles.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The Go-Goggles make it possible to\\nget through sandstorms. That makes me\\rhappy!\\n",
             },
         },
     },
@@ -3746,6 +5612,20 @@ const TrainerData sTrainerData[] = {
                 .level = 22,
                 .species = SPECIES_BALTOY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m having a picnic in the desert.\\rYou can always find a Trainer, so I\\ncan enjoy a battle here, too!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ohhh! You’re mean!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When you’re battling in a sandstorm,\\nwatch out for your Pokémon’s HP.\\rIt can faint if you don’t keep an eye\\non it!\\n",
             },
         },
     },
@@ -3782,6 +5662,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wearing these Go-Goggles makes me\\nfeel like a superhero. Right now,\\rnobody can beat me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I can’t win on spirit alone...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m going to be a real hero one day.\\nI’m going to work harder to make me\\rand my Pokémon stronger.\\n",
+            },
+        },
     },
 
     [142] = {
@@ -3809,6 +5703,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I heard there are fossils to be found\\nin the desert. Where could they be?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I came up short...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If they can find fossils in the\\ndesert, it must have been a sea\\rbefore.\\n",
+            },
+        },
     },
 
     [143] = {
@@ -3827,6 +5735,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_SANDSLASH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "For thirty years I have searched for\\nancient ruins! I am to be challenged?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "While I have searched for ruins, I’ve\\nnot searched for strong Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "For thirty years I have searched for\\nancient ruins!\\rNo, wait, was that forty years? Which\\nwas it now?\\n",
             },
         },
     },
@@ -3856,6 +5778,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gabby: Oh! We’ve just spotted a\\ntough-looking Trainer here of all\\rplaces! Okay, roll camera! Let’s get\\nthis interview.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gabby: My eyes didn’t lie! I did\\ndiscover an astonishing Trainer!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gabby: We’ll be keeping an eye out\\nfor you!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gabby: Is there a strong Trainer\\nanywhere with a lot of Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ty: Hey, lookie here! A tough-looking\\nTrainer here, of all places! Camera’s\\rrolling!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ty: Yep, we sure spotted a hot\\nTrainer. This is a huge scoop for us!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ty: You’re a natural! Got me some\\nprime footage right here!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ty: Do you only have the one Pokémon\\nand that’s it?\\rIf you had more Pokémon, it’d make\\nfor better footage, but...\\n",
+            },
+        },
     },
 
     [145] = {
@@ -3881,6 +5837,40 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_LOUDRED,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gabby: Oh! It’s you! Hi! Do you\\nremember us from last time?\\rCan you show us how much stronger\\nyou’ve become? Okay, cue interview!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gabby: That was an intense battle!\\nDid you get all that on camera?\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gabby: We’ll be keeping an eye out\\nfor you!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gabby: Is there a strong Trainer\\nanywhere with a lot of Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ty: Hey, lookie here! I remember you!\\rI’ll get this battle all on this here\\ncamera!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ty: Yep, I got it all. That whole\\nbattle’s on camera.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ty: You’re a natural! Got me some\\nprime footage right here!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ty: Do you only have the one Pokémon\\nand that’s it?\\rIf you had more Pokémon, it’d make\\nfor better footage, but...\\n",
             },
         },
     },
@@ -3910,6 +5900,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gabby: Oh! It’s you! Hi! Do you\\nremember us from last time?\\rCan you show us how much stronger\\nyou’ve become? Okay, cue interview!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gabby: That was an intense battle!\\nDid you get all that on camera?\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gabby: We’ll be keeping an eye out\\nfor you!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gabby: Is there a strong Trainer\\nanywhere with a lot of Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ty: Hey, lookie here! I remember you!\\rI’ll get this battle all on this here\\ncamera!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ty: Yep, I got it all. That whole\\nbattle’s on camera.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ty: You’re a natural! Got me some\\nprime footage right here!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ty: Do you only have the one Pokémon\\nand that’s it?\\rIf you had more Pokémon, it’d make\\nfor better footage, but...\\n",
+            },
+        },
     },
 
     [147] = {
@@ -3935,6 +5959,40 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_LOUDRED,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gabby: Oh! It’s you! Hi! Do you\\nremember us from last time?\\rCan you show us how much stronger\\nyou’ve become? Okay, cue interview!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gabby: That was an intense battle!\\nDid you get all that on camera?\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gabby: We’ll be keeping an eye out\\nfor you!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gabby: Is there a strong Trainer\\nanywhere with a lot of Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ty: Hey, lookie here! I remember you!\\rI’ll get this battle all on this here\\ncamera!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ty: Yep, I got it all. That whole\\nbattle’s on camera.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ty: You’re a natural! Got me some\\nprime footage right here!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ty: Do you only have the one Pokémon\\nand that’s it?\\rIf you had more Pokémon, it’d make\\nfor better footage, but...\\n",
             },
         },
     },
@@ -3964,6 +6022,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gabby: Oh! It’s you! Hi! Do you\\nremember us from last time?\\rCan you show us how much stronger\\nyou’ve become? Okay, cue interview!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gabby: That was an intense battle!\\nDid you get all that on camera?\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gabby: We’ll be keeping an eye out\\nfor you!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gabby: Is there a strong Trainer\\nanywhere with a lot of Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ty: Hey, lookie here! I remember you!\\rI’ll get this battle all on this here\\ncamera!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ty: Yep, I got it all. That whole\\nbattle’s on camera.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ty: You’re a natural! Got me some\\nprime footage right here!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ty: Do you only have the one Pokémon\\nand that’s it?\\rIf you had more Pokémon, it’d make\\nfor better footage, but...\\n",
+            },
+        },
     },
 
     [149] = {
@@ -3991,6 +6083,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Gabby: Oh! It’s you! Hi! Do you\\nremember us from last time?\\rCan you show us how much stronger\\nyou’ve become? Okay, cue interview!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Gabby: That was an intense battle!\\nDid you get all that on camera?\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Gabby: We’ll be keeping an eye out\\nfor you!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Gabby: Is there a strong Trainer\\nanywhere with a lot of Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ty: Hey, lookie here! I remember you!\\rI’ll get this battle all on this here\\ncamera!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ty: Yep, I got it all. That whole\\nbattle’s on camera.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ty: You’re a natural! Got me some\\nprime footage right here!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ty: Do you only have the one Pokémon\\nand that’s it?\\rIf you had more Pokémon, it’d make\\nfor better footage, but...\\n",
+            },
+        },
     },
 
     [150] = {
@@ -4016,6 +6142,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_TIMBURR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hahahaha! How about we have a battle?\\nYou and me! Hahahaha!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost! Hahahaha!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hahahahaha! Something flew up my\\nnose! Hahahaha-hatchoo!\\n",
             },
         },
     },
@@ -4052,6 +6192,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My legs are solid from pounding up\\nand down the mountains.\\rThey’re not going to buckle easily,\\nfriend!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ouch! My legs cramped up!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Try hiking, and I mean really\\npounding, on these mountain trails\\rwith a heavy pack weighing dozens of\\npounds.\\rThat, my friend, will get your body\\ninto serious shape.\\n",
+            },
+        },
     },
 
     [152] = {
@@ -4070,6 +6224,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_NUZLEAF,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m strong. I won’t cry if I lose.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waaaah!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m not crying because I miss my\\nmommy! Snivel...\\n",
             },
         },
     },
@@ -4099,6 +6267,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When you’re out on a picnic, why, you\\nsimply have to sing! Come on, sing\\rwith me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you’re so strong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It doesn’t matter if you’re good or\\nbad at singing or Pokémon.\\rIf you have the most fun, you win!\\n",
+            },
+        },
     },
 
     [154] = {
@@ -4124,6 +6306,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_DARUMAKA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I caught hot Pokémon in Fiery Path!\\nTake a look!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What a bumpy ride that was!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I like the way you battle. It has a\\ncertain flair to it.\\n",
             },
         },
     },
@@ -4153,6 +6349,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, aren’t you an adorable Trainer!\\nPlease, I need a romantic battle! I’m\\rsomewhat decent!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, how strong you are! You’ve given\\nme quite a shock!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Are you busy right now? I was\\nthinking that maybe we can have a\\rrematch right now... But it’s all\\nright if you’re busy.\\n",
+            },
+        },
     },
 
     [156] = {
@@ -4171,6 +6381,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_TRAPINCH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Can you guess why it’s so cool around\\nhere?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Peeuuw! That stinks!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The volcanic ash blocks the sun, so\\nit doesn’t get very warm.\\rThat’s good for me--I can’t stand\\nheat!\\n",
             },
         },
     },
@@ -4193,6 +6417,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The volcano’s eruption is proof that\\nthe earth is alive.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re some kind of strong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Ouch! Owww! I can’t see! I got ashes\\nin my eyelashes!\\rGet it? Ashes and eyelashes?\\rOkay, that was bad, sorry...\\n",
+            },
+        },
     },
 
     [158] = {
@@ -4211,6 +6449,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_PANSEAR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I use this parasol to ward off this\\nfilthy, yucky volcanic ash from my\\rdear Numel.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Huff, huff... I am exhausted...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re very good at this. I must say\\nI’m impressed!\\n",
             },
         },
     },
@@ -4245,6 +6497,20 @@ const TrainerData sTrainerData[] = {
                 .level = 17,
                 .species = SPECIES_CROAGUNK,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "From out of the ashes I leap! Hiyah!\\nI challenge thee!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "With honor I admit defeat!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I must refine the art of concealment.\\nI bid thee farewell.\\n",
             },
         },
     },
@@ -4284,6 +6550,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Thanks for finding me! But we still\\nhave to battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’ll use my ninjutsu on you...\\n“Volcanic Ash Swirl Cloak”!\\r...What? It’s already over?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You know what’s crummy about hiding?\\nIt’s lonely if no one comes along.\\n",
+            },
+        },
     },
 
     [161] = {
@@ -4309,6 +6589,40 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_SPINDA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Tori: Both of us, we collect ashes.\\nWe battle Pokémon, too.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Tori: We lost... It’s boring, so I’m\\ngoing to get some more ashes.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Tori: How much ash do we have? Enough\\nfor a White Flute, I hope.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Tori: We want to battle 2-on-2. If we\\ndidn’t, we would lose!\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Tia: Both of us, we collect ashes. We\\nbattle Pokémon, too.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Tia: We couldn’t win... It’s boring,\\nso I’m getting some more ashes.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Tia: We have a lot of ashes! I think\\nenough for a White Flute!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Tia: We want to battle 2-on-2. If we\\ndon’t, we won’t win!\\n",
             },
         },
     },
@@ -4338,6 +6652,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The warmth here is making me drowsy.\\nBattle with me so I can stay awake.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This is a dream. I’m sure of it...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Losing burns me up... I’m just going\\nto sleep right here! Zzz!\\n",
+            },
+        },
     },
 
     [163] = {
@@ -4363,6 +6691,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_FLETCHINDER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Pfft, with these wings I can flick\\nyou away!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "A... What?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I don’t know what to say when I get\\nbeaten so easily...\\n",
             },
         },
     },
@@ -4392,6 +6734,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Were you maybe in the middle of\\ngathering volcanic ashes?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ehehe. We got beaten cleanly.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I ought to hide under the ashes, too.\\n",
+            },
+        },
     },
 
     [165] = {
@@ -4417,6 +6773,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_AXEW,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Y-you want to battle with me? Even\\nthough I just caught my Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Y-you’re all happy to win? Even\\nthough it’s only me?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, so now you want to say a word to\\nthe loser?\\rAren’t you just the coolest? Humph!\\n",
             },
         },
     },
@@ -4448,6 +6818,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Yodelayhihoo!\\r... ...\\rYou’re supposed to shout\\n“yodelayhihoo” since it doesn’t echo\\rhere!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yodelayhihoo!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When I was a wee tyke, I believed\\nthere was someone copying me and\\rshouting back, “Yodelayhihoo.”\\n",
+            },
+        },
     },
 
     [167] = {
@@ -4473,6 +6857,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_NUMEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you’re not prepared, you shouldn’t\\nbe up in the mountains!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "The mountains are unforgiving...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "In the winter, mountains turn deadly\\nwith blizzards and avalanches.\\n",
             },
         },
     },
@@ -4502,6 +6900,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Camping’s fun! You can fish, roast\\nmarshmallows, and tell spooky\\rstories!\\rBut the best of all are the Pokémon\\nbattles!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Way too strong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think it’s great that I can go\\ncamping with my Pokémon.\\n",
+            },
+        },
     },
 
     [169] = {
@@ -4529,6 +6941,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I need to exercise after a meal.\\nLet’s have a match!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, no!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I just had a tasty meal. I’m getting\\ndrowsy...\\n",
+            },
+        },
     },
 
     [170] = {
@@ -4547,6 +6973,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_ARON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ufufufufufu... Want to battle against\\nmy Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "M-My Pokémon...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A big body that’s all lumpy and hard,\\nenormous horns, and vicious fangs...\\rUfufufufu... I wish I had a Pokémon\\nlike that...\\n",
             },
         },
     },
@@ -4574,6 +7014,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_DUCKLETT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you’re lighting a campfire, make\\nsure you have water handy.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Thanks for dousing my fire!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You really do have to be careful with\\nany sort of fire in a forest.\\rDon’t ever underestimate the power of\\nfire.\\n",
             },
         },
     },
@@ -4610,6 +7064,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If we were fishing, you wouldn’t\\nstand a chance against me. So, bring\\ron your Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "If we were fishing, I would’ve won...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think I’ll try my luck at landing a\\nbig one at Meteor Falls.\\rThere has to be something in there. I\\njust know it.\\n",
+            },
+        },
     },
 
     [173] = {
@@ -4628,6 +7096,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_BARBOACH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I like to fish. But I also like to\\nbattle!\\rIf anyone challenges me, I’m there,\\neven if I’m fishing.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I like to battle, but that doesn’t\\nmean I’m good at it...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This time I’ll do it!\\rI always think that, so I can’t walk\\naway from fishing or Pokémon.\\n",
             },
         },
     },
@@ -4657,6 +7139,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Tyra: Well, sure. I’m in the mood for\\nit. I’ll teach you a little about\\rPokémon.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Tyra: What an amazing battle style!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Tyra: I was teaching my junior Ivy\\nabout Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Tyra: Giggle... If you want to battle\\nwith us, just one Pokémon isn’t\\renough!\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ivy: Who taught you about Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ivy: What an amazing battle style!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ivy: I started training Pokémon\\nbecause Tyra, my student mentor,\\rtaught me!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ivy: Do you only have one Pokémon? I\\nthink it must feel lonesome.\\n",
+            },
+        },
     },
 
     [175] = {
@@ -4684,6 +7200,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Have you made your Pokémon evolve\\nvery much?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, I see. That’s good to know.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Some Pokémon change so much when they\\nevolve, it’s startling!\\n",
+            },
+        },
     },
 
     [176] = {
@@ -4702,6 +7232,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_NUZLEAF,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Me! I’m not just a pretty face!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That wasn’t cute in the least!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I don’t want a Pokémon that’s just\\ncute.\\rI adore cute ones that have a quirk\\nor two!\\n",
             },
         },
     },
@@ -4724,6 +7268,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I landed a big one! A huge one, I\\ntell you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What was that about? Did mine lose in\\nsize?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Okay! I’ll just fish me a bigger one!\\n",
+            },
+        },
     },
 
     [178] = {
@@ -4744,6 +7302,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If there were more land, I’d be able\\nto get a big house of my own!\\rI’m going to build it on hardened\\nlava!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My dream of a big house...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A kid like you, you ought to be\\nsplashing about in the waves!\\n",
+            },
+        },
     },
 
     [179] = {
@@ -4762,6 +7334,20 @@ const TrainerData sTrainerData[] = {
                 .level = 20,
                 .species = SPECIES_SANDILE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We of Team Magma are working hard for\\neveryone’s sake.\\rLike, if that thing’s power made more\\nland, there’d be more places to live.\\rEveryone’d be happy!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hunh? What do you mean I lost?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Our Boss says, “It will make everyone\\nhappy.”\\rBut why does everyone keep getting in\\nour way?\\n",
             },
         },
     },
@@ -4798,6 +7384,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hehehe!\\rSo you’ve come all the way here!\\rBut you’re too late! I’ve already\\ndelivered the Meteorite from Meteor\\rFalls to the Boss!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hehehe...\\rEven though I’ve lost, if our leader\\nawakens that thing...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Boss, hurry! Give it the Meteorite’s\\nenergy!\\rHehehe...\\n",
+            },
+        },
     },
 
     [181] = {
@@ -4832,6 +7432,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What?!\\rI, Maxie, was caught off guard?!\\n",
+            },
+        },
     },
 
     [182] = {
@@ -4859,6 +7465,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve been to the hot springs and\\nrefreshed my tired bones. Right now\\rI’m feeling strong!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, my goodness. Now, aren’t you\\nsomething!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Well, well, I’ve lost. I can’t call\\nmyself an Expert now, can I?\\n",
+            },
+        },
     },
 
     [183] = {
@@ -4877,6 +7497,20 @@ const TrainerData sTrainerData[] = {
                 .level = 21,
                 .species = SPECIES_MARILL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve got the fire in me, baby. I\\ncan’t stand it! I have to battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ooh, that was a scorching-hot match!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The heat of Mt. Chimney warms me up,\\nbaby!\\n",
             },
         },
     },
@@ -4899,6 +7533,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve finally made it to Mt. Chimney.\\nI want to make my Pokémon battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "The way you battle... It’s like a Mt.\\nChimney eruption!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Like I said, I’ve finally made it to\\nMt. Chimney. It would be a shame if I\\ronly do a little sightseeing...\\rI want to get in some battles and buy\\nCookies as souvenirs.\\n",
+            },
+        },
     },
 
     [185] = {
@@ -4919,6 +7567,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Since I bathed in the hot springs,\\nI’ve been feeling great! I’m sure I’m\\rgoing to win!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yowch! I’m getting a chill out of the\\nwater.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ll have to take another dip in the\\nhot springs. Want to join me?\\rJust joking!\\n",
+            },
+        },
     },
 
     [186] = {
@@ -4937,6 +7599,20 @@ const TrainerData sTrainerData[] = {
                 .level = 21,
                 .species = SPECIES_GEODUDE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is one fine mountain! Plenty of\\nhot people around for company!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you’re a real firebrand, too!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think I need a dip in Lavaridge Hot\\nSpring with the locals!\\n",
             },
         },
     },
@@ -4966,6 +7642,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urrrgh...\\rI should’ve ducked into our Hideout\\nright away...\\n",
+            },
+        },
     },
 
     [188] = {
@@ -4991,6 +7673,20 @@ const TrainerData sTrainerData[] = {
                 .level = 20,
                 .species = SPECIES_BALTOY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Mt. Chimney’s Jagged Pass...\\rNow this is what I’ve always wanted\\nin a mountain.\\rThis jagged bumpiness... It rocks my\\nsoul!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Losing left me bitter!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Yes, I did lose at Pokémon...\\rBut, when it comes to the love of the\\nmountains, I have you beat!\\n",
             },
         },
     },
@@ -5027,6 +7723,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This place isn’t your casual hike.\\nIt’s not suited for a picnic.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ohhh, no! The ground is too bumpy...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Did you know?\\rSome people cleverly ride their\\nbicycles up this horribly bumpy pass.\\n",
+            },
+        },
     },
 
     [190] = {
@@ -5056,6 +7766,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Jagged Pass is hard to walk on. It’s\\na good place for training.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "It was all over while we were still\\ntrying to find a good footing...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If I had an Acro Bike, I’d be able to\\njump ledges.\\n",
+            },
+        },
     },
 
     [191] = {
@@ -5074,6 +7798,20 @@ const TrainerData sTrainerData[] = {
                 .level = 21,
                 .species = SPECIES_MAGNEMITE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Aiyeeh! It’s awfully scary to shoot\\ndown the mountain in one go!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I feel like I’m falling apart...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My bicycle bounced around so much, my\\nrear end’s sore...\\n",
             },
         },
     },
@@ -5096,6 +7834,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I climb this hill every day. I have\\nconfidence in my strength!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hmm... What went wrong?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "What is that odd rock protrusion a\\nlittle up the hill from here?\\n",
+            },
+        },
     },
 
     [193] = {
@@ -5114,6 +7866,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_NUMEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Owowowowow! Yikes, it’s hot!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m blinded by sweat in my eyes...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Being buried in hot sand promotes\\ncirculation.\\rIt’s effective for healing pain in\\nyour joints.\\n",
             },
         },
     },
@@ -5136,6 +7902,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m trying to relieve my stress.\\nDon’t come along and stress me out!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I hope Flannery flames you good!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Haaah... Whew...\\rIf you spend too much time buried in\\nhot sand, it tuckers you out...\\n",
+            },
+        },
     },
 
     [195] = {
@@ -5154,6 +7934,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_SLUGMA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You must be getting tired by now.\\nYou’d like to rest in the hot sand,\\rwouldn’t you?\\rBut you should know that maintaining\\nyour willpower is an important\\rability for all Trainers.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Play with fire, and be burned...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your skill is real... But our Leader\\nFlannery is strong.\\rIf you don’t watch yourself, you’ll\\nbe burned seriously.\\n",
             },
         },
     },
@@ -5176,6 +7970,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Um... Okay, I’ll battle with you.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, but you’re too strong.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m going to be a pretty and strong\\nTrainer just like Flannery.\\n",
+            },
+        },
     },
 
     [197] = {
@@ -5196,6 +8004,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Can your Pokémon withstand 392-degree\\nheat?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "It didn’t burn hotly enough...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The temperature of magma is 392\\ndegrees.\\rYour Pokémon beat me, so they should\\neasily survive in magma.\\n",
+            },
+        },
     },
 
     [198] = {
@@ -5214,6 +8036,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_MAGBY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Come on, get with it! Let’s go before\\nmy feelings cool!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "It’s so hot, and yet my heart is\\nclutched by ice...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The way the battling spirit burns\\nwithin you, you may stand a chance\\ragainst our Leader.\\n",
             },
         },
     },
@@ -5243,6 +8079,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "See how the flames blaze wildly? They\\nflare in anticipation of my win!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Something didn’t go right.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Well, so what? I say so what? I can\\nwalk on hot coals barefoot!\\r...Don’t even think about trying it!\\n",
+            },
+        },
     },
 
     [200] = {
@@ -5261,6 +8111,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_PONYTA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "As much as I love mountains, I\\nespecially love volcanoes.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Well, it seems to me I lost without\\never being in control.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I stay here because I became a fan of\\nFlannery’s power.\\rHehehehe.\\n",
             },
         },
     },
@@ -5321,6 +8185,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Welcome... No, wait.\\rPuny Trainer, how good to see you’ve\\nmade it here!\\rI have been entrusted with the... No,\\nwait.\\rI am Flannery, and I’m the Gym Leader\\nhere!\\rUh... Dare not underestimate me,\\nthough I have been Leader only a\\rshort time! With skills inherited\\nfrom my grandfather, I shall,\\ruh...demonstrate the hot moves we\\nhave honed on this land!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh... I guess I was trying too\\nhard...\\rI... I’ve only recently become a Gym\\nLeader.\\rI tried too hard to be someone I’m\\nnot.\\rI have to do things my natural way.\\nIf I don’t, my Pokémon will be\\rconfused.\\rThanks for teaching me that. For\\nthat, you deserve this.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your power reminds me of someone...\\rOh! I know! You battle like Norman,\\nthe Gym Leader of Petalburg.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Uh... No, wait! I still have an ace\\nup my sleeve!\\n",
+            },
+        },
     },
 
     [202] = {
@@ -5339,6 +8221,20 @@ const TrainerData sTrainerData[] = {
                 .level = 24,
                 .species = SPECIES_KECLEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I keep coming back to this same\\nplace!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m already having trouble, and then\\nyou have to beat me? It’s not fair!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s full of doors here! It’s too\\nsmall and dark in here! Help!\\n",
             },
         },
     },
@@ -5366,6 +8262,20 @@ const TrainerData sTrainerData[] = {
                 .level = 23,
                 .species = SPECIES_SWABLU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I don’t know what’s going on here.\\nI’m starting to feel sad...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You... You’re awful!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I know I’m weak! And, I have no sense\\nof direction!\\n",
             },
         },
     },
@@ -5402,6 +8312,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I don’t get it. What would anyone\\nwant with a house this bizarre?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I don’t get it. How did I lose?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I don’t get it. How many traps are in\\nthis house?\\rYou may be the one to solve that.\\n",
+            },
+        },
     },
 
     [205] = {
@@ -5422,6 +8346,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The ability to attack before the\\nopponent...\\rJust that alone puts me at a great\\nadvantage, don’t you agree?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was a magnificent battle!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Go on to the next room where a new\\nchallenge awaits you.\\rAt the left is the Confusion Room.\\rThe right door leads to the Defense\\nRoom.\\n",
+            },
+        },
     },
 
     [206] = {
@@ -5440,6 +8378,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_SPINDA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is the Confusion Room.\\rLet me see how well bonded you are\\nwith your Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I couldn’t confuse your team\\nenough... You share a strong bond\\rtogether.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The next room is the Strength Room.\\nCan you withstand brute force?\\n",
             },
         },
     },
@@ -5463,6 +8415,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Just when you think you’re going to\\nwin, your opponent restores HP...\\rCan you just imagine how awful that\\nmust feel?\\rI’ll show you exactly how awful it\\nfeels!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I couldn’t restore HP enough... What\\nAttack power...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I should have expected no less from\\nour Leader’s kid.\\rNo, wait! A Trainer’s abilities are\\nearned only through effort.\\rI lost because my own efforts weren’t\\nenough.\\rGo on! The One-Hit KO Room is next.\\n",
+            },
+        },
     },
 
     [208] = {
@@ -5481,6 +8447,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_VIGOROTH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m not going to take it easy just\\nbecause you’re our Leader’s kid.\\rI’ll show you how horrid it is for a\\nPokémon to take a critical hit!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Your power... You’re the real deal.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your father really is strong. He’s a\\nTrainer worth my respect.\\rAnd, I sense the same glow coming\\nfrom you as your father.\\rI hope that you’ll stage a terrific\\nbattle with your father!\\n",
             },
         },
     },
@@ -5503,6 +8483,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Giggle... This is the Accuracy Room.\\rIt’s pretty nasty when every attack\\nlands without fail.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You were a cut above me...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There are some even stronger Trainers\\nwaiting for you.\\rThe left is the Defense Room, and the\\nright is the Recovery Room.\\rYour Pokémon’s Attack power will be\\non trial either way.\\n",
+            },
+        },
     },
 
     [210] = {
@@ -5523,6 +8517,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The higher the Defense, the more\\nreckless I can be in attack.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Our defenses weren’t enough...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think you’ve taught me a valuable\\nlesson here.\\rNow, go on! The left door goes to the\\nStrength Room.\\rThe right door opens to the One-Hit\\nKO Room.\\rBoth of them have Trainers who are\\nskilled at offense.\\n",
+            },
+        },
     },
 
     [211] = {
@@ -5541,6 +8549,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_ZANGOOSE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Our Gym Leader told us to go all out\\nand beat you.\\rEven if you happen to be the Leader’s\\nkid!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "But... I went all out!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The way you use your Pokémon... It’s\\nlike your father’s style.\\rGo on through! The Gym Leader, your\\nfather, is waiting!\\n",
             },
         },
     },
@@ -5601,6 +8623,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "I... I lost? But rules are rules!\\nHere, take this.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You’ve grown so strong! But I’m still\\nyour father!\\n",
+            },
+        },
     },
 
     [213] = {
@@ -5619,6 +8651,20 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_HARIYAMA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hm... You seem rather capable... Let\\nme keep you company!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re much stronger than I’d\\nimagined!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There is no such thing as a born\\ngenius. It all depends on effort!\\rThat is what I believe...\\n",
             },
         },
     },
@@ -5648,6 +8694,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You!\\rMy Machop!\\rDemand a battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ouch, ouch, ouch!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My Machop crew!\\rSo long as they seek power, I will\\ngrow strong with them!\\n",
+            },
+        },
     },
 
     [215] = {
@@ -5666,6 +8726,20 @@ const TrainerData sTrainerData[] = {
                 .level = 19,
                 .species = SPECIES_MACHOP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My strongest skill is busting bricks\\nwith my forehead!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ugwaaaah! My head is busted!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ve been teaching my Pokémon karate.\\rIt looks like they’ll get a lot\\nbetter than me. I’m excited about\\rthat.\\n",
             },
         },
     },
@@ -5695,6 +8769,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This beach is my secret training\\nspot! Don’t come butting in!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I haven’t trained enough!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The sand acts as a cushion to reduce\\nimpact and prevent injury. This is\\rthe perfect place to train.\\n",
+            },
+        },
     },
 
     [217] = {
@@ -5720,6 +8808,20 @@ const TrainerData sTrainerData[] = {
                 .level = 18,
                 .species = SPECIES_SEVIPER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I have a rare Pokémon! Would you like\\nme to show you?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You... You want my Pokémon, don’t\\nyou?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I have this rare Pokémon. It’s enough\\nto keep me satisfied.\\n",
             },
         },
     },
@@ -5749,6 +8851,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll battle while I’m running! Try to\\nkeep up with me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gasp, gasp...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I made the mistake of trying to\\nbattle while running!\\rI should take a run to calm down...\\n",
+            },
+        },
     },
 
     [219] = {
@@ -5774,6 +8890,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_GULPIN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Take that! Ultra Pokémon ninja\\nattack!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waaah! Our strategy failed!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "But my Pokémon were ultra, weren’t\\nthey?\\n",
             },
         },
     },
@@ -5803,6 +8933,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Our eyes met! There’s no getting away\\nnow!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gah! Not bad!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, well. I think I will Teleport\\nhome.\\n",
+            },
+        },
     },
 
     [221] = {
@@ -5828,6 +8972,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_MAKUHITA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon have black belt-level\\nstrength!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This is too humiliating!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I rarely meet anyone who’s better\\nthan me...\\rI get it now! You’re a Gym Leader,\\naren’t you?\\n",
             },
         },
     },
@@ -5857,6 +9015,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’ve disturbed my meditation...\\nYou’ll be punished for it.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’ve broken my concentration!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I was meditating with my Pokémon. But\\nthis place isn’t very peaceful...\\n",
+            },
+        },
     },
 
     [223] = {
@@ -5884,6 +9056,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "There’s supposed to be a mystical\\nrock around here. Do you know\\ranything about it?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was thinking too much about that\\nrock, while my Pokémon remained\\rweak...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can spend hours and hours staring\\nat a nice rock without growing bored.\\n",
+            },
+        },
     },
 
     [224] = {
@@ -5904,6 +9090,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Whew! I was worried that a kid was\\ndrowning when I saw you.\\rYou seem to be okay, so what do you\\nsay to a battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Glub... Glub...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you are drowning, the signal is to\\nwave one arm toward the beach.\\n",
+            },
+        },
     },
 
     [225] = {
@@ -5922,6 +9122,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_FRILLISH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Swimming the deep blue sea... It\\nfeels the greatest!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost... Now I’m feeling blue...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Why is the sea blue?\\rI learned about that at the Museum in\\nSlateport, but I forgot.\\n",
             },
         },
     },
@@ -5951,6 +9165,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My body feels lighter in the water.\\nIt’s as if I’ve gotten slimmer!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m floating...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your body weight is reduced to just\\none tenth in the water.\\rThat would make me... Whoops! I’m not\\ntelling you my weight!\\n",
+            },
+        },
     },
 
     [227] = {
@@ -5969,6 +9197,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_MARILL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The blue, blue sky... The vast sea...\\nIt’s so peaceful...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost while I was lounging!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I want to be told I’m relaxing to be\\nwith. Giggle.\\n",
             },
         },
     },
@@ -5998,6 +9240,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m exhausted from swimming. I’m just\\nnot used to it.\\rI need a battle for a change of pace!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost because I battled at sea.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Yeah, for me, the sky is a much\\nbetter match than the sea.\\n",
+            },
+        },
     },
 
     [229] = {
@@ -6023,6 +9279,20 @@ const TrainerData sTrainerData[] = {
                 .level = 25,
                 .species = SPECIES_DRILBUR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m convinced that the sea keeps\\nsecrets from us.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yes... I am no good at battling...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m sure there are many secrets to be\\ndiscovered in the world’s seas.\\rI mean to find them all!\\n",
             },
         },
     },
@@ -6059,6 +9329,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Which do you prefer, fishing in the\\nsea or a stream?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Like in deep-sea fishing, I lost\\nspectacularly!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Fishing is the greatest whether it’s\\nin the sea or a stream. You agree\\rwith me, right?\\n",
+            },
+        },
     },
 
     [231] = {
@@ -6077,6 +9361,20 @@ const TrainerData sTrainerData[] = {
                 .level = 11,
                 .species = SPECIES_TENTACOOL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What do people do if they need to go\\nto a washroom?\\rWhat if my Rod hooks a big one while\\nI’m in the washroom? I just can’t\\rgo...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost because I’m trying to not go\\nto the washroom...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, no! I’ve got this feeling I’ll\\nhook a big one!\\n",
             },
         },
     },
@@ -6106,6 +9404,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hahahah! I’m a lousy runner, but in\\nthe water you can’t catch me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I give up!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I wouldn’t lose in a swim race...\\n",
+            },
+        },
     },
 
     [233] = {
@@ -6124,6 +9436,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_WAILMER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The sea is my backyard. I’m not going\\nto take it easy because you’re a kid!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Did you take it easy on me by any\\nchance?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Drifting along with the waves... I\\nlove it! Why don’t you give it a try?\\n",
             },
         },
     },
@@ -6160,6 +9486,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Yawn...\\rI must have drifted off to sleep\\nwhile I was drifting in the waves.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ahaha, I lost... I’ll take a snooze,\\nI think...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Floating and being rocked by the\\nwaves--it’s like sleeping in a plush,\\rcomfy bed.\\n",
+            },
+        },
     },
 
     [235] = {
@@ -6178,6 +9518,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The sea is like my backyard. Let’s\\nbattle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost on my home field... I’m in\\nshock!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I swim the seas with a heart full of\\ndreams...\\rIt’s a song! Anyways, I’m swimming\\nsome more.\\n",
             },
         },
     },
@@ -6207,6 +9561,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Do you know a little town called\\nDewford?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I hate this!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A weird saying is getting really\\ntrendy at Dewford Hall.\\n",
+            },
+        },
     },
 
     [237] = {
@@ -6225,6 +9593,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_FINNEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Did you want to battle me? Sure, I’ll\\ngo with you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I wasn’t good enough for you.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think you’re going to keep getting\\nbetter. I’ll go for it, too!\\n",
             },
         },
     },
@@ -6254,6 +9636,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Lisa: We challenge you as a sister\\nand brother!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Lisa: Awesome. You’re in a different\\nclass of tough.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Lisa: Do you have any friends who\\nwould go to the beach with you?\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Lisa: If you want to battle with us,\\nbring more Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ray: We always battle Pokémon, me and\\nmy sister.\\rI always lose, but we can beat you\\n2-on-2!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ray: Wowee, you’re at a higher level\\nthan us!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ray: My sister gave me my Pokémon. I\\nraised it, and now it’s my important\\rpartner!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ray: If you want to battle us, go\\nbring some more Pokémon!\\n",
+            },
+        },
     },
 
     [239] = {
@@ -6272,6 +9688,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m in the middle of a triathlon, but\\nI’m nowhere near tired!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That exhausted me...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I still have swimming and running\\nleft to do after this.\\rAm I going to be okay?\\n",
             },
         },
     },
@@ -6294,6 +9724,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My dream is to swim the world’s seven\\nseas!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I won’t be able to swim the seven\\nseas like this...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Playing with marine Pokémon is one of\\nthe pleasures of swimming!\\n",
+            },
+        },
     },
 
     [241] = {
@@ -6312,6 +9756,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahoy, there! Are you going out to the\\nAbandoned Ship, too?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m sinking! Glub... Glub...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Some people even go inside that\\nAbandoned Ship.\\n",
             },
         },
     },
@@ -6341,6 +9799,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My liar of a boyfriend told me that I\\nlook great in a bikini...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, boo!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Even if it’s a lie, I love being told\\nI look great... We girls are so\\rcomplex...\\n",
+            },
+        },
     },
 
     [243] = {
@@ -6359,6 +9831,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_GOLDEEN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I love the sea! I forget all my\\nworries when I swim!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "When I lose a battle, I get all\\nstressed out!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Work off your stress by swimming!\\nIt’s so healthy!\\n",
             },
         },
     },
@@ -6395,6 +9881,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I take huge pride in my Pokémon.\\nWe’ll show you one speedy battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That wasn’t cute at all.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Since I’m at sea like this, I\\nwouldn’t mind putting on a pink,\\rfrilly swimsuit...\\n",
+            },
+        },
     },
 
     [245] = {
@@ -6429,6 +9929,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I love Water-type Pokémon. I love\\nother Pokémon, too!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waaah! I lost! Waaah! Waaah!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Shouting is good for me! It uplifts\\nme!\\n",
+            },
+        },
     },
 
     [246] = {
@@ -6447,6 +9961,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_MARILL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What’s so funny about having my inner\\ntube aboard the ship?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoa, you overwhelmed me!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s not easy throwing Poké Balls\\nwhile hanging on to an inner tube!\\n",
             },
         },
     },
@@ -6476,6 +10004,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When we go out to sea, we Sailors\\nalways bring our Pokémon. How about a\\rquick battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoops, I’m sunk!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The ship’s bottom has sunk into the\\ndepths.\\rIf a Pokémon knew how to go\\nunderwater, we might make some\\rprogress...\\n",
+            },
+        },
     },
 
     [248] = {
@@ -6501,6 +10043,20 @@ const TrainerData sTrainerData[] = {
                 .level = 25,
                 .species = SPECIES_SHINX,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Waaah! I’ve been found! ...Huh?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you’re not my mom.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m in trouble with my mom, so I ran.\\nKeep it a secret where I am!\\n",
             },
         },
     },
@@ -6530,6 +10086,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What on earth would compel you to\\ncome here? You must be curious!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Not just curious, but also strong...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The man next door...\\rHe says he’s just sightseeing, but I\\ndon’t know about that.\\n",
+            },
+        },
     },
 
     [250] = {
@@ -6557,6 +10127,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Dan: While searching for treasures,\\nwe discovered a Trainer!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Dan: We couldn’t win even though we\\nworked together...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Dan: We can’t find any treasures... I\\nwonder if someone got them already?\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Dan: You don’t even have two Pokémon.\\nYou can’t expect to beat us like\\rthat.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Kira: Oh? We were searching for\\ntreasures. But we discovered a\\rTrainer instead!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Kira: Ooh, so strong!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Kira: Where could the treasures be?\\rI’ve already decided what I’m buying\\nwhen we find the treasures!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Kira: Oh, you don’t have two Pokémon?\\nWe’ll have to battle some other time!\\n",
+            },
+        },
     },
 
     [251] = {
@@ -6577,6 +10181,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m not good at swimming, but I am\\ngood at battles!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oops. That didn’t go very well.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Walking around barefoot in this ship\\nis kind of gross.\\n",
+            },
+        },
     },
 
     [252] = {
@@ -6595,6 +10213,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_SANDSLASH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Strength and compassion... Those are\\na Trainer’s treasures!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ah, there is something about you that\\nsparkles.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "In a cabin somewhere on board, I saw\\nsomething sparkle.\\n",
             },
         },
     },
@@ -6624,6 +10256,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m a Fisherman, but also a Trainer.\\nI’m raising the Pokémon I caught.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I thought I was doing okay in my\\ntraining...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I couldn’t win by training Pokémon\\nwhile I fished...\\rWas I doing things in half measures?\\n",
+            },
+        },
     },
 
     [254] = {
@@ -6642,6 +10288,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_WINGULL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Bird Pokémon that Fly elegantly in\\nthe sky... They’re the best!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urgh... I crashed...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’ve got great Pokémon. I’ll have\\nto train mine better.\\n",
             },
         },
     },
@@ -6671,6 +10331,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Take flight! My Bird Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "They did take flight...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If they’d get stronger, they’d be\\nable to fly more freely...\\n",
+            },
+        },
     },
 
     [256] = {
@@ -6689,6 +10363,20 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_MEDITITE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "It’s too much bother to think this\\nout. I only wanted to battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Even though I lost, I still like\\nbattling the best!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Wouldn’t you agree? You would go\\nanywhere if Trainers were there.\\n",
             },
         },
     },
@@ -6718,6 +10406,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Heh! Boulders like this, I can brush\\naside with one finger!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I can push boulders, but I can’t\\nsolve the puzzle...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s not good enough to be brawny...\\nYou have to use your head. Be brainy!\\n",
+            },
+        },
     },
 
     [258] = {
@@ -6736,6 +10438,20 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_BRELOOM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Trick House is getting trickier,\\nisn’t it?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aaak!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Has anyone made it to the end?\\n",
             },
         },
     },
@@ -6763,6 +10479,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_BURMY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We’re the Mimic Circle! We Mimic what\\nyou do!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoopsie! I lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "What’s so good about mimicry?\\rFufufu... You’ll never understand...\\n",
             },
         },
     },
@@ -6799,6 +10529,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "So, we finally meet! My Bug Pokémon\\nwill keep you company!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I wish we’d never met...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I want to Mimic you some more. Can\\nyou hurry up and move?\\n",
+            },
+        },
     },
 
     [261] = {
@@ -6833,6 +10577,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you step forward, we step forward.\\rIf you turn right, we turn, too...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "But if you win, I lose...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can’t Mimic you winning the match.\\nThat’s just impossible... It’s\\rburning me up...\\n",
+            },
+        },
     },
 
     [262] = {
@@ -6858,6 +10616,20 @@ const TrainerData sTrainerData[] = {
                 .level = 28,
                 .species = SPECIES_YANMA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Yep, you’ve finally caught me! Or\\nwere you trying to avoid me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoop, that was a great match!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We’re the Mimic Circle! I hope you\\nenjoyed our performance.\\n",
             },
         },
     },
@@ -6887,6 +10659,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You don’t know who I am, do you?\\rBut, I also don’t know you. So, we’ll\\nbattle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re pretty strong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Until you go away somewhere, we’ll\\nkeep on mimicking your every move.\\n",
+            },
+        },
     },
 
     [264] = {
@@ -6914,6 +10700,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Mimic Circle was formed by people\\nwho like to Mimic.\\rA battle starts the instant we meet!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I give up!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Won’t you join our Mimic Circle?\\n",
+            },
+        },
     },
 
     [265] = {
@@ -6932,6 +10732,20 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_BRELOOM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Who has the knowledge and the\\ntechnique for survival?\\rPokémon Rangers, that’s who!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I didn’t have enough Pokémon\\nknow-how...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "To break away from civilization and\\nawaken the wild spirit within!\\rThat’s our vision.\\n",
             },
         },
     },
@@ -6961,6 +10775,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh? Look at you.\\rFor someone on an adventure, you’re\\ntraveling awfully light.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Accidents happen when you’re not\\nprepared!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re traveling light but you have\\neverything you need.\\rYou’re on top of things mentally and\\nphysically, too.\\n",
+            },
+        },
     },
 
     [267] = {
@@ -6988,6 +10816,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The vast sky holds untold promise!\\rNothing can compare to the sheer\\nexhilaration of flight!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Down and out!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My Bird Pokémon made my dreams of\\nflying come true!\\n",
+            },
+        },
     },
 
     [268] = {
@@ -7008,6 +10850,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll show you the true potential of\\nme and my Bird Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "We lacked potential...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Ever since I was a little kid, I\\nalways admired Bird Pokémon...\\n",
+            },
+        },
     },
 
     [269] = {
@@ -7026,6 +10882,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_NINJASK,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "To lurk in shadows, and live in\\ndarkness... That is my destiny.\\rI emerge to challenge you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I admit defeat!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Those defeated in battle withdraw\\nquietly back into the shadows. That,\\rtoo, is destiny...\\n",
             },
         },
     },
@@ -7055,6 +10925,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you’re not on your guard, you’re\\nin for some pain!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re surprisingly good!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My surprise attack ended in\\nfailure...\\n",
+            },
+        },
     },
 
     [271] = {
@@ -7080,6 +10964,20 @@ const TrainerData sTrainerData[] = {
                 .level = 25,
                 .species = SPECIES_KOFFING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "To hide a tree, use a forest!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I bow to your superiority.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "To hide a tree, use a forest! To hide\\na Pokémon, use a Pokémon!\\rThere is no deep, hidden meaning to\\nthat.\\n",
             },
         },
     },
@@ -7123,6 +11021,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You spoke to me... So you want to\\nchallenge me!\\rSure! I’ll try out the Pokémon I\\ncaught while Surfing!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I don’t have a clue about what it\\ntakes to win.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Go for a Surf on my Pokémon...\\rThen fish off its back...\\rIt’s an indescribably luxuriant\\nmoment!\\n",
+            },
+        },
     },
 
     [273] = {
@@ -7141,6 +11053,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_MANECTRIC,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hit me with a power chord! Victory is\\nmine! It’s our time to shine, whoa,\\ryeah!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You showed me who’s the boss! We’ll\\nhave to take the loss, oh, no!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hit me with another power chord!\\nLeave me alone! Your win you have to\\ratone!\\n",
             },
         },
     },
@@ -7170,6 +11096,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hohoho! I like kid Trainers! Let’s\\nhave a good one!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re pretty amazing! Hohoho!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hohoho! I’ll try emulating the pep of\\nkid Trainers like you!\\n",
+            },
+        },
     },
 
     [275] = {
@@ -7188,6 +11128,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_FINNEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wherever and whenever I may be, I\\nalways have my parasol in hand.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, but... That’s not fair.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re asking if my parasol is heavy?\\nYour Bag is filled with more junk\\rthan I ever carry around.\\n",
             },
         },
     },
@@ -7224,6 +11178,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You keep getting stronger. So will I,\\njust watch!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "We have trained hard for this one!\\n",
+            },
+        },
     },
 
     [277] = {
@@ -7256,6 +11220,16 @@ const TrainerData sTrainerData[] = {
                 .level = 31,
                 .species = SPECIES_COMBUSKEN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Every time I catch up, you are ahead\\nagain!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner has grown up too, you\\nknow!\\n",
             },
         },
     },
@@ -7292,6 +11266,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You keep getting stronger. So will I,\\njust watch!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "We have trained hard for this one!\\n",
+            },
+        },
     },
 
     [279] = {
@@ -7324,6 +11308,16 @@ const TrainerData sTrainerData[] = {
                 .level = 31,
                 .species = SPECIES_MARSHTOMP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Every time I catch up, you are ahead\\nagain!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner has grown up too, you\\nknow!\\n",
             },
         },
     },
@@ -7360,6 +11354,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You keep getting stronger. So will I,\\njust watch!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "We have trained hard for this one!\\n",
+            },
+        },
     },
 
     [281] = {
@@ -7394,6 +11398,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Every time I catch up, you are ahead\\nagain!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner has grown up too, you\\nknow!\\n",
+            },
+        },
     },
 
     [282] = {
@@ -7421,6 +11435,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Boss got interested in the\\nresearch they have going here, so he\\rsent us out.\\rYou quit meddling!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Blast it... Blasted by a kid...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Our Boss knows everything.\\rBut I’m just a Grunt. What would I\\nknow about what he’s thinking?\\n",
+            },
+        },
     },
 
     [283] = {
@@ -7439,6 +11467,20 @@ const TrainerData sTrainerData[] = {
                 .level = 28,
                 .species = SPECIES_CORPHISH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Huh? What’s a kid doing here?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Huh? I lost?!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Oh, no... I’ll catch an earful for\\nlosing to a kid...\\rI should just take a nap in the\\nbed...\\n",
             },
         },
     },
@@ -7468,6 +11510,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Don’t tell me you’re looking for that\\nweather Pokémon, too?\\rThat’s a no-no! We were here to get\\nit first!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, will you look at my Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Humph, so what? What we want...\\rWhat we really want isn’t here...\\nIhihihihi...\\n",
+            },
+        },
     },
 
     [285] = {
@@ -7493,6 +11549,20 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_SKRELP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Institute created a type of\\nPokémon that has something to do with\\rthe weather. We’re here to take them!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Our plan’s being spoiled by a kid?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If the Pokémon they made here can\\ncontrol the weather freely, then we\\rof Team Aqua definitely need it!\\n",
             },
         },
     },
@@ -7529,6 +11599,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We’re Team Aqua! We appear wherever\\nanything rare is found!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You got me!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You don’t have any idea what we of\\nTeam Aqua are working towards! You\\rstay out of our way!\\n",
+            },
+        },
     },
 
     [287] = {
@@ -7561,6 +11645,20 @@ const TrainerData sTrainerData[] = {
                 .level = 28,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahahahaha!\\rYou’re going to meddle in Team Aqua’s\\naffairs?\\rYou’re either absolutely fearless,\\nsimply ignorant, or both!\\rYou’re so cute, you’re disgusting!\\nI’ll put you down, kiddy!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ahahahaha! You’re disgustingly\\nstrong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s bad enough to have Team Magma\\nblunder about, but now there’s you!\\rWhat makes you want to sniff around\\nin our business, anyway?\\n",
             },
         },
     },
@@ -7597,6 +11695,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Behold the elegant battle style of\\nBird Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You... You’re strong...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A Trainer has to be smart to keep up\\nwith unexpected turns of events.\\rDo you have the smarts to get to our\\nLeader?\\n",
+            },
+        },
     },
 
     [289] = {
@@ -7624,6 +11736,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The lovers of Bird Pokémon aspire to\\njoin this Gym.\\rAs a member of the Fortree Gym, I’m\\nnot allowed to lose!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "It was too much of a load for me to\\nbear...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The world is huge, and there are\\ncountless tough Trainers.\\rI’m going to keep training and make\\nmyself even stronger.\\n",
+            },
+        },
     },
 
     [290] = {
@@ -7649,6 +11775,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_XATU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "There’s no need for Winona, our Gym\\nLeader, to deal with you!\\rI’m plenty good enough for you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Winona, I... I lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Winona is cute and she’s strong.\\nShe’s the ultimate Leader!\\rBlush...\\n",
             },
         },
     },
@@ -7685,6 +11825,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Winona taught me personally! You\\ncan’t beat me easily!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was beaten...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Thanks to Winona, the people of\\nFortree can live without fear.\\n",
+            },
+        },
     },
 
     [292] = {
@@ -7705,6 +11859,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When Winona takes to battle, her face\\nshines with beautiful\\rdetermination...\\rI’m not letting you witness that\\nlovely sight!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urk! I couldn’t stop you.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’d better watch it! Don’t get\\ndistracted staring at Winona or\\ryou’ll go crashing down in a heap!\\n",
+            },
+        },
     },
 
     [293] = {
@@ -7723,6 +11891,20 @@ const TrainerData sTrainerData[] = {
                 .level = 30,
                 .species = SPECIES_TROPIUS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’d better know that there are all\\nsorts of Flying-type Pokémon.\\rYou do know that, right?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You seem to know your stuff!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Sure, you beat me all right. But\\nyou’d better watch it! Our Leader\\rWinona’s Pokémon are all business.\\n",
             },
         },
     },
@@ -7792,6 +11974,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I am Winona. I am the Leader of the\\nFortree Pokémon Gym.\\rI have become one with Bird Pokémon\\nand have soared the skies...\\rHowever grueling the battle, we have\\ntriumphed with grace...\\rWitness the elegant choreography of\\nBird Pokémon and I!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Never before have I seen a Trainer\\ncommand Pokémon with more grace than\\rI...\\rIn recognition of your prowess, I\\npresent to you this Gym Badge.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Though I fell to you, I will remain\\ndevoted to Bird Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You’ll never reach my heights!\\n",
+            },
+        },
     },
 
     [295] = {
@@ -7819,6 +12019,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Do you have any moves that can strike\\na flying Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You soared above me!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The move Fly is convenient, don’t you\\nthink?\\rWhile the Pokémon is flying, almost\\nno moves can strike it.\\n",
+            },
+        },
     },
 
     [296] = {
@@ -7837,6 +12051,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_SWABLU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon is strong! How about\\nyours?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Your Pokémon were stronger...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A Pokémon that grows steadily is one\\nyou can count on.\\n",
             },
         },
     },
@@ -7873,6 +12101,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll check your Pokémon and see if\\nthey’re fit for the outdoors.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "With Pokémon that strong, you’re in\\nno danger of needing rescue!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "To travel wherever your heart desires\\nwith Pokémon... That’s the joy of\\rbeing a Trainer.\\n",
+            },
+        },
     },
 
     [298] = {
@@ -7905,6 +12147,20 @@ const TrainerData sTrainerData[] = {
                 .level = 28,
                 .species = SPECIES_SWADLOON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "How’s your physical fitness? If\\nyou’re not fit, you could have a\\rrough time in critical situations.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m totally fit, but...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Fitness training is in my routine. I\\nalways run with my Pokémon.\\n",
             },
         },
     },
@@ -7941,6 +12197,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "... ... ... ... ... ... ... ... ...\\n... ... ... Want to battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Lost it...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "... ... ... ... ... ... ... ... ...\\n... ... ... I’ll try harder...\\n",
+            },
+        },
     },
 
     [300] = {
@@ -7959,6 +12229,20 @@ const TrainerData sTrainerData[] = {
                 .level = 30,
                 .species = SPECIES_SABLEYE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Pokémon have many special abilities.\\nIf you want to become a first-class\\rTrainer, learn about them.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re obviously thinking.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The special abilities of Pokémon will\\nmake battle styles change.\\n",
             },
         },
     },
@@ -7995,6 +12279,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Who might you be?\\rAre you perhaps searching for ancient\\nruins that are rumored to possibly\\rexist according to legend?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What a disgraceful setback...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "That giant rock... I would like to\\nbelieve it may indeed contain ancient\\rruins. But I see no entrance.\\n",
+            },
+        },
     },
 
     [302] = {
@@ -8022,6 +12320,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Why am I carrying this parasol?\\rI’ll tell you if you can win against\\nme.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "A parasol can’t ward off Pokémon\\nattacks...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I don’t think strong sunlight is good\\nfor my Pokémon. So I shield them with\\rmy parasol.\\n",
+            },
+        },
     },
 
     [303] = {
@@ -8040,6 +12352,20 @@ const TrainerData sTrainerData[] = {
                 .level = 30,
                 .species = SPECIES_CASTFORM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Me, Pokémon, and my parasol...\\rIf any one of them is missing, the\\npicture of beauty will be ruined.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’ve completely ruined my beauty...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A parasol wouldn’t suit you at all.\\rWhy, something like this would only\\nget in your way.\\n",
             },
         },
     },
@@ -8069,6 +12395,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I will adopt the movements of Pokémon\\nand create new ninja techniques.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "The creation of new ninja techniques\\nis but a distant dream...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Perhaps I ought to apprentice under a\\nninja sensei.\\n",
+            },
+        },
     },
 
     [305] = {
@@ -8096,6 +12436,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We ninja conceal ourselves under our\\ncamouflage cloaks. I bet you didn’t\\rknow where I was!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost! I should camouflage my shame!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Our camouflage cloaks are all\\nhandmade.\\n",
+            },
+        },
     },
 
     [306] = {
@@ -8114,6 +12468,20 @@ const TrainerData sTrainerData[] = {
                 .level = 30,
                 .species = SPECIES_LUXRAY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Your party Pokémon... Do you have\\ndifferent types?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’ve seen your policy in action!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think it’s awesome you’re so strong\\nbattling with your favorite Pokémon.\\n",
             },
         },
     },
@@ -8143,6 +12511,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you don’t pay attention, you could\\nget hurt!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ouch! I was the one to get hurt.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I wonder... Should I evolve my\\nPokémon? They’re cute the way they\\rare, though.\\n",
+            },
+        },
     },
 
     [308] = {
@@ -8164,6 +12546,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Will you play with my delightfully\\npretty Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This isn’t what I meant!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m going to a Contest in Lilycove.\\rMy Pokémon should have no problem\\nsweeping the Master Class.\\n",
+            },
+        },
     },
 
     [309] = {
@@ -8182,6 +12578,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_MANECTRIC,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "With my Pokémon, I have traveled to\\nthe world’s four corners.\\rYou might say I have some confidence\\nin my abilities.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ah, well played.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I would like to circle the globe once\\nagain with my Pokémon.\\n",
             },
         },
     },
@@ -8211,6 +12621,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "There are powers beyond our\\nunderstanding in the world...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I have lost...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Mt. Pyre... There is a mysterious\\npower at work there...\\n",
+            },
+        },
     },
 
     [311] = {
@@ -8236,6 +12660,40 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_SLAKING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Kate: Together, we’re fearless! We’ll\\ndemonstrate how tough we are!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Kate: I blew it in front of my junior\\nstudent partner...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Kate: When someone’s relying on me, I\\nget this urge to look cool in front\\rof them...\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Kate: If you’ve only got one Pokémon,\\nwe can’t battle with you.\\rThat would be bullying.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Joy: Together, we’re fearless! We’ll\\ndemonstrate how tough we are!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Joy: Please forgive me, Kate!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Joy: Ehehe, I’ll have to train with\\nKate, my senior student partner,\\ragain.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Joy: You need at least two Pokémon if\\nyou’re going to challenge us!\\n",
             },
         },
     },
@@ -8265,6 +12723,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Stop! Have a good look at my precious\\nPokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, how dare you! Don’t take it so\\nseriously!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Maybe I’ll go catch more Pokémon at\\nthe Safari.\\n",
+            },
+        },
     },
 
     [313] = {
@@ -8290,6 +12762,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_MOTHIM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Can’t you see that I have all this\\nstuff with me?\\rDespite that, you still insist that\\nwe battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Of course I lost! I’m holding stuff\\nin both hands!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I bought too much stuff at the\\nLilycove Dept. Store.\\rIt’s up the road from here. I wish I\\nhad a Bag like yours.\\n",
             },
         },
     },
@@ -8347,6 +12833,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "There’s nothing I love more than\\nchecking out other people’s Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Super awesome!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "They’re great, your Pokémon! How do\\nyou raise them?\\n",
+            },
+        },
     },
 
     [315] = {
@@ -8402,6 +12902,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I want everybody to see the Pokémon\\nI’ve raised!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! Spectacular!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I raise every Pokémon with the same\\nlove and care--I don’t pick\\rfavorites.\\n",
+            },
+        },
     },
 
     [316] = {
@@ -8427,6 +12941,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_SHIFTRY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon have never tasted defeat!\\nOn their next win, I’m entering them\\rin Contests.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, now what happened here?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I may have to train my gang some more\\nbefore entering any Contest.\\n",
             },
         },
     },
@@ -8456,6 +12984,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I have this routine. Defeat five\\nTrainers a day. Guess what? You’re\\rnumber five!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "No! You’re horrid!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I didn’t expect to lose this\\neasily... I’ll win next time!\\n",
+            },
+        },
     },
 
     [318] = {
@@ -8474,6 +13016,20 @@ const TrainerData sTrainerData[] = {
                 .level = 31,
                 .species = SPECIES_RHYHORN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey! Are you searching for Pokémon?\\nYou came along after me! You’re rude!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ayieeeeh! I’m sorry, forgive me,\\nplease!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "People don’t come here often, so I\\nthought there’d be rare Pokémon.\\n",
             },
         },
     },
@@ -8503,6 +13059,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Luke: We’re here on a dare.\\rHeheh, if I show her how cool I am,\\nshe’ll fall for me. I know it!\\rI know! I’ll cream you and show her\\nhow cool I am!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Luke: Whoopsie!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Luke: Well, we lost but that’s okay!\\nI’m right here by your side. We’ll\\rmake it through this dare!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Luke: If you want to take me on,\\nbring some more Pokémon.\\rIf you don’t, I won’t be able to show\\noff to my girl how cool I am!\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Dez: I came here on a dare with my\\nboyfriend.\\rIt’s really scary, but I’m with my\\nboyfriend. It’s okay.\\rI know! I’ll get my boyfriend to look\\ncool by beating you!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Dez: Waaaah! I’m scared!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Dez: We’re lovey-dovey, so we don’t\\ncare if we lose!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Dez: If you want to challenge us, you\\nshould bring at least two Pokémon.\\rMy boyfriend’s strong. Just one\\nPokémon won’t do at all.\\n",
+            },
+        },
     },
 
     [320] = {
@@ -8523,6 +13113,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You are an unfamiliar sight... Depart\\nbefore anything befalls you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hmm... You’re durable.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Our family has been Trainers here\\nsince my great-grandmother’s time...\\rIt is my duty to protect this\\nmountain...\\n",
+            },
+        },
     },
 
     [321] = {
@@ -8541,6 +13145,20 @@ const TrainerData sTrainerData[] = {
                 .level = 31,
                 .species = SPECIES_HARIYAMA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Kiyaaaaah! I’m terrified!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Nooooooo! I lost my wits!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I get freaked out every time I see\\nanything move...\\rI shouldn’t have come here to\\ntrain...\\n",
             },
         },
     },
@@ -8577,6 +13195,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The rich atmosphere of the mountain\\nhas elevated my psychic power!\\rA mere child like you... You dream of\\nwinning?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I drown in self-pity...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My psychic powers have surely grown\\nseveral times, but...\\n",
+            },
+        },
     },
 
     [323] = {
@@ -8609,6 +13241,20 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_KADABRA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahahahaha!\\rThis is no place for children, least\\nof all you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost that cleanly...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This means my training is still not\\nenough...\\rI’ve got to keep working toward the\\nsummit...\\rGo, me!\\n",
             },
         },
     },
@@ -8666,6 +13312,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Why have you come here?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was amazing! You’re a very\\nspecial Trainer.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Pokémon no longer of this world.\\nPokémon that are with you now.\\rAnd the Pokémon that you will meet in\\nthe future...\\rThey are all to be equally cherished.\\nPlease remember that.\\n",
+            },
+        },
     },
 
     [325] = {
@@ -8684,6 +13344,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_SAWK,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Teacher... Please watch over my\\nprogress!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Teacher... Please forgive me!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Until I improve, my teacher, who\\nrests here, will never find true\\rpeace...\\n",
             },
         },
     },
@@ -8706,6 +13380,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I love all things horrifying... It’s\\nlike a disease...\\rWhen I’m here... I shiver with\\nfear...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Losing, I dislike...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I want to see dreadful things... I\\ncan’t leave...\\rStay... Won’t you stay with me?\\n",
+            },
+        },
     },
 
     [327] = {
@@ -8724,6 +13412,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_SABLEYE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When I’m here... A curious power\\nflows into me...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "The power is ebbing away...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Perhaps the power is from the spirits\\nof Pokémon in fitful sleep here...\\n",
             },
         },
     },
@@ -8746,6 +13448,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Have you lost your bearings? Have no\\nfear for I am here!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Weren’t you lost?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I had this feeling that a lost\\nTrainer would be panicked and easy to\\rbeat.\\rIt’s dirty and I won’t try it\\nagain...\\n",
+            },
+        },
     },
 
     [329] = {
@@ -8766,6 +13482,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "No! Those Team Magma goons got here\\nahead of us!\\rWe can’t fall behind!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I thought you were one of the Magmas\\nwho happened to come back...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Yeah, so you are strong... But\\nthere’re a lot of us!\\n",
+            },
+        },
     },
 
     [330] = {
@@ -8784,6 +13514,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hah! Too bad for you!\\rIf you came earlier, you only\\nwould’ve had to battle the wimpy Team\\rMagma.\\rBut since you arrived now, you have\\nto take on us toughies!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urgh... I should’ve let you take on\\nTeam Magma first...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You don’t know anything! So why are\\nyou messing with us?\\n",
             },
         },
     },
@@ -8813,6 +13557,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You... We saw you at Mt. Chimney.\\rYou don’t belong to either Team, so\\nwhy would you be here?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "If you’re going to mess with anyone,\\nlet it be Team Magma...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Heh, it doesn’t matter! We bought\\nourselves some time!\\rThe Boss should have snatched what he\\nwas after!\\n",
+            },
+        },
     },
 
     [332] = {
@@ -8838,6 +13596,20 @@ const TrainerData sTrainerData[] = {
                 .level = 30,
                 .species = SPECIES_ZUBAT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, I know! You tried to join Team\\nMagma, but they wouldn’t have you!\\rWell, don’t think that we’ll let you\\njoin our Team Aqua!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "If you want to join Team Aqua that\\nbadly, we can consider it...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We have a great combination going\\nwith us members and our leader.\\n",
             },
         },
     },
@@ -8885,6 +13657,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "This mountain bows to you, but the\\norb is ours!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You think the tide turns here? It\\nonly rises!\\n",
+            },
+        },
     },
 
     [334] = {
@@ -8924,6 +13706,16 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_COMBUSKEN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You win. You know, I like having a\\nrival like you.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner never gives up, and\\nneither do I!\\n",
             },
         },
     },
@@ -8967,6 +13759,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We have both come a long way since\\nRoute 103!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here is the one who started it all\\nwith me!\\n",
+            },
+        },
     },
 
     [336] = {
@@ -9006,6 +13808,16 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_MARSHTOMP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You win. You know, I like having a\\nrival like you.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner never gives up, and\\nneither do I!\\n",
             },
         },
     },
@@ -9049,6 +13861,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We have both come a long way since\\nRoute 103!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here is the one who started it all\\nwith me!\\n",
+            },
+        },
     },
 
     [338] = {
@@ -9088,6 +13910,16 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_GROVYLE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You win. You know, I like having a\\nrival like you.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My partner never gives up, and\\nneither do I!\\n",
             },
         },
     },
@@ -9131,6 +13963,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We have both come a long way since\\nRoute 103!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here is the one who started it all\\nwith me!\\n",
+            },
+        },
     },
 
     [340] = {
@@ -9149,6 +13991,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_ZUBAT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When Team Magma has roll call, we get\\nimportant guarding assignments in the\\rorder that we line up.\\rThat’s why I’m stuck off in this\\ncorner. I’m always late to roll call!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m always late for training\\nsessions, too!\\rI hate to say it, but I’m wimpy...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Okay, I’ll try to put a little more\\neffort into things from now on...\\n",
             },
         },
     },
@@ -9171,6 +14027,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Our leader told us to dig into Mt.\\nChimney, so we dug and dug.\\rAnd in the course of digging, we came\\nacross something that blew our minds!\\rWhat did we find?\\rFuhahaha! I’ll tell you if you beat\\nme!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Arrgh! Taken down!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I won’t tell you after all. You’ll\\nfind out when you get there!\\rIt’d be better if you saved surprises\\nto the end, don’t you think?\\n",
+            },
+        },
     },
 
     [342] = {
@@ -9191,6 +14061,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What, what, what?\\rOnly Team Magma members are supposed\\nto be in here!\\rBut you’re not dressed in Team\\nMagma’s uniform...\\rYou rouse my suspicion! Battle with\\nme!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aiyiyi... My pride as a Team Magma\\nmember...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you suffer from chills, you should\\njoin Team Magma.\\n",
+            },
+        },
     },
 
     [343] = {
@@ -9209,6 +14093,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_NUMEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hold it right there!\\rYou don’t really expect me to keep my\\ntrap shut and let you waltz by me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ooh wow! I concede!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Maybe it would’ve been better if I\\ndid just let you go unchallenged...\\n",
             },
         },
     },
@@ -9238,6 +14136,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahah! An intruder!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Graaah!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ve already lost.\\rDo I really need to keep running\\naround in a circle?\\n",
+            },
+        },
     },
 
     [345] = {
@@ -9265,6 +14177,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, oh! An intruder!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Mutter...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Actually, I’m no expert at\\nbattling...\\n",
+            },
+        },
     },
 
     [346] = {
@@ -9283,6 +14209,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_DARUMAKA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I don’t have a bone to pick with you.\\nI’m just following orders!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I may have lost, but...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We dug up something beyond belief!\\nAnd, we got the Blue Orb!\\rAll that’s left is for our leader\\nto... Fufufu... Fwahahaha!\\n",
             },
         },
     },
@@ -9305,6 +14245,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I can’t stand heat. Maybe I should’ve\\njoined Team Aqua instead...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yeah, I really may not be right for\\nTeam Magma...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Don’t you get lonely for the sea\\nbeing in a place like this?\\n",
+            },
+        },
     },
 
     [348] = {
@@ -9323,6 +14277,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_KOFFING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You can hear tremors here sometimes.\\rCould it be the volcano rattling? Or\\nis it Grou...\\rWhoops! No, no, never mind!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re a fiery battler. Just like a\\nvolcano!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You just happened to win this time,\\nbut that doesn’t matter.\\rTeam Magma’s goal is about to be\\nreached!\\n",
             },
         },
     },
@@ -9345,6 +14313,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "One of our guys was freaking out that\\nhe lost his Magma Emblem...\\rWait a minute! Was it you who found\\nit?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m having trouble believing this...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m getting this feeling that our\\nplan is going to end in failure...\\n",
+            },
+        },
     },
 
     [350] = {
@@ -9363,6 +14345,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_ZUBAT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What did I do to deserve this guard\\nposting?\\rMy left ear is burning up!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m getting heat exhaustion...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Do you think it’s odd that we’re\\nwearing hoods in this magma-filled\\rvolcano?\\n",
             },
         },
     },
@@ -9385,6 +14381,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We joined so we can help our leader\\nachieve his fantastic vision.\\rI don’t care if you’re with Team Aqua\\nor if you’re just some kid passing\\rby.\\rNo one interferes with us and gets\\naway with it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, no! You’re not to be trusted at\\nall!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Listen to me. Team Magma is right!\\rDon’t listen to Team Aqua. Don’t\\nbelieve their lies!\\n",
+            },
+        },
     },
 
     [352] = {
@@ -9403,6 +14413,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_HOUNDOOM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I understand everything our leader\\nsays. But you know what? Doing stuff\\rlike digging up a super-ancient\\nPokémon and ripping off someone’s\\rMeteorite... I think we’re going a\\nlittle too far. What do you think?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yeah, I think we are doing something\\nwrong somehow.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You know, losing to you cleared my\\nmind.\\rThe next time I see our leader, I’m\\ngoing to ask him about what we do.\\n",
             },
         },
     },
@@ -9425,6 +14449,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I want to see Groudon, too, but they\\nwon’t let me see even its tail...\\rIt’s got me feeling really\\nfrustrated.\\rOh, no! I blabbed about Groudon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I guess it’s impossible to win if one\\ndoesn’t have a calm mind...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I wonder if Groudon even has a tail?\\n",
+            },
+        },
     },
 
     [354] = {
@@ -9445,6 +14483,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Fuhahaha! Soon! Very soon! Our grand\\nobjective will be achieved!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Grrr... I’ve come so far, but now\\nthis?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Maxie, sir! An intruder is headed\\nyour way!\\n",
+            },
+        },
     },
 
     [355] = {
@@ -9463,6 +14515,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_GRIMER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’re not finished yet! You’re not\\ngetting by me easily!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Was I that easy to knock down?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "C-come on, one more match...\\n",
             },
         },
     },
@@ -9497,6 +14563,24 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_KROKOROK,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "... ... ... Intruder found. You came\\nthis far alone? How strange. I would\\rlike to study you. Hold still.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You are... interesting. Target\\nlocked. I will analyze you again.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The leader is ahead. You are too\\nlate. ...Or are you? I want to see\\rwhat happens.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Ahahaha! Is this fun? Yes, I think\\nthis is fun!\\n",
             },
         },
     },
@@ -9544,6 +14628,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What makes you so adept at handling\\nPokémon?\\n",
+            },
+        },
     },
 
     [358] = {
@@ -9562,6 +14652,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_PURRLOIN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ayiyiyi! Suspicious character\\nspotted!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Grrrrr... I lost it!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I took the loss for the Team, but I\\ndid my job...\\n",
             },
         },
     },
@@ -9591,6 +14695,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you want to know the secret about\\nour Hideout, you have me to beat!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I can’t win at all...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Our Hideout’s secret?\\rWell, let’s just say... There’s a\\nsubmarine at the far end!\\rBut, by now... Kekekeke...\\n",
+            },
+        },
     },
 
     [360] = {
@@ -9611,6 +14729,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Fuel supply loaded A-OK! In-cruise\\nsnacks loaded A-OK!\\rNothing left to do but KO a pesky\\nmeddler!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I took a serious licking!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Humph! This was supposed to happen!\\rMy mission was to just hold you up!\\n",
+            },
+        },
     },
 
     [361] = {
@@ -9629,6 +14761,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_CORPHISH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Yawn... Keeping watch over the\\nHideout bores me. I’ll take you on.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yawn... Oh, I lost...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you scurry too much, other Team\\nAqua members might get you.\\n",
             },
         },
     },
@@ -9658,6 +14804,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey! You there!\\rWhich do you think is cooler? Team\\nAqua’s uniform or Team Magma’s?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost in a cool way...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you have a cool uniform, you look\\ngood even in a loss, don’t you think?\\n",
+            },
+        },
     },
 
     [363] = {
@@ -9676,6 +14836,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_SKRELP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wahahah, I grew weary of waiting! You\\nowe me a battle, too!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Tired of waiting... Lost and dazed...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Boss... Is this good enough?\\n",
             },
         },
     },
@@ -9698,6 +14872,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Warp panels, the Hideout’s pride and\\njoy!\\rYou’re clueless about where you are,\\naren’t you?\\rFluster and tire out the enemy, then\\nlower the boom! That’s our plan!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What’s wrong with you? You’re not\\ntired at all!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "That reminds me... I can’t remember\\nwhere I put the Master Ball.\\rIf I fail to guard it, our Boss will\\nchew me out...\\n",
+            },
+        },
     },
 
     [365] = {
@@ -9716,6 +14904,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_FRILLISH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When I joined Team Aqua, the first\\nthing I had to learn was how these\\rwarp panels connected.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was too occupied thinking about the\\nwarp panels...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ll have to learn about how I can\\nbattle more effectively...\\n",
             },
         },
     },
@@ -9752,6 +14954,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hehehe...\\rGot here already, did you? We\\nunderestimated you!\\rBut this is it!\\rI’m a cut above the Grunts you’ve\\nseen so far.\\rI’m not stalling for time. I’m going\\nto pulverize you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hehehe... So, I lost, too...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hehehe!\\rOur Boss has already gone on his way\\nto some cave under the sea!\\rIf you’re going to give chase, you’d\\nbetter search the big, wide sea\\rbeyond Lilycove.\\rBut will you find it then? Hehehe!\\n",
+            },
+        },
     },
 
     [367] = {
@@ -9779,6 +14995,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey, are you lost at sea?\\rIf you can beat my Pokémon, I can\\nserve as your pilot.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost my bearings in battle!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Many people lose their bearings at\\nsea.\\rIf you’re that sort, you should refer\\nto the Pokénav’s Map.\\n",
+            },
+        },
     },
 
     [368] = {
@@ -9797,6 +15027,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hm! You’re riding a Pokémon instead\\nof swimming yourself...\\rI am envious!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! I can’t...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m getting chilled... I’ve been in\\nthe water too long...\\rI wish I could ride a Pokémon like\\nyou...\\n",
             },
         },
     },
@@ -9819,6 +15063,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you just float in the sea like\\nthis, Pokémon come around to play.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, darn. I’ve gone and lost.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "While swimming, I noticed that some\\nPokémon attack, and some just watch.\\rI guess Pokémon have personalities of\\ntheir own.\\n",
+            },
+        },
     },
 
     [370] = {
@@ -9837,6 +15095,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_MARILL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m growing bored of swimming... How\\nabout a battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I had no idea that you were this\\nstrong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "All the effort you put in must have\\nmade you this strong.\\n",
             },
         },
     },
@@ -9866,6 +15138,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Fufufufu... I dive deep underwater to\\ngo deep under cover. Plumbing the\\rdepths is where I excel!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Glub, glub, glub... I’m sinking...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I have it on good authority that\\nthere’s a Dive spot around here.\\rIt gives me the urge to go deep\\nagain...\\n",
+            },
+        },
     },
 
     [372] = {
@@ -9893,6 +15179,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Lila: Sigh...\\rHere I am in the sea, but who’s with\\nme? My little brother!\\rLet’s battle so I won’t have to dwell\\non that!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Lila: Roy! It’s your fault we lost!\\nYou’re in for it later!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Lila: Sigh...\\rIf only it wasn’t my little brother\\nnext to me, but a nice boyfriend...\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Lila: You’re planning to battle us?\\nNot unless you have two Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Roy: My big sister is tough at\\nPokémon!\\rDon’t cry when you lose!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Roy: Uh-oh... My big sister will chew\\nme out...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Roy: My big sister is really scary\\nwhen she gets angry.\\rThat’s why she doesn’t have a\\nboyfriend.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Roy: Did you want to battle us? Bring\\ntwo Pokémon, then.\\n",
+            },
+        },
     },
 
     [373] = {
@@ -9911,6 +15231,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_GYARADOS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Here I am swimming by my lonesome on\\nthis wide, beautiful sea.\\rThere’s no other word for it. This is\\npathetic!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m feeling blue. Blue as the sky...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I should chat up lady Swimmers and\\ninvite them on a long swim.\\n",
             },
         },
     },
@@ -9933,6 +15267,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m not going to lose to some surfer\\nTrainer.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’ve only got sweat in my eyes! I am\\nnot crying!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You can find pretty colored shards of\\nthings around here.\\n",
+            },
+        },
     },
 
     [375] = {
@@ -9951,6 +15299,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_KIRLIA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Battles hinge on the strength of your\\nspirit! The weak-spirited will never\\rwin!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost! I must temper my spirit\\nagain!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The indecisive lose. That’s my\\nwarning to you.\\n",
             },
         },
     },
@@ -9973,6 +15335,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Let me see your talent!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You possess spectacular talent!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If there are prodigies in the world,\\nthen our Gym Leaders are them!\\rHowever, you may be even more\\ntalented than them...\\n",
+            },
+        },
     },
 
     [377] = {
@@ -9991,6 +15367,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_GIRAFARIG,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Fufufufu... Watch me levitate a Poké\\nBall telekinetically!\\rWrooooooooaaaar! ... ... ... ... ...\\n... ...\\rSometimes, I’m out of sync...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My Pokémon battling skills are out of\\nsync, too!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A Poké Ball was too heavy to lift\\npsychically. But this dust bunny...\\rWhoooooooooooooooh! ... ... ... ...\\n... ...\\rNo, I’m not cheating! I didn’t blow\\non it! Honestly!\\n",
             },
         },
     },
@@ -10013,6 +15403,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When you lose to me, don’t be too\\nhard on yourself.\\rIt’s not that you’re weak--I’m just\\ntoo strong!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re just too strong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m not going to get down on myself\\nfor losing. I just need to train\\rharder.\\rPositive thinking--that’s my strong\\npoint!\\n",
+            },
+        },
     },
 
     [379] = {
@@ -10031,6 +15435,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_XATU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I see it... I see your future...\\rIf you can beat me, I will tell you\\nyour future!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I surrender!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You will wage a terrifically intense\\nbattle with our Gym Leaders...\\rThe result... You won’t hear it from\\nme!\\n",
             },
         },
     },
@@ -10053,6 +15471,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The roads you have traveled... What\\nyou have experienced...\\rCome at me with everything you’ve\\nlearned!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’ve traveled a path of greatness!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A bright future awaits those who have\\nworked diligently.\\rFor those who lazed idly, there is\\nonly despair at the end.\\rWhat goes around comes around...\\n",
+            },
+        },
     },
 
     [381] = {
@@ -10071,6 +15503,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_MEDITITE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Even at the risk of life, I will win\\nthis battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What you do... It horrifies me...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "How dare you beat me...\\rIt won’t be my fault if something\\nhorrible befalls you...\\n",
             },
         },
     },
@@ -10093,6 +15539,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hohoho.\\rYou need me to show you how tenacious\\nthe Psychic type can be.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! My, my! Your battle style is\\nfantastic!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I... I don’t let defeat rattle m-me,\\nhowever b-badly.\\n",
+            },
+        },
     },
 
     [383] = {
@@ -10111,6 +15571,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_SIGILYPH,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’re not getting through to the\\nend! Not if I can help it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "How could you be so ludicrously\\nstrong?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Humph! You may be strong, but you’re\\nnot suitable for the Psychic type!\\rThe way you battle is somehow brutal!\\n",
             },
         },
     },
@@ -10133,6 +15607,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I may be past my prime, but I suggest\\nyou not patronize me.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ah, you overflow with the power of\\nyouth!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It seems that I could not overcome\\nyour youthful energy.\\n",
+            },
+        },
     },
 
     [385] = {
@@ -10153,6 +15641,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wroooar! Have a taste of my super\\nPokémon hard-battling power!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! Done in!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "All right! I think I’ll develop a\\nspecial invincible Pokémon power\\rnext.\\n",
+            },
+        },
     },
 
     [386] = {
@@ -10171,6 +15673,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_DUOSION,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Let me show you a perfectly awful,\\nhorrifying time!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "N-nooooo!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your vitality is contagious! Get away\\nfrom me quickly!\\n",
             },
         },
     },
@@ -10240,6 +15756,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Tate: Hehehe... Were you surprised?\\rLiza: Fufufu... Were you surprised?\\rTate: That there are two Gym Leaders?\\nLiza: That there are two Gym Leaders?\\rTate: We’re twins! Liza: We’re twins!\\rTate: We don’t need to talk\\nbecause... Liza: We can each\\rdetermine what...\\rTate: The other is thinking... Liza:\\nAll in our minds!\\rTate: This combination of ours...\\nLiza: Can you beat it?\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Tate: What?! Our combination... Liza:\\nWas shattered!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Tate: Looks like the bond between you\\nand your Pokémon is far stronger than\\rthe bond that we share as twins.\\rLiza: You will become even stronger!\\nWe’ve battled you, so we know.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Tate: Hehehe... Were you surprised?\\rLiza: That there are two Gym Leaders?\\rTate: Oops, you have only one...\\nLiza: Pokémon that can battle.\\rTate: We can’t battle that way!\\rLiza: If you want to challenge us,\\nbring some more Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Tate: Hehehe... Were you surprised?\\rLiza: Fufufu... Were you surprised?\\rTate: That there are two Gym Leaders?\\nLiza: That there are two Gym Leaders?\\rTate: We’re twins! Liza: We’re twins!\\rTate: We don’t need to talk\\nbecause... Liza: We can each\\rdetermine what...\\rTate: The other is thinking... Liza:\\nAll in our minds!\\rTate: This combination of ours...\\nLiza: Can you beat it?\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Tate: It can’t be helped. You’ve\\nwon... Liza: So, in recognition, take\\rthis.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Tate: Looks like the bond between you\\nand your Pokémon is far stronger than\\rthe bond that we share as twins.\\rLiza: You will become even stronger!\\nWe’ve battled you, so we know.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Tate: Hehehe... Were you surprised?\\rLiza: That there are two Gym Leaders?\\rTate: Oops, you have only one...\\nLiza: Pokémon that can battle.\\rTate: We can’t battle that way!\\rLiza: If you want to challenge us,\\nbring some more Pokémon.\\n",
+            },
+        },
     },
 
     [388] = {
@@ -10258,6 +15808,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_TENTACRUEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I heard you approaching, so I hung\\naround for you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I surrender!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Sound travels faster in water than it\\ndoes through air.\\n",
             },
         },
     },
@@ -10280,6 +15844,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey, there! Check out my sweet\\nPokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I floundered...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I was blown away by Horsea’s charm,\\nso I started swimming, too.\\n",
+            },
+        },
     },
 
     [390] = {
@@ -10300,6 +15878,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m tired of swimming. Are you up for\\na battle with me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re too much!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Whew... Which way is it to Mossdeep\\nCity?\\n",
+            },
+        },
     },
 
     [391] = {
@@ -10318,6 +15910,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_SEAKING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "How would you like to take on the\\nWater-type Pokémon I raised?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Lost it...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your power... You’re the real deal.\\nI’m amazed!\\n",
             },
         },
     },
@@ -10347,6 +15953,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahoy! I’m a buff, tough Sailor! I’ve\\nbraved the world’s seas!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gwrroooar! I couldn’t win!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The tide ebbs and flows inside the\\nShoal Cave.\\rBy the way, it’s about six hours from\\nhigh tide to low tide. Did you know?\\n",
+            },
+        },
     },
 
     [393] = {
@@ -10372,6 +15992,40 @@ const TrainerData sTrainerData[] = {
                 .level = 35,
                 .species = SPECIES_NUMEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Kim: A funny old man lives in the\\nShoal Cave. Someone told me. Are you\\rgoing to see him, too?\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Kim: I thought we would win.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Kim: A funny old man lives in the\\nShoal Cave, doesn’t he?\\rLet’s go see him, Iris!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Kim: No, no, no! You need two\\nPokémon, or it’s just no good!\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Iris: Kim, can you tell me what we’re\\nlooking for out here?\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Iris: Oh, we came sort of close.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Iris: Kim, are we really going into\\nthe Shoal Cave? We’ll get all wet.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Iris: Oh, we could never, ever do\\nanything like a 2-on-1 battle.\\n",
             },
         },
     },
@@ -10401,6 +16055,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Why would a Birdkeeper like me come\\nout to the sea?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Okay. I’ll tell you why I’m here.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I put a message in a bottle and put\\nit out to sea.\\rI’m sure that a girl Swimmer will\\nfind it!\\n",
+            },
+        },
     },
 
     [395] = {
@@ -10426,6 +16094,20 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_MACHAMP,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey! Was it you throwing garbage into\\nthe sea?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you weren’t throwing trash into\\nthe sea.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I found an unsightly bottle bobbing\\nin the waves earlier.\\rIt angers me that someone would\\npollute the sea!\\n",
             },
         },
     },
@@ -10455,6 +16137,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "As promised, we’ve come for the\\nrocket fuel!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ran out of fuel...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Don’t think you’re on a roll just\\nbecause you’ve beaten me!\\n",
+            },
+        },
     },
 
     [397] = {
@@ -10475,6 +16171,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We gave you fair warning! There’s\\nnothing sneaky about us!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Grrr... We should’ve used sneaky\\ntreachery...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Okay, I get it already! The next\\ntime, we’ll come unannounced.\\n",
+            },
+        },
     },
 
     [398] = {
@@ -10493,6 +16203,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_BALTOY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The rocket fuel the Space Center has\\nin storage--that’s what we’re after.\\rWe mean to take every last bit of it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Please, can you spare some fuel? Even\\na chintzy cup will do!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "What are we going to do with the\\nrocket fuel?\\rHow would I know? Ask our leader\\nupstairs!\\n",
             },
         },
     },
@@ -10529,6 +16253,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ack! Ack! Aaack!\\n",
+            },
+        },
     },
 
     [400] = {
@@ -10547,6 +16277,12 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_KOFFING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost! But!\\n",
             },
         },
     },
@@ -10569,6 +16305,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lost, too! But!\\n",
+            },
+        },
     },
 
     [402] = {
@@ -10587,6 +16329,12 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_BALTOY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "We should’ve taken a break... That’s\\nwhat we should’ve done...\\n",
             },
         },
     },
@@ -10621,6 +16369,16 @@ const TrainerData sTrainerData[] = {
                 .level = 40,
                 .species = SPECIES_WEEZING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "No! The mission... I cannot fail the\\nboss again...\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Hehehe! Do you think this ends here?\\n",
             },
         },
     },
@@ -10672,6 +16430,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Impossible. Were all my calculations\\nwrong?\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "I will not be stopped! The land must\\ngrow!\\n",
+            },
+        },
     },
 
     [405] = {
@@ -10690,6 +16458,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_GYARADOS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Swimming is a full-body workout! You\\nwill get fit!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I admit it! You win!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Thanks to my daily swimming\\nroutine... Look! Feast your eyes on\\rthis physique!\\n",
             },
         },
     },
@@ -10726,6 +16508,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This towering white mountain of rock\\nis Sootopolis City.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was done in?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can’t find the entrance to\\nSootopolis. Where could it be?\\n",
+            },
+        },
     },
 
     [407] = {
@@ -10753,6 +16549,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ufufufufu! I’m a mermaid!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My fantasy burst as if it were a\\nbubble! Blub, blub, blub...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You thrashed me... I want to\\ndisappear in a wave of despair...\\n",
+            },
+        },
     },
 
     [408] = {
@@ -10771,6 +16581,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_FINNEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hello, kiddo! Want a battle with me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, noooooh!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I love frolicking with Pokémon in the\\nsea like this!\\n",
             },
         },
     },
@@ -10793,6 +16617,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I couldn’t even swim last year, but\\nnow I’m a decent Swimmer.\\rI think I’m capable of anything now.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Sheesh, getting greedy didn’t do a\\nthing for me.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you practice at something, you\\nwill get better at it.\\rYou’re young--don’t be afraid to try\\nall sorts of things!\\n",
+            },
+        },
     },
 
     [410] = {
@@ -10811,6 +16649,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If seawater gets up your nose,\\ndoesn’t it feel terrible?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ack! Why, you... Glub!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Ooh, I choked on some water! It’s\\nbitter! It’s salty!!\\n",
             },
         },
     },
@@ -10840,6 +16692,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m throwing my whole heart into\\nthis!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You had more heart!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I need to cool down now... I think\\nI’ll go for a dive.\\n",
+            },
+        },
     },
 
     [412] = {
@@ -10865,6 +16731,20 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Check out this sculpted body! I’m\\nmore cut than a Black Belt!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoops! Too strong! Not bad! Not bad\\nat all!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Losing to you stimulated my senses!\\nI’ll train myself and Pokémon harder!\\n",
             },
         },
     },
@@ -10894,6 +16774,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I can see it in your face. You want\\nto challenge me.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Awawawawawa...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A well-played match leaves me feeling\\nrefreshed and serene.\\n",
+            },
+        },
     },
 
     [414] = {
@@ -10919,6 +16813,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Do you have a rival whom you just\\nhate to lose against?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Arrrgh! I hate losing!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If you have a rival, don’t you get\\nthe feeling that you have to keep\\rgetting better?\\n",
             },
         },
     },
@@ -10955,6 +16863,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Through fishing, I have attained a\\nstate of becalmed serenity...\\rPlease, allow me to demonstrate...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Though I have lost, my heart remains\\ncalm...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It matters not that I catch nothing.\\nThe line remains in the water...\\n",
+            },
+        },
     },
 
     [416] = {
@@ -10980,6 +16902,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_TENTACRUEL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Whoops! Don’t tell me I snagged a\\nSurfing Pokémon?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I can’t keep up!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’d be a handful if I hooked your\\ntough Pokémon!\\n",
             },
         },
     },
@@ -11016,6 +16952,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Well, hey! This is a match between a\\nPokémon fan and a fishing buff!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "No! My line’s all tangled! The\\nparty’s over!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My fishing line’s doing a dance! The\\ntangle tango! Hahaha, snarl!\\n",
+            },
+        },
     },
 
     [418] = {
@@ -11041,6 +16991,20 @@ const TrainerData sTrainerData[] = {
                 .level = 32,
                 .species = SPECIES_SKARMORY,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Bird Pokémon have excellent vision.\\nThey spot prey from great heights.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whew... I give up.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There’re lots of diving spots in the\\nsea around here.\\rYou can spot them easily from the sky\\nbecause of their darker color.\\n",
             },
         },
     },
@@ -11072,6 +17036,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We should have a slow and methodical\\nmatch.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You didn’t give me the chance to do\\nany strategizing.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "When I’m surrounded by the blue sea\\nand sky, it feels as if time slows\\rdown.\\n",
+            },
+        },
     },
 
     [420] = {
@@ -11090,6 +17068,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_GURDURR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Run in your bare feet. That will\\ntoughen up your soles!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Yowch! I got a pebble under a\\ntoenail!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Going barefoot feels great. But your\\nRunning Shoes are cool, too.\\n",
             },
         },
     },
@@ -11112,6 +17104,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We don’t need a kid around! Go on\\nhome already!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I want to go home...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I want to get a promotion so I can\\nboss around the Grunts...\\n",
+            },
+        },
     },
 
     [422] = {
@@ -11130,6 +17136,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_CARVANHA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "That submarine... It’s tiny inside.\\nI’m sore all over!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Losing makes me sore!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "That submarine we jacked, man, it’s\\nbrutal as a ride. It’s way too tight\\rin there!\\n",
             },
         },
     },
@@ -11159,6 +17179,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "For our dream to become real, we need\\nthe power of Pokémon.\\rBut meddlers like you use the power\\nof Pokémon to mess with us even at a\\rplace like this!\\rLife just doesn’t work the way we\\nneed it to!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gwah!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You know, we don’t dare question the\\nmotives of our leader.\\rBut here you are, just some punk,\\ngoing up against our Boss.\\rMaybe... You must be something...\\n",
+            },
+        },
     },
 
     [424] = {
@@ -11179,6 +17213,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Who are you? Where did you come in\\nfrom?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Lost it...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can’t find the way out!\\rI’m not afraid. Don’t get me wrong!\\n",
+            },
+        },
     },
 
     [425] = {
@@ -11197,6 +17245,20 @@ const TrainerData sTrainerData[] = {
                 .level = 36,
                 .species = SPECIES_CRAWDAUNT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Who are you? Where do you think\\nyou’re going?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I failed to win!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My partner forgot the map in that\\nsubmarine!\\rHow’s that for being useless?\\n",
             },
         },
     },
@@ -11231,6 +17293,20 @@ const TrainerData sTrainerData[] = {
                 .level = 37,
                 .species = SPECIES_SHARPEDO,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ahahahaha!\\rHow did you manage to get here\\nwithout a submarine? What an\\rimpressive child!\\rBut... It won’t do to have you\\nmeddling about here.\\rAnd, I do want payback for what\\nhappened at the Weather Institute...\\rI’m going to give you a little taste\\nof pain! Resign yourself to it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ahahahaha!\\rOuch!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Ahahahaha! You’re so darn strong.\\rIt’s terribly disappointing that\\nyou’re not a Team Aqua member.\\rYou could have enjoyed the fabulous\\nworld our Boss has promised as one of\\rus...\\n",
             },
         },
     },
@@ -11282,6 +17358,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What?! I lost to a mere child like\\nyou?!\\n",
+            },
+        },
     },
 
     [428] = {
@@ -11300,6 +17382,20 @@ const TrainerData sTrainerData[] = {
                 .level = 40,
                 .species = SPECIES_LUVDISC,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll show you the sublime techniques\\nI learned from our Leader Juan!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Please forgive me, Juan...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Watch what happens if you crack all\\nthe floor tiles.\\n",
             },
         },
     },
@@ -11329,6 +17425,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You came all the way here, but you\\nwon’t get to see Juan.\\rNot if you lose to me, you won’t!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re strong! I was fooled by your\\ncute looks!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You might be good enough to avoid\\nbeing wiped out in one hit by Juan.\\n",
+            },
+        },
     },
 
     [430] = {
@@ -11347,6 +17457,20 @@ const TrainerData sTrainerData[] = {
                 .level = 40,
                 .species = SPECIES_LUMINEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Giggle... Your grim look is so\\ncharming.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, dear. I went much too easy on\\nyou.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You couldn’t lay a finger on Juan,\\nI’m sure. Giggle...\\n",
             },
         },
     },
@@ -11369,6 +17493,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I should teach you how harsh battles\\ncan be.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh. You’re strong.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ll tell you something good.\\rIf you want to reach Juan, you need\\nto walk on each floor tile once.\\n",
+            },
+        },
     },
 
     [432] = {
@@ -11387,6 +17525,20 @@ const TrainerData sTrainerData[] = {
                 .level = 40,
                 .species = SPECIES_AZUMARILL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Pokémon Gym of the highest level\\nin the Hoenn region...\\rThat’s the Sootopolis Gym.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What a high level you are!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Rather than being satisfied by being\\nin a strong Gym, I imagine training\\rin other places will make you\\nstronger. But above all, it looks\\rmore fun.\\n",
             },
         },
     },
@@ -11423,6 +17575,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I train my Pokémon together with\\nJuan.\\rDon’t think I’m a pushover.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was beaten...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think you have potential. Why don’t\\nyou stay and train with us?\\n",
+            },
+        },
     },
 
     [434] = {
@@ -11448,6 +17614,20 @@ const TrainerData sTrainerData[] = {
                 .level = 39,
                 .species = SPECIES_SHARPEDO,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "A graceful glide across the ice while\\ncrossing no lines...\\rA Trainer putting on that performance\\nwould be elegantly beautiful!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Well, excuse me?!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "This is really obvious, but how\\nstrong you are as a Trainer has\\rnothing to do with how young or old\\nyou are.\\n",
             },
         },
     },
@@ -11487,6 +17667,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When I’m with my Pokémon, the time\\nflies by before you can say, “Oops!”\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oops!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I wish I could forget about lost\\ncauses before I can manage an “Oops!”\\n",
+            },
+        },
     },
 
     [436] = {
@@ -11516,6 +17710,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I can battle with really rare Pokémon\\nif you’d like.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, there now! Did you have a good\\nlook at my Pokémon?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I came to this Gym because Juan\\npraised me for my darling Pokémon.\\rOh, if only I’d met Juan years ago\\nwhen I was younger...\\n",
+            },
+        },
     },
 
     [437] = {
@@ -11543,6 +17751,20 @@ const TrainerData sTrainerData[] = {
                 .species = SPECIES_LUVDISC,
                 .item = ITEM_NUGGET,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The sight of Juan conducting a\\nbattle...\\rThe very beauty of it compelled me to\\nbecome a Trainer.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You battled with more beauty than I\\ncould muster...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The grace you bring to battle is\\nfabulous.\\rOh... I’m so fortunate to have found\\nPokémon.\\n",
             },
         },
     },
@@ -11612,6 +17834,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Bravo! Your battling has the grace of\\nfalling water.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "The finale approaches. Let us make it\\nbeautiful!\\n",
+            },
+        },
     },
 
     [439] = {
@@ -11632,6 +17864,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ever Grande City is still a long ways\\naway...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My first victory seems to be far\\naway, too...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My whole life has been about losing,\\nbut I will never give up!\\n",
+            },
+        },
     },
 
     [440] = {
@@ -11650,6 +17896,20 @@ const TrainerData sTrainerData[] = {
                 .level = 35,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You have to swim, cycle, and then run\\na marathon in a triathlon.\\rIt’s a grueling race that consists of\\nthree events.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "A Pokémon battle is grueling, too...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I have to ride a Bike next, but...\\nI’m about to throw in the towel...\\n",
             },
         },
     },
@@ -11679,6 +17939,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "We’ve been working so hard to mount a\\nPokémon League challenge...\\rWe can’t afford to lose now!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! How could this happen?!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "After all I’ve done to get here, I\\nwon’t give up after one setback.\\n",
+            },
+        },
     },
 
     [442] = {
@@ -11704,6 +17978,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_NOSEPASS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "There is no stronger Trainer than I!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This can’t be!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There probably is no stronger Trainer\\nthan you!\\n",
             },
         },
     },
@@ -11740,6 +18028,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I want to visit Ever Grande, so I\\ncaught myself a Pokémon that knows\\rthe move Waterfall to crest the\\nfalls.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m crestfallen!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Awww, phooey!\\rMy Pokémon knows Waterfall, but I\\ndon’t have the Sootopolis Gym Badge!\\n",
+            },
+        },
     },
 
     [444] = {
@@ -11760,6 +18062,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’re looking awfully tough. I\\nwonder if I can win?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ouch! I guess it was impossible to\\nwin.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There are tough Trainers galore\\naround Ever Grande.\\rDo you think I may be out of my\\nleague?\\n",
+            },
+        },
     },
 
     [445] = {
@@ -11778,6 +18094,20 @@ const TrainerData sTrainerData[] = {
                 .level = 35,
                 .species = SPECIES_LUMINEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The sunlight seems to be more harsh\\nin this area.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I couldn’t see very well because of\\nthe sun’s glare.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I should go back soon. I need to\\nreapply my sunscreen.\\n",
             },
         },
     },
@@ -11807,6 +18137,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is my first triathlon. I’m all\\ntense and nervous!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wroooaaar! I failed to win!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If I’m all tensed up, I won’t be able\\nto give it my all.\\n",
+            },
+        },
     },
 
     [447] = {
@@ -11832,6 +18176,20 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m in the middle of a triathlon,\\nbut, sure, why don’t we battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I was sure I’d win!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Do you know what’s the greatest thing\\nabout triathlons?\\rTesting the limits of your own\\nstrength and endurance against Mother\\rNature!\\n",
             },
         },
     },
@@ -11861,6 +18219,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Say hey, hey! Let’s get on with it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Beat, I’m beaten. That’s it, done!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There’s nothing for a loser. Time for\\nme to beat it home.\\n",
+            },
+        },
     },
 
     [449] = {
@@ -11879,6 +18251,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_CHINCHOU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What’s the hurry? Let’s take it slow\\nand easy.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, my. I wanted to relax a little\\nmore...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Don’t you hate making mistakes when\\nyou’re in a rush?\\rThat’s why I try to take things\\nslowly.\\n",
             },
         },
     },
@@ -11901,6 +18287,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Surfing isn’t as easy as it seems,\\nisn’t that right?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Winning sure isn’t easy.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You have your sights on the Pokémon\\nLeague? Keep at it!\\n",
+            },
+        },
     },
 
     [451] = {
@@ -11919,6 +18319,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_GYARADOS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What a surprise! I didn’t expect to\\nsee a Trainer out in the sea.\\rI think we should battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This kid’s awfully tough...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Your eyes have that look of someone\\nwho’s experienced harsh challenges\\rand won. It suits you well!\\n",
             },
         },
     },
@@ -11948,6 +18362,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "In the deep blue sea, my shattered\\nblue heart finds comfort among waves.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Like the vast blue sea, the world of\\nPokémon spans depths beyond belief.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The world’s children dream of one day\\nbecoming the Pokémon Champion.\\n",
+            },
+        },
     },
 
     [453] = {
@@ -11975,6 +18403,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Floating on the open sea like this...\\nIt’s peaceful.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I needed to be a little less\\npeaceful!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Swimming and battling like this...\\nI’m one happy guy...\\n",
+            },
+        },
     },
 
     [454] = {
@@ -11993,6 +18435,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_PELIPPER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The sea is teeming with Pokémon. It’s\\nnot easy swimming, I tell you.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Pokémon raised by Trainers are\\nseriously tough...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Gasp... Gasp... I’m wiped out...\\rThe going’s easy. It’s the leaving\\nthat’s the hard part.\\rWill I have any energy left to make\\nthe return trip?\\n",
             },
         },
     },
@@ -12022,6 +18478,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The sea... The sea... The sea... The\\nsea as far as these eyes can see! I’m\\rsick and tired of the sea!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Bleah!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Bored I am by the sea, but swim I\\nmust.\\rI’m a born swimmer! That’s what I am.\\n",
+            },
+        },
     },
 
     [456] = {
@@ -12042,6 +18512,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hi, sweetie, wait! We should battle,\\nyou and I!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re tough in spite of the way you\\nlook!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Did you see a guy over there who\\nwhines that he’s bored of the sea?\\rThat’s all talk. He’s hopelessly in\\nlove with the sea!\\n",
+            },
+        },
     },
 
     [457] = {
@@ -12060,6 +18544,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_LUMINEON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Why do men love bathing suits so\\nmuch?\\rThey all ogle me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’m out of my depth!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Maybe it’s not my bathing suit that\\nmakes men look. It must be my beauty!\\n",
             },
         },
     },
@@ -12089,6 +18587,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Reli: We’ll work together as siblings\\nto take you on!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Reli: We couldn’t win even though we\\nworked together...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Reli: The people of Pacifidlog are\\ntogether with the sea and Pokémon\\rfrom the time they are born.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Reli: You don’t have two Pokémon? We\\ncan’t enjoy a battle, then.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Ian: I’m doing my best together with\\nmy sis!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Ian: I did my best with my sis, but\\nwe still couldn’t win...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Ian: You know how Pacifidlog is a\\nfloating town?\\rSo, wherever there is the sea, that’s\\na part of Pacifidlog!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Ian: If you have two Pokémon, we’ll\\ntake you on!\\n",
+            },
+        },
     },
 
     [459] = {
@@ -12107,6 +18639,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_STARYU,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "If you can beat me, I’ll give you\\nsome great information!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh? Did I lose?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There is an odd place nearby. There’s\\na huge tower there. Why don’t you go\\rtake a look?\\n",
             },
         },
     },
@@ -12129,6 +18675,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The people of Pacifidlog are a\\npeaceful bunch.\\rThey never get angry. That goes for\\nme, too.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oops!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Tch! ...Oh, wait. I’m not angry.\\nHonestly!\\rBut, boy, you’re strong! Hahaha!\\n",
+            },
+        },
     },
 
     [461] = {
@@ -12149,6 +18709,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I used to catch colds all the time as\\na kid, but I became totally fit after\\rI started swimming.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I crave more power...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Trainers travel the fields and\\nmountains, so they must be fit, too.\\n",
+            },
+        },
     },
 
     [462] = {
@@ -12167,6 +18741,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_AZUMARILL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I try not to swim where the currents\\nare too strong.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, please, no!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If I get swept away, I’ll lose all my\\nsense of place...\\n",
             },
         },
     },
@@ -12224,6 +18812,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Win or lose, you’ll never know until\\nyou try!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waah! I sank in defeat!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I never battle when I know I’ll win.\\nI like to battle at the razor’s edge\\rof victory and defeat!\\n",
+            },
+        },
     },
 
     [464] = {
@@ -12242,6 +18844,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_HARIYAMA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I contemplate Pokémon 24 hours a day.\\nHow could you possibly beat me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I lose. I will concede defeat.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Urggh... You’re a Pokémon fanatic,\\naren’t you?\\rYou must contemplate Pokémon 24 hours\\na day, don’t you?\\n",
             },
         },
     },
@@ -12271,6 +18887,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Now where could my wife have gone?\\nI’m always with her. I wonder if I\\rcan win on my own.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ah, I see that I couldn’t manage to\\nwin on my own after all.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My wife must be looking for me. I’d\\nbest go find her right away.\\n",
+            },
+        },
     },
 
     [466] = {
@@ -12296,6 +18926,20 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_CAMERUPT,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I liked training here by myself. It’s\\nawful that all these people came!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Okay! I won’t complain about other\\npeople being here.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I suppose I can partner up with that\\nold man and challenge that other\\rteam.\\n",
             },
         },
     },
@@ -12325,6 +18969,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Someone’s been watching me intently.\\nWas it you?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! That’s pretty strong, all right!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can’t shake this feeling that\\nsomeone’s watching me.\\rI can’t concentrate!\\n",
+            },
+        },
     },
 
     [468] = {
@@ -12352,6 +19010,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m always with my husband, but I can\\nwin even without him.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, I guess I wasn’t good enough.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "That young man over there looks just\\nlike my husband when he was young.\\rHe’s making me blush!\\n",
+            },
+        },
     },
 
     [469] = {
@@ -12372,6 +19044,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Did the currents carry you here, too?\\nThis must have been fated. Let’s\\rbattle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Strong! Too much so!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s just my luck that a tough\\nTrainer like you would drift here...\\rI must be cursed...\\n",
+            },
+        },
     },
 
     [470] = {
@@ -12390,6 +19076,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_SEAKING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve led a life of woe and misery...\\nI’ve been cast away, and this is\\rwhere I’ve drifted...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Another loss...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A life adrift... I don’t want it\\nanymore!\\n",
             },
         },
     },
@@ -12419,6 +19119,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Welcome! I’ve been expecting you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "No! Please!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A strong child Trainer... That’s so\\nannoying!\\n",
+            },
+        },
     },
 
     [472] = {
@@ -12446,6 +19160,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I want to win like everyone else, but\\nI won’t raise Pokémon like everyone\\relse.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Darn it! My way is still too slack!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s way more fun to do things the\\nway I want than to be like everybody\\relse. I mean, that’s obvious!\\n",
+            },
+        },
     },
 
     [473] = {
@@ -12464,6 +19192,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_TROPIUS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I came all the way out here with my\\nBird Pokémon.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You... You’re stunningly cool!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’d like to go back to Fortree, but\\nI’ve grown to like this place, too.\\n",
             },
         },
     },
@@ -12493,6 +19235,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I must have battled thousands of\\ntimes. I’ve lost count.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I may have lost thousands of times,\\nbut a loss still stings.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Keep at this, youngster. So you can\\nbecome like my husband and me.\\n",
+            },
+        },
     },
 
     [475] = {
@@ -12520,6 +19276,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Young people are too happy to go with\\nthe flow. They’re without direction.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You have a firm sense of purpose.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Don’t let others lead you astray.\\nDon’t lose direction as you grow\\rolder.\\n",
+            },
+        },
     },
 
     [476] = {
@@ -12538,6 +19308,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_GYARADOS,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Even those Pokémon that can swim are\\ncarried along by the rapid currents.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aiyeeeeh!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think Pokémon enjoy the\\nfast-running currents around these\\rparts.\\n",
             },
         },
     },
@@ -12569,6 +19353,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Luvdisc are looking for a fun\\nmatch. Will you join us?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oopsie!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There’s a collector who’s after the\\nScales of Luvdisc.\\n",
+            },
+        },
     },
 
     [478] = {
@@ -12596,6 +19394,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Okeydokey! That’s enough rest, gang!\\nIt’s time for a match!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Tuckered out again...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "My Bird Pokémon get tired quickly\\nafter a long flight...\\n",
+            },
+        },
     },
 
     [479] = {
@@ -12614,6 +19426,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_BAGON,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The savage tide in this area serves\\nto make us stronger than ever.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I willingly concede defeat.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We will return for more training at\\nMeteor Falls.\\rIf you’d like, you should go, too. It\\nwill definitely toughen you up!\\n",
             },
         },
     },
@@ -12643,6 +19469,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’re a Pokémon Trainer. No need for\\nwords. We battle now.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "... ... ... ... ... ... ... ... ...\\n... ... ...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It was I who challenged you, and yet\\nI lost. I am deeply shamed...\\n",
+            },
+        },
     },
 
     [481] = {
@@ -12661,6 +19501,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_WAILMER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Listen, have you seen another Sailor\\naround here?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Now, that’s something!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Our boat drifted out to sea.\\rMy buddy’s a timid fellow, so I’m\\nworried about him.\\n",
             },
         },
     },
@@ -12690,6 +19544,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon can’t be taken down\\neasily!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re kidding! Explain how I lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Haha! You won, all right!\\rI’ll work my way back up by taking on\\nTrainers I happen to meet!\\n",
+            },
+        },
     },
 
     [483] = {
@@ -12708,6 +19576,20 @@ const TrainerData sTrainerData[] = {
                 .level = 34,
                 .species = SPECIES_MANECTRIC,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Can your Pokémon dodge our\\nlightning-quick attacks?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I never knew such a technique\\nexisted! You’ve defeated us\\rthoroughly.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I haven’t lost my passion for speed.\\nI will try harder.\\n",
             },
         },
     },
@@ -12735,6 +19617,20 @@ const TrainerData sTrainerData[] = {
                 .level = 33,
                 .species = SPECIES_SPHEAL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "O-our boat! The tide carried it away!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Awawawawah! Please, stop! Please!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "If we can’t Surf, how are we supposed\\nto get home?\\rActually, I know a fainted Pokémon\\ncan still Surf, but it feels wrong.\\n",
             },
         },
     },
@@ -12769,6 +19665,20 @@ const TrainerData sTrainerData[] = {
                 .level = 29,
                 .species = SPECIES_PELIPPER,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Want to determine how strong you are?\\nI’ll be the test!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You passed with flying colors!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "To best even me... Your strength is\\nmarvelous!\\n",
             },
         },
     },
@@ -12819,6 +19729,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You seem to have a big collection of\\nGym Badges.\\rLet me see if you’re actually worthy\\nof those Badges!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, you’re worthy, all right!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You did your Badges proud in that\\nmatch!\\n",
+            },
+        },
     },
 
     [487] = {
@@ -12846,6 +19770,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "They say that good times are filled\\nwith good aromas.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh... I smell the bitter scent of\\nmisery...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The Berry Master’s garden is filled\\nwith uplifting fragrances.\\n",
+            },
+        },
     },
 
     [488] = {
@@ -12864,6 +19802,20 @@ const TrainerData sTrainerData[] = {
                 .level = 31,
                 .species = SPECIES_SOLROCK,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Being a psychic is about willpower.\\rI’ve willed myself not to lose to\\nanyone. That makes me strong!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I feel sad...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Being a psychic is about willpower. I\\nthought I wouldn’t lose to you...\\n",
             },
         },
     },
@@ -12893,6 +19845,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Don’t be too happy if your Pokémon\\ndevelop psychic powers.\\rYou need to refine those powers to\\nmake them really useful.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Overwhelmed!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We all have psychic powers. We’ve\\njust forgotten how to use them.\\n",
+            },
+        },
     },
 
     [490] = {
@@ -12918,6 +19884,40 @@ const TrainerData sTrainerData[] = {
                 .level = 26,
                 .species = SPECIES_DUSTOX,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Miu: Hello, Trainer. I hope your\\nPokémon won’t cry when they lose.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Miu: Uh-oh, we lost.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Miu: Trainer, your Pokémon are strong\\nbecause you are friends.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Miu: It’s no fun to battle if you\\ndon’t have two Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Yuki: Okay! We’re beating the\\nTrainer’s Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Yuki: Uh-oh, we lost.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Yuki: Why are you so strong? We’ve\\nnever lost before.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Yuki: It’s no fun to battle if you\\ndon’t have two Pokémon.\\n",
             },
         },
     },
@@ -12947,6 +19947,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Mt. Pyre... Where the spirits of\\nPokémon sleep... Will your Pokémon\\rsleep?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Overflowing with vitality...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Mt. Pyre... Where the spirits of\\nPokémon sleep...\\rIt must overflow with a power that\\nsoothes spirits...\\n",
+            },
+        },
     },
 
     [492] = {
@@ -12972,6 +19986,20 @@ const TrainerData sTrainerData[] = {
                 .level = 30,
                 .species = SPECIES_GURDURR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hello, child! Can you spare some\\ntime?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ah, a mighty capable child! Let me\\ncontribute to your allowance.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Contribute to your allowance? Wasn’t\\nthe prize money enough?\\n",
             },
         },
     },
@@ -13001,6 +20029,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I have to tell you, Bird Pokémon are\\nmy obsession!\\rBirds are cool! They’re the best!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Even in defeat, Bird Pokémon are\\ncool!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I gather Bird Pokémon feathers that\\nscatter during battles.\\rI’m going to make a hat with Bird\\nPokémon feathers.\\n",
+            },
+        },
     },
 
     [494] = {
@@ -13028,6 +20070,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When there are no Trainers around, I\\nlet my Pokémon battle each other. I\\rwatch them.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I kind of like your Pokémon.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Hehe, I’m swiping your battling\\nideas! I think they’ll make me\\rbetter.\\n",
+            },
+        },
     },
 
     [495] = {
@@ -13046,6 +20102,20 @@ const TrainerData sTrainerData[] = {
                 .level = 31,
                 .species = SPECIES_CASTFORM,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I just bought this parasol. My\\ncuteness should be up by a third!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re better than me by about five\\ntimes!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Using accessories effectively is the\\nsecret behind fashion appeal.\\n",
             },
         },
     },
@@ -13068,6 +20138,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I lay in ambush, and a Trainer has\\nlanded in my trap!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "If you don’t lose, how am I supposed\\nto have fun playing ninja?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m going to ambush a weaker-looking\\nTrainer next time.\\n",
+            },
+        },
     },
 
     [497] = {
@@ -13086,6 +20170,20 @@ const TrainerData sTrainerData[] = {
                 .level = 27,
                 .species = SPECIES_ABSOL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My confidence will get a boost by\\nbeating someone obviously strong!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "There goes my confidence...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "They say that you can’t judge a\\nperson by their appearance.\\rBut often, their looks don’t lie...\\n",
             },
         },
     },
@@ -13115,6 +20213,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is my awesome Bug Pokémon! My\\nbig brother got it for me.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Waaaah! You meanie!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Don’t tell my brother I lost. You\\nhave to keep it a secret!\\n",
+            },
+        },
     },
 
     [499] = {
@@ -13142,6 +20254,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ll turn your lights out while I rip\\nthrough this tune!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hey, hold it! I was still playing the\\nintro!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re rock steady. I’d like to write\\na tune about you.\\n",
+            },
+        },
     },
 
     [500] = {
@@ -13167,6 +20293,20 @@ const TrainerData sTrainerData[] = {
                 .level = 38,
                 .species = SPECIES_ROSELIA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "When I heard there was a strange\\nhouse, I had to check it out.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’ve discovered a tough Trainer!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’m sure having a good time checking\\nthis place out.\\rIt’s a challenge I’ve found worth\\nrepeating!\\n",
             },
         },
     },
@@ -13203,6 +20343,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Maybe I could get my Bird Pokémon to\\nfly over the wall...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Gwaaah! I blew it!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Ehehehe... I guess I lost because I\\nwas trying to cheat.\\n",
+            },
+        },
     },
 
     [502] = {
@@ -13221,6 +20375,20 @@ const TrainerData sTrainerData[] = {
                 .level = 39,
                 .species = SPECIES_CACTURNE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’m getting dizzy from these rotating\\ndoors...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Everything’s spinning around and\\naround. I can’t take this anymore...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You don’t seem to be affected at all.\\nOr do you have your poker face on?\\n",
             },
         },
     },
@@ -13248,6 +20416,20 @@ const TrainerData sTrainerData[] = {
                 .level = 41,
                 .species = SPECIES_SOLROCK,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Trick Master always vanishes like\\nsmoke. How does he do it?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aiyeeeh! You’re much too strong! How\\ndo you do it?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I wish I could appear and disappear\\nas if I were smoke, too.\\n",
             },
         },
     },
@@ -13279,6 +20461,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Going around the same spot... It\\nbegets ill fortune...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Defeated! It’s a bad sign...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ve circled the same spot over ten\\ntimes now... It’s ill fortune...\\n",
+            },
+        },
     },
 
     [505] = {
@@ -13306,6 +20502,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Whoever wins will get through here\\nfirst. That’s the feeling I get.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! Well, go ahead, then!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’re solving all the puzzles in the\\nTrick House. That’s the feeling I\\rget.\\n",
+            },
+        },
     },
 
     [506] = {
@@ -13324,6 +20534,20 @@ const TrainerData sTrainerData[] = {
                 .level = 41,
                 .species = SPECIES_CHIMECHO,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Nufufufu, here at last! Let’s get\\nright with it!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re so casual about winning!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Humph! I’m not upset! Not me!\\n",
             },
         },
     },
@@ -13353,6 +20577,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I ever so closely watched you coming!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This outcome I didn’t see coming...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Well, anyway, we both picked a weird\\nplace to get acquainted.\\rAs one weirdo to another, let’s do\\nour best!\\n",
+            },
+        },
     },
 
     [508] = {
@@ -13371,6 +20609,20 @@ const TrainerData sTrainerData[] = {
                 .level = 41,
                 .species = SPECIES_WOBBUFFET,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "It’s awfully cramped in here...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, yes, strong you are.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I was hoping to switch places with\\nyou when I beat you, but...\\n",
             },
         },
     },
@@ -13407,6 +20659,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Not many Trainers have made it this\\nfar.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That must mean you’re tough, too...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’ve beaten the Pokémon League\\nChampion? That’s too much!\\n",
+            },
+        },
     },
 
     [510] = {
@@ -13434,6 +20700,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Consider yourself lucky to be\\nbattling me!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This isn’t right! I can’t lose!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "It’s a miracle that you beat me. You\\ncan brag about it.\\n",
+            },
+        },
     },
 
     [511] = {
@@ -13459,6 +20739,20 @@ const TrainerData sTrainerData[] = {
                 .level = 46,
                 .species = SPECIES_STARMIE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You’ve been slugging through the\\nTrick House challenge, too.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I see... You possess an extraordinary\\nstyle.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Seeing someone like you should please\\nthe Trick Master.\\n",
             },
         },
     },
@@ -13509,6 +20803,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! You are strong, after all!\\n",
+            },
+        },
     },
 
     [513] = {
@@ -13534,6 +20834,20 @@ const TrainerData sTrainerData[] = {
                 .level = 43,
                 .species = SPECIES_SWANNA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve made it this far a couple times,\\nbut the last stretch is so long...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "My dream ends here again...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’ve made it this far. Keep the\\nmomentum going and become the\\rChampion! If anyone can, it’s you!\\n",
             },
         },
     },
@@ -13563,6 +20877,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I didn’t come all this way to lose\\nnow. That possibility doesn’t exist!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Impossible... I lost?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I lost here...\\rThat means I lack the qualifications\\nto become the Champion...\\n",
+            },
+        },
     },
 
     [515] = {
@@ -13581,6 +20909,20 @@ const TrainerData sTrainerData[] = {
                 .level = 45,
                 .species = SPECIES_ROSERADE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This seemingly infinite and harsh\\nroad lives up to its name of Victory.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Your battle style is fantastic...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You seem to have the potential for\\nbecoming the Champion.\\n",
             },
         },
     },
@@ -13610,6 +20952,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "What is the Victory Road? I’ll tell\\nyou if you win!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Okay! Well done!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Getting through here safely--that’s\\nthe final test for any Trainer aiming\\rto become the Pokémon Champion.\\rThat’s why it’s called the Victory\\nRoad.\\n",
+            },
+        },
     },
 
     [517] = {
@@ -13635,6 +20991,20 @@ const TrainerData sTrainerData[] = {
                 .level = 43,
                 .species = SPECIES_SLAKING,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I have nothing to say to anyone\\nthat’s come this far. Come on!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "This is a disgrace...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Humph, go right on ahead. See if I\\ncare.\\n",
             },
         },
     },
@@ -13671,6 +21041,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The thought that I’m getting closer\\nto the Pokémon League...\\rI’m getting stage fright...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I couldn’t do a thing...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The Pokémon League became distant\\nagain... What a letdown...\\n",
+            },
+        },
     },
 
     [519] = {
@@ -13689,6 +21073,20 @@ const TrainerData sTrainerData[] = {
                 .level = 45,
                 .species = SPECIES_CLAYDOL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "To win your way through the Pokémon\\nLeague, you need the trust of your\\rPokémon.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Your relationship is based on solid\\ntrust.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "By being together all the time, trust\\ngrows between Pokémon and Trainers.\\n",
             },
         },
     },
@@ -13725,6 +21123,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This isn’t the goal. It’s only a\\nplace on the way to the Pokémon\\rLeague.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That’s the way!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You’ll do fine, for sure! Your\\nPokémon are all eager to go!\\n",
+            },
+        },
     },
 
     [521] = {
@@ -13752,6 +21164,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "My Pokémon are cosmically awe\\ninspiring!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I’ve never met anyone like you\\nbefore.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Even outside of battle, I sense\\nincredible power emanating from you\\rand your Pokémon.\\n",
+            },
+        },
     },
 
     [522] = {
@@ -13777,6 +21203,20 @@ const TrainerData sTrainerData[] = {
                 .level = 43,
                 .species = SPECIES_ABSOL,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Okay, no need to get your back up!\\nRelax, let’s take it easy!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoa! Wonderful!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Sure, this is Victory Road.\\rBut it’s not all that different from\\nthe path you’ve taken so far.\\rTry to enjoy things the rest of the\\nway!\\n",
             },
         },
     },
@@ -13824,6 +21264,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I trained together with my whole\\nfamily, every one of us! I’m not\\rlosing to anyone!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Better than my family?! Is that\\npossible?!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I was better than everyone in my\\nfamily. I’ve never lost before...\\rI’ve lost my confidence... Maybe I’ll\\ngo home...\\n",
+            },
+        },
     },
 
     [524] = {
@@ -13858,6 +21312,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’d heard that there was a tough\\nlittle kid around. Do they mean you?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "The little shrimp is tough!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The rumors I heard, that tough little\\nkid is from Petalburg City.\\n",
+            },
+        },
     },
 
     [525] = {
@@ -13883,6 +21351,20 @@ const TrainerData sTrainerData[] = {
                 .level = 43,
                 .species = SPECIES_SABLEYE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You must be getting a little tired.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "No signs of tiring at all!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Victory Road and the Pokémon League\\nare long and grueling challenges.\\rBeware of fatigue!\\n",
             },
         },
     },
@@ -13919,6 +21401,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You shouldn’t get complacent just\\nbecause you have a lot of Gym Badges.\\rThere’s always going to be someone\\nwho’s better than you!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You’re better than me!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Gaze on your collected Badges and\\nremember the Trainers you’ve faced.\\n",
+            },
+        },
     },
 
     [527] = {
@@ -13946,6 +21442,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I’ve come this far, but the tension’s\\ngiving me awful stomach pain...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ooh... It hurts...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I can’t help getting all tense\\nknowing that I’m nearing the Pokémon\\rLeague.\\rIt’s all I can do to feign calm.\\n",
+            },
+        },
     },
 
     [528] = {
@@ -13971,6 +21481,20 @@ const TrainerData sTrainerData[] = {
                 .level = 43,
                 .species = SPECIES_LANTURN,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The elite among the elite gather in\\nthis cave.\\rHow are you finding it?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Not rattled in the least bit!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You do have guts! I like that! Keep\\nit going!\\n",
             },
         },
     },
@@ -14019,6 +21543,20 @@ const TrainerData sTrainerData[] = {
                 .level = 48,
                 .species = SPECIES_GALLADE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wally: Hi!\\rI’ve gotten stronger since that last\\ntime! I wanted to show you!\\rOkay... Here I come!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wow! You are strong, after all!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Wally: I couldn’t beat you this time,\\ntoo... But one of these days, I’m\\rgoing to catch up to you...\\rAnd challenge the Pokémon League!\\n",
             },
         },
     },
@@ -14088,6 +21626,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Well, how do you like that? I lost!\\nEh, it was fun, so it doesn’t matter.\\n",
+            },
+        },
     },
 
     [531] = {
@@ -14153,6 +21697,12 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_NONE,
                 .moves = { MOVE_SHADOW_PUNCH, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH, MOVE_FIRE_PUNCH },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh, darn. I’ve gone and lost.\\n",
             },
         },
     },
@@ -14222,6 +21772,12 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You and your Pokémon... How hot your\\nspirits burn!\\rThe all-consuming heat overwhelms.\\rIt’s no surprise that my icy skills\\nfailed to harm you.\\n",
+            },
+        },
     },
 
     [533] = {
@@ -14287,6 +21843,12 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_NONE,
                 .moves = { MOVE_FLAMETHROWER, MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_ROCK_SLIDE },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Superb, it should be said.\\n",
             },
         },
     },
@@ -14356,6 +21918,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "A hard, brilliant victory. You truly\\nshine, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My last partner, and my strongest.\\nShow me everything!\\n",
+            },
+        },
     },
 
     [535] = {
@@ -14421,6 +21993,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_BLAZIKENITE,
                 .moves = { MOVE_FLARE_BLITZ, MOVE_CLOSE_COMBAT, MOVE_THUNDER_PUNCH, MOVE_SWORDS_DANCE },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Even my best team! You really earned\\nthat title, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "This is it! My ace, at full strength!\\n",
             },
         },
     },
@@ -14490,6 +22072,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What a battle! I am so glad you are\\nmy rival, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My ace and I saved our best for you!\\n",
+            },
+        },
     },
 
     [537] = {
@@ -14555,6 +22147,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_SWAMPERTITE,
                 .moves = { MOVE_WATERFALL, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH, MOVE_ROCK_SLIDE },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Even my best team! You really earned\\nthat title, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "This is it! My ace, at full strength!\\n",
             },
         },
     },
@@ -14624,6 +22226,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What a battle! I am so glad you are\\nmy rival, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My ace and I saved our best for you!\\n",
+            },
+        },
     },
 
     [539] = {
@@ -14689,6 +22301,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_SCEPTILITE,
                 .moves = { MOVE_LEAF_STORM, MOVE_DRAGON_PULSE, MOVE_FOCUS_BLAST, MOVE_GIGA_DRAIN },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Even my best team! You really earned\\nthat title, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "This is it! My ace, at full strength!\\n",
             },
         },
     },
@@ -14758,6 +22380,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "What a battle! I am so glad you are\\nmy rival, Champion.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My ace and I saved our best for you!\\n",
+            },
+        },
     },
 
     [541] = {
@@ -14793,6 +22425,16 @@ const TrainerData sTrainerData[] = {
                 .species = SPECIES_SALAMENCE,
                 .moves = { MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_FIRE_FANG, MOVE_THUNDER_FANG },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Heh, not bad at all. You have the\\nspark I was hoping for.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Oh, this is getting good! Do not hold\\nback on me now!\\n",
             },
         },
     },
@@ -14851,6 +22493,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_SALAMENCITE,
                 .moves = { MOVE_DRAGON_CLAW, MOVE_CRUNCH, MOVE_FIRE_FANG, MOVE_THUNDER_FANG },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "So this is the one who carries the\\nsky. Well done.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Everything I have inherited rides on\\nthis. Come!\\n",
             },
         },
     },
@@ -14920,6 +22572,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "I studied every day since we met, and\\nyou are still my best lesson.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My final exam for you! Do not expect\\nan easy grade!\\n",
+            },
+        },
     },
 
     [544] = {
@@ -14985,6 +22647,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_NONE,
                 .moves = { MOVE_CLOSE_COMBAT, MOVE_FAKE_OUT, MOVE_KNOCK_OFF, MOVE_BULK_UP },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Whoa! That wave wiped me out\\ncompletely!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "The biggest wave is the last one.\\nHang on tight!\\n",
             },
         },
     },
@@ -15054,6 +22726,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Wahahaha! You shocked an old man all\\nover again!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "One spark left, and it is a big one!\\nWahahaha!\\n",
+            },
+        },
     },
 
     [546] = {
@@ -15119,6 +22801,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_DELPHOXITE,
                 .moves = { MOVE_FLAMETHROWER, MOVE_PSYCHIC, MOVE_SOLAR_BEAM, MOVE_WILL_O_WISP },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You burned right through me, and I\\nhave never felt so fired up!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "I am not trying to sound tough\\nanymore. I just am!\\n",
             },
         },
     },
@@ -15188,6 +22880,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You keep growing beyond what I can\\nteach. I am glad.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "No holding back now. Not as a Leader,\\nand not as a father.\\n",
+            },
+        },
     },
 
     [548] = {
@@ -15253,6 +22955,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_ALTARIANITE,
                 .moves = { MOVE_DRAGON_DANCE, MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_ROOST },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You fly higher than any wind I have\\nknown.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My dearest friend takes wing. Can you\\nfollow us?\\n",
             },
         },
     },
@@ -15322,6 +23034,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Tate: Two minds in step...\\n",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Liza: ...and you read us both again!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "We are one! We know you will lose!\\n",
+            },
+        },
     },
 
     [550] = {
@@ -15387,6 +23113,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_NONE,
                 .moves = { MOVE_SCALD, MOVE_ICE_BEAM, MOVE_DRAGON_PULSE, MOVE_RECOVER },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Magnificent! The whole city will\\nspeak of this performance.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "The curtain rises on my star. Watch\\nclosely!\\n",
             },
         },
     },
@@ -15456,6 +23192,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Shh! You almost scared it away! I\\ncame all the way from Azalea Town to\\rstudy the bugs in these woods. Want\\nto see what I have learned?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Aw! There is so much about Bug\\nPokémon I still have to study!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "These woods are full of Wurmple! I\\ncould stay here all week with my\\rnotebook.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Here comes my partner! Its armor is\\nthe coolest!\\n",
+            },
+        },
     },
 
     [552] = {
@@ -15521,6 +23275,24 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_STARMINITE,
                 .moves = { MOVE_WATERFALL, MOVE_PSYCHO_CUT, MOVE_AVALANCHE, MOVE_THUNDERBOLT },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I am on vacation, but I never say no\\nto a battle by the sea! My Water\\rPokémon have been itching for one.\\nHope you brought a towel!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You beat me at the beach? Now that is\\na splash!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The sea in Hoenn is wonderful. Maybe\\nI will stay a little longer!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My favorite is up! It will wash you\\naway!\\n",
             },
         },
     },
@@ -15590,6 +23362,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Fwahahaha! You walked right past me\\ntwice. Falling ash hides a ninja\\rbetter than any smoke. Now, can you\\nendure my poison?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "A ninja strikes unseen, yet you saw\\nit all. Impressive.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The ash covers every footprint. A\\nperfect place to train in secret.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Through the ash, the last shadow\\nfalls upon you!\\n",
+            },
+        },
     },
 
     [554] = {
@@ -15655,6 +23445,24 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_STEELIXITE,
                 .moves = { MOVE_GYRO_BALL, MOVE_EARTHQUAKE, MOVE_STONE_EDGE, MOVE_STEALTH_ROCK },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hoenn has some amazing rocks, and\\nfossils too! I came here to dig, but\\ra strong Trainer is an even better\\nfind. Let us battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You cracked my rock-hard defense.\\nThat takes real heart.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Keep your Pokémon well fed out here.\\nThe desert takes a lot out of them.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Solid as a mountain! Try to get past\\nthis one!\\n",
             },
         },
     },
@@ -15724,6 +23532,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "So this is what remains of Team\\nMagma. Big dreams, poor leadership.\\rTeam Aqua was no better. I was only\\nhere to look around, but you interest\\rme. Entertain me.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Hmph. A talent like yours would have\\nbeen useful to me.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "There is nothing of value left here.\\nForget that you saw me.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You amuse me. I will end this myself.\\n",
+            },
+        },
     },
 
     [556] = {
@@ -15791,6 +23617,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The flowers here are so lively! I\\ncame from Sinnoh to see the berries,\\rand now I get a battle too? This trip\\njust keeps getting better!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You outgrew me! I guess I need to put\\ndown deeper roots.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I am taking some berry seeds home to\\nEterna City. Do you think they will\\rgrow in the cold?\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My favorite bloom! Mind the thorns!\\n",
+            },
+        },
     },
 
     [557] = {
@@ -15816,6 +23660,20 @@ const TrainerData sTrainerData[] = {
                 .level = 44,
                 .species = SPECIES_MACHOKE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Arrrgh! I’m fed up and dog-tired of\\ncleaning this huge place!\\rLet’s have a quick battle!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Little bro, I lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We’re the Cleanup Brothers!\\rThe old one dumps the detergent, and\\nthe young one does the scrubbing!\\n",
             },
         },
     },
@@ -15850,6 +23708,20 @@ const TrainerData sTrainerData[] = {
                 .level = 43,
                 .species = SPECIES_GURDURR,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is the bottom of the ship’s\\nhull. There’s plenty of room. It’ll\\rbe alright for a Pokémon battle.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Big bro, I lost!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "We’re the Cleanup Brothers!\\rThe old one dumps the detergent, and\\nthe young one does the scrubbing!\\n",
             },
         },
     },
@@ -15913,6 +23785,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I often sail to Lilycove City.\\rI enjoy attending Contests, you see.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "That was an enjoyable match!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I get so excited imagining what kinds\\nof Pokémon I’ll get to see in the\\rnext Contest. The anticipation of it\\nthrills!\\n",
+            },
+        },
     },
 
     [560] = {
@@ -15940,6 +23826,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Are your friends strong?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Your friends are, indeed, strong.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Friends need not be human. For me,\\nPokémon are treasured friends!\\n",
+            },
+        },
     },
 
     [561] = {
@@ -15958,6 +23858,20 @@ const TrainerData sTrainerData[] = {
                 .level = 45,
                 .species = SPECIES_ZANGOOSE,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Child... Did you knock on the door?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "A loss is to be accepted without\\nhaste or panic.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "To be never ruffled in any situation\\nis the Gentleman’s code of conduct.\\n",
             },
         },
     },
@@ -15987,6 +23901,40 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "Jed: I feel a little shy about this,\\nbut... We’ll show you our lovey-dovey\\rpower!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "Jed: Sigh...\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "Jed: It’s the first time that our\\nlovey-dovey power couldn’t prevail!\\rYou must be an awesome Trainer!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "Jed: You only have one Pokémon? Isn’t\\nthat just too lonesome?\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Lea: I feel a little silly, but...\\nWe’ll show you our lovey-dovey power!\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Lea: Oh, boo!\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Lea: I can’t believe it! Our\\nlovey-dovey power failed... You must\\rbe an awesome Trainer!\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Lea: I wanted to battle... But you\\ndon’t even have two Pokémon...\\n",
+            },
+        },
     },
 
     [563] = {
@@ -16008,6 +23956,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Ah, you’ve come just in time.\\rI’m bored, you see. You may entertain\\nme.\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "...That will do.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Perhaps I shall get Father to acquire\\na yacht for me. A yacht for me and\\rPokémon!\\n",
+            },
+        },
     },
 
     [564] = {
@@ -16027,6 +23989,20 @@ const TrainerData sTrainerData[] = {
                 .species = SPECIES_LILLIGANT,
                 .item = ITEM_NUGGET,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Oh, you’re such an adorable Trainer.\\nWould you like to have tea? Or would\\ryou rather battle?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I see. You’re the active sort.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "A world cruise on a luxury liner has\\nits charms, I must say...\\rBut, I will admit there is an\\nappealing side to touring Hoenn by\\rferry.\\n",
             },
         },
     },
@@ -16096,6 +24072,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Hey, you are the Hoenn Champion? Do\\nnot look so proud. I held that title\\rin Kanto before you ever left home.\\nLet me show you how it is done!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "What? You beat me? Fine, but do not\\nget used to it!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "You are not the only quiet, strong\\nTrainer I know. Ever been up Victory\\rRoad lately? You might find something\\ninteresting!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "I was the best once, you know. Watch\\nand learn!\\n",
+            },
+        },
     },
 
     [566] = {
@@ -16123,6 +24117,20 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This is where we Dragon users do our\\ntraining.\\rThe Champion even visits. Now do you\\nsee how special it is here?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Urgh! I didn’t expect you to be so\\nstrong!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "The road ahead remains long and\\nharsh.\\rWhen will my Pokémon and I become the\\nbest?\\n",
+            },
+        },
     },
 
     [567] = {
@@ -16148,6 +24156,40 @@ const TrainerData sTrainerData[] = {
                 .level = 39,
                 .species = SPECIES_HARIYAMA,
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_DBL_INTRO_1,
+                .text = "John: We’ve always battled Pokémon\\ntogether as a twosome. We’ve\\rconfidence in ourselves.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_1,
+                .text = "John: Oh, my. We’ve lost, dear wife.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_1,
+                .text = "John: We’ve been married for fifty\\nyears.\\rCome to think of it, I’ve yet to beat\\nmy dear wife in a battle.\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_1,
+                .text = "John: Well, well, what a young\\nTrainer!\\rWill you battle with us? If so,\\nyou’ll have to return with more\\rPokémon.\\n",
+            },
+            {
+                .type = TRMSG_DBL_INTRO_2,
+                .text = "Jay: We’ve been married for fifty\\nyears.\\rThe bond we share as a couple could\\nnever be broken.\\r",
+            },
+            {
+                .type = TRMSG_DBL_LOSE_2,
+                .text = "Jay: Oh, dear. We’ve lost, my dear\\nhusband.\\n",
+            },
+            {
+                .type = TRMSG_DBL_AFTER_2,
+                .text = "Jay: Fifty years of marriage...\\rIf we ever argued, we always settled\\nit with a Pokémon battle...\\n",
+            },
+            {
+                .type = TRMSG_DBL_1POKE_2,
+                .text = "Jay: Well, well, aren’t you a young\\nTrainer?\\rIf you’d care to battle with us,\\nyou’ll have to come back with more\\rPokémon.\\n",
             },
         },
     },
@@ -16217,6 +24259,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "I came to train where dragons gather,\\nand I find a Champion instead. From\\rone Champion to another, let us hold\\nnothing back!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "As I hoped, a true Champion stands\\nbefore me.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Young Bagon jump from these cliffs,\\ndreaming of wings. Never laugh at\\rsuch a dream.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "The last of my dragons, and the\\nproudest!\\n",
+            },
+        },
     },
 
     [569] = {
@@ -16282,6 +24342,24 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_EXPERT_BELT,
                 .moves = { MOVE_SURF, MOVE_DRAGON_PULSE, MOVE_ICE_BEAM, MOVE_HURRICANE },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "You have met my student Wallace, yes?\\nEverything he knows of elegance, he\\rlearned from me. Now permit the\\nteacher to take the stage!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Splendid! Such artistry in every move\\nyou make.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Retirement suits me, but a battle\\nlike ours keeps the heart young.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "And now, my grand illusion. Do not\\nblink!\\n",
             },
         },
     },
@@ -16351,6 +24429,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "The Pokémon here live behind fences,\\nyet their voices sound calm. I want\\rto understand why. Let me hear what\\nyour Pokémon have to say!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "I heard your Pokémon just now. They\\nare happy to be with you.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "People and Pokémon, side by side.\\nMaybe the formula was never that\\rhard.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "My friend wants to speak to you\\nthrough battle.\\n",
+            },
+        },
     },
 
     [571] = {
@@ -16416,6 +24512,24 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_GARCHOMPITE,
                 .moves = { MOVE_EARTHQUAKE, MOVE_DRAGON_CLAW, MOVE_STONE_EDGE, MOVE_SWORDS_DANCE },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "This chamber holds such an old story.\\nI was just reading the walls when I\\rfelt a strong Trainer come near. Will\\nyou battle me?\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "You and your Pokémon have such a\\nstrong bond. What a joy to see.\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Someone carved these words long ago,\\nhoping to be understood. Is that not\\rmoving?\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "It has been too long since I had to\\ngo this far!\\n",
             },
         },
     },
@@ -16485,6 +24599,24 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "...\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "... ...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "... ... ...\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "...!\\n",
+            },
+        },
     },
 
     [573] = {
@@ -16550,6 +24682,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_ABSOLITE,
                 .moves = { MOVE_NIGHT_SLASH, MOVE_PLAY_ROUGH, MOVE_SUCKER_PUNCH, MOVE_SWORDS_DANCE },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ha! You still know how to have a good\\ntime!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "Last one standing. Now it gets dirty!\\n",
             },
         },
     },
@@ -16619,6 +24761,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "The spirits cheer for you again. I\\ncannot be upset!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "The one who loves mischief most is\\ncoming out!\\n",
+            },
+        },
     },
 
     [575] = {
@@ -16684,6 +24836,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_GLALITITE,
                 .moves = { MOVE_DOUBLE_EDGE, MOVE_EARTHQUAKE, MOVE_CRUNCH, MOVE_EXPLOSION },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Your passion melted my ice once more.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "You will not find a colder opponent\\nthan this.\\n",
             },
         },
     },
@@ -16753,6 +24915,16 @@ const TrainerData sTrainerData[] = {
                 .ballSeal = 0,
             },
         },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "Superb! You have the virtuous heart\\ndragons respect.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "One dragon remains, and it carries my\\nwhole soul!\\n",
+            },
+        },
     },
 
     [577] = {
@@ -16818,6 +24990,16 @@ const TrainerData sTrainerData[] = {
                 .item = ITEM_METAGROSSITE,
                 .moves = { MOVE_METEOR_MASH, MOVE_ZEN_HEADBUTT, MOVE_EARTHQUAKE, MOVE_ICE_PUNCH },
                 .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_LOSE,
+                .text = "You are still the greatest Trainer I\\nhave met.\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE,
+                .text = "This is the treasure I am proudest\\nof!\\n",
             },
         },
     },
@@ -23954,6 +32136,583 @@ const TrainerData sTrainerData[] = {
 };
 
 const u16 sTrainerTextOrder[] = {
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553,
+    554,
+    555,
+    556,
+    557,
+    558,
+    559,
+    560,
+    561,
+    562,
+    563,
+    564,
+    565,
+    566,
+    567,
+    568,
+    569,
+    570,
+    571,
+    572,
+    573,
+    574,
+    575,
+    576,
+    577,
     578,
     579,
     580,
