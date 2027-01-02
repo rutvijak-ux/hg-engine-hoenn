@@ -24,7 +24,7 @@
     { .tag = NEW_NPC_TAG_START + num, .gfx = NEW_NPC_GFX_START + num, .callback_params = 0 },
 
 // adjust this depending on the amount of new npc's that you have added
-#define MON_OVERWORLD_GFX_START (297)
+#define MON_OVERWORLD_GFX_START (330)
 
 #define MON_FOLLOWER_ENTRY(species, cbparams) \
     { .tag = MON_OVERWORLD_TAG_START + species, .gfx = MON_OVERWORLD_GFX_START + species, .callback_params = cbparams },
@@ -313,6 +313,40 @@ struct OVERWORLD_TAG gOWTagToFileNum[] = // skip down a bit to see the parts tha
         { .tag = 427, .gfx = 212, .callback_params = 0x0000 },
 
         // Alternatively, add your custom NPCs here, including NPC mons
+        // Hoenn characters: data/graphics/overworlds/custom, tag 7000 + number
+        NEW_NPC_ENTRY(0) // brendan
+        NEW_NPC_ENTRY(1) // may
+        NEW_NPC_ENTRY(2) // wally
+        NEW_NPC_ENTRY(3) // roxanne
+        NEW_NPC_ENTRY(4) // brawly
+        NEW_NPC_ENTRY(5) // wattson
+        NEW_NPC_ENTRY(6) // flannery
+        NEW_NPC_ENTRY(7) // norman
+        NEW_NPC_ENTRY(8) // winona
+        NEW_NPC_ENTRY(9) // tate
+        NEW_NPC_ENTRY(10) // liza
+        NEW_NPC_ENTRY(11) // wallace
+        NEW_NPC_ENTRY(12) // steven
+        NEW_NPC_ENTRY(13) // sidney
+        NEW_NPC_ENTRY(14) // phoebe
+        NEW_NPC_ENTRY(15) // glacia
+        NEW_NPC_ENTRY(16) // drake
+        NEW_NPC_ENTRY(17) // maxie
+        NEW_NPC_ENTRY(18) // archie
+        NEW_NPC_ENTRY(19) // tabitha
+        NEW_NPC_ENTRY(20) // courtney
+        NEW_NPC_ENTRY(21) // shelly
+        NEW_NPC_ENTRY(22) // matt
+        NEW_NPC_ENTRY(23) // magma_grunt_m
+        NEW_NPC_ENTRY(24) // magma_grunt_f
+        NEW_NPC_ENTRY(25) // aqua_grunt_m
+        NEW_NPC_ENTRY(26) // aqua_grunt_f
+        NEW_NPC_ENTRY(27) // juan
+        NEW_NPC_ENTRY(28) // zinnia
+        NEW_NPC_ENTRY(29) // n
+        NEW_NPC_ENTRY(30) // hex_maniac
+        NEW_NPC_ENTRY(31) // expert_m
+        NEW_NPC_ENTRY(32) // expert_f
         // { .tag = 428, .gfx = MON_OVERWORLD_GFX_START + SPECIES_BUTTERFREE, .callback_params = OVERWORLD_SIZE_SMALL },
 
         // npc mons

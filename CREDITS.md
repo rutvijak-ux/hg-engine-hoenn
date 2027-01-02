@@ -67,3 +67,27 @@ WesleyFG and [The Sounds Resource](https://www.sounds-resource.com/3ds/pokemonsu
 XLuma - helping get this buildable initially
 
 Game Freak - amazing Pokémon games from way back when
+
+## Hoenn trainer sprites
+
+Thank you to every artist below. Sprites were converted to HGSS's format, and some had colours merged to fit the DS's limit.
+
+### Battle pictures
+- **ASalman**: Team Aqua and Team Magma (leaders, admins, grunts), the Elite Four, Wally, Hex Maniac, Experts, Gabby and Ty
+- **Gnomowladny**: Zinnia (https://www.deviantart.com/gnomowladny/art/Lorekeeper-Zinnia-Sprite-494250513)
+- **crueldude100**: Brendan
+- **Luckygirl88**: May
+
+### Overworld sprites
+- **PurpleZaffre**: Gym Leaders, Maxie
+- **DiegoWT**: Archie, Shelly, Wallace, Team Aqua grunts
+- **izzyvicious**: Elite Four, Steven, Zinnia, Courtney, Tabitha, Team Magma grunts
+- **KleinStudio and Kymotonian**: Wally
+- **pokelustcompany**: Hex Maniac
+- **brawlzilla**: Experts
+- **hyo-oppa**: Brendan
+- **Luckygirl88**: May
+
+### Sprite sets and sharing
+- **HoennB2 community** (https://github.com/logdog2325/HoennB2)
+- Some overworlds are edits: Courtney and Tabitha (base by izzyvicious), Matt (HoennB2 grunt) and N (HGSS sheet)
