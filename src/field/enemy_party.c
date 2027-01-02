@@ -481,28 +481,40 @@ void LONG_CALL SetupAndStartTutorialBattle(TaskManager *taskManager)
 {
     struct BattleSetup *setup = BattleSetup_New_Tutorial(11, taskManager->fieldSystem);
 
-    struct PartyPokemon *marill = Party_GetMonByIndex(setup->party[BATTLER_PLAYER], 0);
+    // Wally's catching scene: his borrowed Zigzagoon against a wild male Ralts, as in Emerald.
+    // (personality & 0xFF) above the gender ratio of 127 makes the Ralts male, so that it can become Gallade later.
+    struct PartyPokemon *zigzagoon = Party_GetMonByIndex(setup->party[BATTLER_PLAYER], 0);
+    CreateMon(zigzagoon, SPECIES_ZIGZAGOON, 7, 32, FALSE, 0, 2, 0);
+    CreateMon(Party_GetMonByIndex(setup->party[BATTLER_ENEMY], 0), SPECIES_RALTS, 5, 32, TRUE, 0x88, 2, 0);
+
+    // the catcher is called Wally and is male, whoever the player is
+    static const u16 wallyName[] = { 0x141, 0x145, 0x150, 0x150, 0x15D, 0xFFFF };
+    struct PlayerProfile *catcher = setup->profile[BATTLER_PLAYER];
+    for (u32 i = 0; i < NELEMS(wallyName); i++) {
+        catcher->name[i] = wallyName[i];
+    }
+    catcher->gender = TRAINER_MALE;
 
     // move slot 1 is tackle
     u16 data = MOVE_TACKLE;
-    SetMonData(marill, MON_DATA_MOVE1, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE1, &data);
     data = GetMoveMaxPP(data, 0);
-    SetMonData(marill, MON_DATA_MOVE1PP, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE1PP, &data);
     data = 0;
-    SetMonData(marill, MON_DATA_MOVE1PPUP, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE1PPUP, &data);
 
-    // move slot 2 is tail whip
-    data = MOVE_TAIL_WHIP;
-    SetMonData(marill, MON_DATA_MOVE2, &data);
+    // move slot 2 is growl
+    data = MOVE_GROWL;
+    SetMonData(zigzagoon, MON_DATA_MOVE2, &data);
     data = GetMoveMaxPP(data, 0);
-    SetMonData(marill, MON_DATA_MOVE2PP, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE2PP, &data);
     data = 0;
-    SetMonData(marill, MON_DATA_MOVE2PPUP, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE2PPUP, &data);
 
     // move slot 3 and 4 none
     data = MOVE_NONE;
-    SetMonData(marill, MON_DATA_MOVE3, &data);
-    SetMonData(marill, MON_DATA_MOVE4, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE3, &data);
+    SetMonData(zigzagoon, MON_DATA_MOVE4, &data);
 
     void *encounter = Encounter_New(setup, BattleSetup_GetWildTransitionEffect(setup), BattleSetup_GetWildBattleMusic(setup), NULL);
 
